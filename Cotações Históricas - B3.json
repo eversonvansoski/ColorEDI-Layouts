@@ -4,7 +4,6 @@
   "extension": "TXT",
   "validation1": { "value": "BOVESPA", "index": 16, "size": 7 },
   "validation2": { "value": "COTAHIST", "index": 3, "size": 8 },
-  "validation3": { "value": null, "index": null, "size": null },
   "registers": {
     "99": {
       "name": "Trailer",
