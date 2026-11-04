@@ -1,0 +1,111 @@
+{
+  "name": "Febraban - CNAB 750 V2.1 - Remessa",
+  "icon": "https://gridparser.com/layout_icons/febraban.png",
+  "extension": "TXT",
+  "validation1": { "value": "FEBRABAN", "index": 10, "size": 8 },
+  "validation2": { "value": "V1.6", "index": 20, "size": 4 },
+  "validation3": { "value": "0", "index": 1, "size": 1 },
+  "registers": {
+    "0": {
+      "name": "Header",
+      "fields": [
+        { "name": "TIPO DE REGISTRO", "index": 1, "size": 1 },
+        { "name": "OPERAÇÃO", "index": 2, "size": 1 },
+        { "name": "LITERAL DE REMESSA", "index": 3, "size": 7 },
+        { "name": "CÓDIGO DO SERVIÇO", "index": 10, "size": 2 },
+        { "name": "LITERAL DE SERVIÇO", "index": 12, "size": 15 },
+        { "name": "ISPB PARTICIPANTE", "index": 27, "size": 8 },
+        { "name": "TIPO PESSOA RECEBEDOR", "index": 35, "size": 2 },
+        { "name": "CPF CNPJ", "index": 37, "size": 14 },
+        { "name": "AGÊNCIA", "index": 51, "size": 4 },
+        { "name": "CONTA", "index": 55, "size": 20 },
+        { "name": "TIPO CONTA", "index": 75, "size": 4 },
+        { "name": "CHAVE PIX", "index": 79, "size": 77 },
+        { "name": "DATA DE GERAÇÃO", "index": 156, "size": 8 },
+        { "name": "CÓDIGO DO CONVÊNIO", "index": 164, "size": 30 },
+        { "name": "EXCLUSIVO PSP RECEBEDOR", "index": 194, "size": 60 },
+        { "name": "NOME DO RECEBEDOR", "index": 254, "size": 100 },
+        { "name": "BRANCOS", "index": 354, "size": 378 },
+        { "name": "NÚMERO SEQUENCIAL DA REMESSA", "index": 732, "size": 10 },
+        { "name": "VERSÃO DO ARQUIVO", "index": 742, "size": 3 },
+        { "name": "NÚMERO SEQUENCIAL DO REGISTRO", "index": 745, "size": 6 }
+      ]
+    },
+    "1": {
+      "name": "Detalhe",
+      "fields": [
+        { "name": "TIPO DE REGISTRO", "index": 1, "size": 1 },
+        { "name": "IDENTIFICADOR", "index": 2, "size": 35 },
+        { "name": "TIPO DE PESSOA RECEBEDOR", "index": 37, "size": 2 },
+        { "name": "CPF CNPJ", "index": 39, "size": 14 },
+        { "name": "AGÊNCIA", "index": 53, "size": 4 },
+        { "name": "CONTA", "index": 57, "size": 20 },
+        { "name": "TIPO", "index": 77, "size": 4 },
+        { "name": "CHAVE PIX", "index": 81, "size": 77 },
+        { "name": "TIPO COBRANÇA", "index": 158, "size": 1 },
+        { "name": "CÓDIGO DE OCORRÊNCIA", "index": 159, "size": 2 },
+        { "name": "TIMESTAMP EXPIRAÇÃO", "index": 161, "size": 14 },
+        { "name": "DATA DE VENCIMENTO", "index": 175, "size": 8 },
+        { "name": "VALIDADE APÓS VENCIMENTO", "index": 183, "size": 4 },
+        { "name": "VALOR ORIGINAL", "index": 187, "size": 17 },
+        { "name": "TIPO PESSOA DEVEDOR", "index": 204, "size": 2 },
+        { "name": "CPF CNPJ DEVEDOR", "index": 206, "size": 14 },
+        { "name": "NOME DEVEDOR", "index": 220, "size": 140 },
+        { "name": "SOLICITAÇÃO AO PAGADOR", "index": 360, "size": 140 },
+        { "name": "EXCLUSIVO PSP RECEBEDOR", "index": 500, "size": 60 },
+        { "name": "BRANCOS", "index": 560, "size": 185 },
+        { "name": "NÚMERO SEQUENCIAL", "index": 745, "size": 6 }
+      ]
+    },
+    "2": {
+      "name": "Detalhe Informações Adicionais",
+      "fields": [
+        { "name": "TIPO DE REGISTRO", "index": 1, "size": 1 },
+        { "name": "IDENTIFICADOR", "index": 2, "size": 35 },
+        { "name": "NOME", "index": 37, "size": 50 },
+        { "name": "VALOR", "index": 87, "size": 200 },
+        { "name": "NOME 2", "index": 287, "size": 50 },
+        { "name": "VALOR 2", "index": 337, "size": 200 },
+        { "name": "BRANCOS", "index": 537, "size": 208 },
+        { "name": "NÚMERO SEQUENCIAL", "index": 745, "size": 6 }
+      ]
+    },
+    "3": {
+      "name": "Detalhe Dados Cobrança",
+      "fields": [
+        { "name": "TIPO DE REGISTRO", "index": 1, "size": 1 },
+        { "name": "IDENTIFICADOR", "index": 2, "size": 35 },
+        { "name": "EMAIL DO DEVEDOR", "index": 37, "size": 77 },
+        { "name": "LOGRADOURO", "index": 114, "size": 200 },
+        { "name": "CIDADE", "index": 314, "size": 200 },
+        { "name": "UF", "index": 514, "size": 2 },
+        { "name": "CEP", "index": 516, "size": 8 },
+        { "name": "MODALIDADE ABATIMENTO", "index": 524, "size": 1 },
+        { "name": "VALOR ABATIMENTO", "index": 525, "size": 17 },
+        { "name": "MODALIDADE DESCONTO", "index": 542, "size": 1 },
+        { "name": "DATA DESCONTO 1", "index": 543, "size": 8 },
+        { "name": "VALOR DESCONTO 1", "index": 551, "size": 17 },
+        { "name": "DATA DESCONTO 2", "index": 568, "size": 8 },
+        { "name": "VALOR DESCONTO 2", "index": 576, "size": 17 },
+        { "name": "DATA DESCONTO 3", "index": 593, "size": 8 },
+        { "name": "VALOR DESCONTO 3", "index": 601, "size": 17 },
+        { "name": "MODALIDADE JUROS", "index": 618, "size": 1 },
+        { "name": "VALOR JUROS", "index": 619, "size": 17 },
+        { "name": "MODALIDADE MULTA", "index": 636, "size": 1 },
+        { "name": "VALOR MULTA", "index": 637, "size": 17 },
+        { "name": "BRANCOS", "index": 654, "size": 91 },
+        { "name": "NÚMERO SEQUENCIAL", "index": 745, "size": 6 }
+      ]
+    },
+    "9": {
+      "name": "Trailer",
+      "fields": [
+        { "name": "TIPO DE REGISTRO", "index": 1, "size": 1 },
+        { "name": "BRANCOS", "index": 2, "size": 711 },
+        { "name": "VALOR TOTAL", "index": 713, "size": 17 },
+        { "name": "QTDE REGISTROS", "index": 730, "size": 15 },
+        { "name": "NÚMERO SEQUENCIAL", "index": 745, "size": 6 }
+      ]
+    }
+  }
+}
