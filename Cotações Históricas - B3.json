@@ -1,0 +1,62 @@
+{
+  "name": "Cotações Históricas - B3",
+  "icon": "https://gridparser.com/layout_icons/b3.png",
+  "extension": "TXT",
+  "validation1": { "value": "BOVESPA", "index": 16, "size": 7 },
+  "validation2": { "value": "COTAHIST", "index": 3, "size": 8 },
+  "validation3": { "value": null, "index": null, "size": null },
+  "registers": {
+    "99": {
+      "name": "Trailer",
+      "fields": [
+        { "name": "TIPO DE REGISTRO", "index": 1, "size": 2 },
+        { "name": "NOME DO ARQUIVO", "index": 3, "size": 13 },
+        { "name": "CODIGO DA ORIGEM", "index": 16, "size": 8 },
+        { "name": "DATA DA GERACAO DO ARQUIVO", "index": 24, "size": 8 },
+        { "name": "TOTAL DE REGISTROS", "index": 32, "size": 11 },
+        { "name": "RESERVA", "index": 43, "size": 203 }
+      ]
+    },
+    "00": {
+      "name": "Header",
+      "fields": [
+        { "name": "TIPO DE REGISTRO", "index": 1, "size": 2 },
+        { "name": "NOME DO ARQUIVO", "index": 3, "size": 13 },
+        { "name": "CODIGO DA ORIGEM", "index": 16, "size": 8 },
+        { "name": "DATA DA GERACAO DO ARQUIVO", "index": 24, "size": 8 },
+        { "name": "RESERVA", "index": 32, "size": 214 }
+      ]
+    },
+    "01": {
+      "name": "CotacoesHistoricas",
+      "fields": [
+        { "name": "TIPREG - TIPO DE REGISTRO", "index": 1, "size": 2 },
+        { "name": "DATA DO PREGAO", "index": 3, "size": 8 },
+        { "name": "CODBDI - CODIGO BDI", "index": 11, "size": 2 },
+        { "name": "CODNEG - CODIGO DE NEGOCIACAO DO PAPEL", "index": 13, "size": 12 },
+        { "name": "TPMERC - TIPO DE MERCADO", "index": 25, "size": 3 },
+        { "name": "NOMRES - NOME RESUMIDO DA EMPRESA EMISSORA", "index": 28, "size": 12 },
+        { "name": "ESPECI - ESPECIFICACAO DO PAPEL", "index": 40, "size": 10 },
+        { "name": "PRAZOT - PRAZO EM DIAS DO MERCADO A TERMO", "index": 50, "size": 3 },
+        { "name": "MODREF - MOEDA DE REFERENCIA", "index": 53, "size": 4 },
+        { "name": "PREABE - PRECO DE ABERTURA", "index": 57, "size": 13 },
+        { "name": "PREMAX - PRECO MAXIMO", "index": 70, "size": 13 },
+        { "name": "PREMIN - PRECO MINIMO", "index": 83, "size": 13 },
+        { "name": "PREMED - PRECO MEDIO", "index": 96, "size": 13 },
+        { "name": "PREULT - PRECO ULTIMO NEGOCIO", "index": 109, "size": 13 },
+        { "name": "PREOFC - PRECO MELHOR OFERTA COMPRA", "index": 122, "size": 13 },
+        { "name": "PREOFV - PRECO MELHOR OFERTA VENDA", "index": 135, "size": 13 },
+        { "name": "TOTNEG - NUMERO DE NEGOCIOS", "index": 148, "size": 5 },
+        { "name": "QUATOT - QUANTIDADE TOTAL DE TITULOS", "index": 153, "size": 18 },
+        { "name": "VOLTOT - VOLUME TOTAL DE TITULOS", "index": 171, "size": 18 },
+        { "name": "PREEXE - PRECO DE EXERCICIO", "index": 189, "size": 13 },
+        { "name": "INDOPC - INDICADOR DE CORRECAO DE PRECOS", "index": 202, "size": 1 },
+        { "name": "DATVEN - DATA DE VENCIMENTO", "index": 203, "size": 8 },
+        { "name": "FATCOT - FATOR DE COTACAO", "index": 211, "size": 7 },
+        { "name": "PTOEXE - PRECO DE EXERCICIO EM PONTOS", "index": 218, "size": 13 },
+        { "name": "CODISI - CODIGO ISIN", "index": 231, "size": 12 },
+        { "name": "DISMES - NUMERO DE DISTRIBUICAO", "index": 243, "size": 3 }
+      ]
+    }
+  }
+}
