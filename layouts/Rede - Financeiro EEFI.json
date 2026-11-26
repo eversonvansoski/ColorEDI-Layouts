@@ -1,0 +1,588 @@
+{
+  "icon": "rede.png",
+  "validation1": { "value": "REDECARD", "index": 12, "size": 8 },
+  "validation2": { "value": "Extrato de Movimentacao Financeira", "index": 20, "size": 34 },
+  "registers": {
+    "030": {
+      "name": "Header de arquivo",
+      "fields": [
+        { "name": "TIPO DE REGISTRO", "index": 1, "size": 3 },
+        { "name": "DATA DE EMISSAO", "index": 4, "size": 8 },
+        { "name": "REDE", "index": 12, "size": 8 },
+        { "name": "EXTRATO DE MOVIMENTACAO FINANCEIRA", "index": 20, "size": 34 },
+        { "name": "NOME COMERCIAL", "index": 54, "size": 22 },
+        { "name": "SEQUENCIA DO MOVIMENTO", "index": 76, "size": 6 },
+        { "name": "NUMERO PV GRUPO OU MATRIZ", "index": 82, "size": 9 },
+        { "name": "TIPO DE PROCESSAMENTO", "index": 91, "size": 15 },
+        { "name": "VERSAO DO ARQUIVO", "index": 106, "size": 20 }
+      ]
+    },
+    "032": {
+      "name": "Header Matriz",
+      "fields": [
+        { "name": "TIPO DE REGISTRO", "index": 1, "size": 3 },
+        { "name": "NUMERO DO PV MATRIZ", "index": 4, "size": 9 },
+        { "name": "NOME COMERCIAL DA MATRIZ", "index": 13, "size": 22 }
+      ]
+    },
+    "034": {
+      "name": "Creditos",
+      "fields": [
+        { "name": "TIPO DE REGISTRO", "index": 1, "size": 3 },
+        { "name": "NUMERO DO PV CENTRALIZADOR", "index": 4, "size": 9 },
+        { "name": "NUMERO DO DOCUMENTO", "index": 13, "size": 11 },
+        { "name": "DATA DO LANCAMENTO", "index": 24, "size": 8 },
+        { "name": "VALOR DO LANCAMENTO", "index": 32, "size": 15 },
+        { "name": "CREDITO_DEBITO", "index": 47, "size": 1 },
+        { "name": "BANCO", "index": 48, "size": 3 },
+        { "name": "AGENCIA", "index": 51, "size": 6 },
+        { "name": "CONTA CORRENTE", "index": 57, "size": 11 },
+        { "name": "DATA DO MOVIMENTO", "index": 68, "size": 8 },
+        { "name": "NUMERO DO RV", "index": 76, "size": 9 },
+        { "name": "DATA DO RV", "index": 85, "size": 8 },
+        { "name": "BANDEIRA", "index": 93, "size": 1 },
+        { "name": "TIPO DE TRANSACAO", "index": 94, "size": 1 },
+        { "name": "VALOR BRUTO DO RV", "index": 95, "size": 15 },
+        { "name": "VALOR DA TAXA DE DESCONTO", "index": 110, "size": 15 },
+        { "name": "NUMERO DA PARCELA TOTAL", "index": 125, "size": 5 },
+        { "name": "STATUS DO CREDITO", "index": 130, "size": 2 },
+        { "name": "NUMERO DO PV ORIGINAL", "index": 132, "size": 9 }
+      ]
+    },
+    "035": {
+      "name": "Ajustes Net e Desagendamentos",
+      "fields": [
+        { "name": "TIPO DE REGISTRO", "index": 1, "size": 3 },
+        { "name": "NUMERO DO PV AJUSTADO", "index": 4, "size": 9 },
+        { "name": "NUMERO DO RV AJUSTADO", "index": 13, "size": 9 },
+        { "name": "DATA DO AJUSTE", "index": 22, "size": 8 },
+        { "name": "VALOR DO AJUSTE", "index": 30, "size": 15 },
+        { "name": "DEBITO_CREDITO", "index": 45, "size": 1 },
+        { "name": "MOTIVO DO AJUSTE CODIGO", "index": 46, "size": 2 },
+        { "name": "MOTIVO DO AJUSTE DESCRICAO", "index": 48, "size": 28 },
+        { "name": "NUMERO DO CARTAO", "index": 76, "size": 16 },
+        { "name": "DATA DA TRANSACAO", "index": 92, "size": 8 },
+        { "name": "NUMERO DO RV ORIGINAL", "index": 100, "size": 9 },
+        { "name": "NUMERO REFERENCIA CARTA", "index": 109, "size": 15 },
+        { "name": "DATA DA CARTA", "index": 124, "size": 8 },
+        { "name": "MES DE REFERENCIA", "index": 132, "size": 6 },
+        { "name": "NUMERO DO PV ORIGINAL", "index": 138, "size": 9 },
+        { "name": "DATA RV ORIGINAL", "index": 147, "size": 8 },
+        { "name": "VALOR DA TRANSACAO", "index": 155, "size": 15 },
+        { "name": "TIPO AJUSTE", "index": 170, "size": 1 },
+        { "name": "DATA DO CREDITO", "index": 171, "size": 8 },
+        { "name": "NOVO VALOR DA PARCELA", "index": 179, "size": 15 },
+        { "name": "VALOR ORIGINAL DA PARCELA", "index": 194, "size": 15 },
+        { "name": "VALOR BRUTO RESUMO VENDAS", "index": 209, "size": 15 },
+        { "name": "VALOR CANCELAMENTO SOLICITADO", "index": 224, "size": 15 },
+        { "name": "NUMERO DO NSU", "index": 239, "size": 12 },
+        { "name": "NUMERO DA AUTORIZACAO", "index": 251, "size": 6 },
+        { "name": "TIPO DE DEBITO", "index": 257, "size": 1 },
+        { "name": "NUMERO ORDEM DE DEBITO", "index": 258, "size": 11 },
+        { "name": "VALOR DO DEBITO TOTAL", "index": 269, "size": 15 },
+        { "name": "VALOR PENDENTE", "index": 284, "size": 15 },
+        { "name": "BANDEIRA RV ORIGEM", "index": 299, "size": 1 },
+        { "name": "BANDEIRA RV AJUSTADO", "index": 300, "size": 1 },
+        { "name": "NUMERO PARCELA RV AJUSTADO", "index": 301, "size": 2 },
+        { "name": "NUMERO PARCELA RV ORIGINAL", "index": 303, "size": 2 },
+        { "name": "DATA RV AJUSTADO", "index": 305, "size": 8 },
+        { "name": "MOTIVO AJUSTE CODIGO FINAL", "index": 313, "size": 4 }
+      ]
+    },
+    "053": {
+      "name": "Ajustes NET e desagendamentos",
+      "fields": [
+        { "name": "TIPO DE REGISTRO", "index": 1, "size": 3 },
+        { "name": "NUMERO DO CARTAO", "index": 4, "size": 16 },
+        { "name": "DATA DA TRANSACAO", "index": 20, "size": 8 },
+        { "name": "NUMERO DO RV ORIGINAL", "index": 28, "size": 9 },
+        { "name": "NUMERO PV ORIGINAL", "index": 37, "size": 9 },
+        { "name": "VALOR DA TRANSACAO", "index": 46, "size": 15 },
+        { "name": "NUMERO DO NSU", "index": 61, "size": 12 },
+        { "name": "NUMERO DA AUTORIZACAO", "index": 73, "size": 6 },
+        { "name": "TID", "index": 79, "size": 20 },
+        { "name": "NUMERO DO PEDIDO", "index": 99, "size": 30 }
+      ]
+    },
+    "036": {
+      "name": "Antecipacoes",
+      "fields": [
+        { "name": "TIPO DE REGISTRO", "index": 1, "size": 3 },
+        { "name": "NUMERO DO PV", "index": 4, "size": 9 },
+        { "name": "NUMERO DO DOCUMENTO", "index": 13, "size": 11 },
+        { "name": "DATA DO LANCAMENTO", "index": 24, "size": 8 },
+        { "name": "VALOR DO LANCAMENTO", "index": 32, "size": 15 },
+        { "name": "CREDITO_DEBITO", "index": 47, "size": 1 },
+        { "name": "BANCO", "index": 48, "size": 3 },
+        { "name": "AGENCIA", "index": 51, "size": 6 },
+        { "name": "CONTA CORRENTE", "index": 57, "size": 11 },
+        { "name": "NUMERO DO RV CORRESPONDENTE", "index": 68, "size": 9 },
+        { "name": "DATA DO RV CORRESPONDENTE", "index": 77, "size": 8 },
+        { "name": "VALOR DO CREDITO ORIGINAL", "index": 85, "size": 15 },
+        { "name": "DATA DO VENCIMENTO ORIGINAL", "index": 100, "size": 8 },
+        { "name": "NUMERO DA PARCELA TOTAL", "index": 108, "size": 5 },
+        { "name": "VALOR BRUTO", "index": 113, "size": 15 },
+        { "name": "VALOR DA TAXA DE DESCONTO", "index": 128, "size": 15 },
+        { "name": "NUMERO DO PV ORIGINAL", "index": 143, "size": 9 },
+        { "name": "BANDEIRA", "index": 152, "size": 1 }
+      ]
+    },
+    "037": {
+      "name": "Totalizador de creditos",
+      "fields": [
+        { "name": "TIPO DE REGISTRO", "index": 1, "size": 3 },
+        { "name": "NUMERO DO PV", "index": 4, "size": 9 },
+        { "name": "BRANCOS_1", "index": 13, "size": 7 },
+        { "name": "DATA DO CREDITO", "index": 20, "size": 8 },
+        { "name": "VALOR TOTAL DO CREDITO", "index": 28, "size": 15 },
+        { "name": "BRANCOS_2", "index": 43, "size": 1 },
+        { "name": "NUMERO DO BANCO", "index": 44, "size": 3 },
+        { "name": "NUMERO DA AGENCIA", "index": 47, "size": 6 },
+        { "name": "NUMERO DA CONTA CORRENTE", "index": 53, "size": 11 },
+        { "name": "DATA GERACAO ARQUIVO", "index": 64, "size": 8 },
+        { "name": "DATA DO CREDITO ANTECIPADO", "index": 72, "size": 8 },
+        { "name": "VALOR TOTAL CREDITOS ANTECIPADOS", "index": 80, "size": 15 }
+      ]
+    },
+    "038": {
+      "name": "Ajustes a debito",
+      "fields": [
+        { "name": "TIPO DE REGISTRO", "index": 1, "size": 3 },
+        { "name": "NUMERO DO PV", "index": 4, "size": 9 },
+        { "name": "NUMERO DO DOCUMENTO", "index": 13, "size": 11 },
+        { "name": "DATA DA EMISSAO", "index": 24, "size": 8 },
+        { "name": "VALOR DO DEBITO", "index": 32, "size": 15 },
+        { "name": "DEBITO_CREDITO", "index": 47, "size": 1 },
+        { "name": "BANCO", "index": 48, "size": 3 },
+        { "name": "AGENCIA", "index": 51, "size": 6 },
+        { "name": "CONTA CORRENTE", "index": 57, "size": 11 },
+        { "name": "NUMERO DO RV ORIGINAL", "index": 68, "size": 9 },
+        { "name": "DATA DO RV ORIGINAL", "index": 77, "size": 8 },
+        { "name": "VALOR DO CREDITO ORIGINAL", "index": 85, "size": 15 },
+        { "name": "MOTIVO DEBITO CODIGO", "index": 100, "size": 2 },
+        { "name": "MOTIVO DEBITO DESCRICAO", "index": 102, "size": 28 },
+        { "name": "NUMERO DO CARTAO", "index": 130, "size": 16 },
+        { "name": "NUMERO REFERENCIA CARTA", "index": 146, "size": 15 },
+        { "name": "MES REFERENCIA", "index": 161, "size": 6 },
+        { "name": "DATA DA CARTA", "index": 167, "size": 8 },
+        { "name": "VALOR CANCELAMENTO SOLICITADO", "index": 175, "size": 15 },
+        { "name": "NUMERO DO PROCESSO", "index": 190, "size": 15 },
+        { "name": "NUMERO DO PV ORIGINAL", "index": 205, "size": 9 },
+        { "name": "DATA TRANSACAO", "index": 214, "size": 8 },
+        { "name": "NUMERO DO NSU", "index": 222, "size": 12 },
+        { "name": "NUMERO RESUMO DEBITO", "index": 234, "size": 9 },
+        { "name": "DATA DO DEBITO", "index": 243, "size": 8 },
+        { "name": "VALOR TRANSACAO ORIGINAL", "index": 251, "size": 15 },
+        { "name": "NUMERO DA AUTORIZACAO", "index": 266, "size": 6 },
+        { "name": "TIPO DE DEBITO", "index": 272, "size": 1 },
+        { "name": "VALOR DEBITO TOTAL", "index": 273, "size": 15 },
+        { "name": "VALOR PENDENTE", "index": 288, "size": 15 },
+        { "name": "BANDEIRA RV ORIGEM", "index": 303, "size": 1 },
+        { "name": "MOTIVO DEBITO CODIGO FINAL", "index": 304, "size": 4 }
+      ]
+    },
+    "054": {
+      "name": "Ajustes a debito e-commerce",
+      "fields": [
+        { "name": "TIPO DE REGISTRO", "index": 1, "size": 3 },
+        { "name": "NUMERO DO RV ORIGINAL", "index": 4, "size": 9 },
+        { "name": "NUMERO DO CARTAO", "index": 13, "size": 16 },
+        { "name": "NUMERO DO PV ORIGINAL", "index": 29, "size": 9 },
+        { "name": "DATA TRANSACAO", "index": 38, "size": 8 },
+        { "name": "NUMERO DO NSU", "index": 46, "size": 12 },
+        { "name": "VALOR TRANSACAO ORIGINAL", "index": 58, "size": 15 },
+        { "name": "NUMERO DA AUTORIZACAO", "index": 73, "size": 6 },
+        { "name": "TID", "index": 79, "size": 20 },
+        { "name": "NUMERO DO PEDIDO", "index": 99, "size": 30 }
+      ]
+    },
+    "040": {
+      "name": "Serasa",
+      "fields": [
+        { "name": "TIPO DE REGISTRO", "index": 1, "size": 3 },
+        { "name": "NUMERO DO PV", "index": 4, "size": 9 },
+        { "name": "QUANTIDADE CONSULTAS", "index": 13, "size": 5 },
+        { "name": "VALOR TOTAL CONSULTAS", "index": 18, "size": 15 },
+        { "name": "DATA INICIO PERIODO", "index": 33, "size": 8 },
+        { "name": "DATA FIM PERIODO", "index": 41, "size": 8 },
+        { "name": "VALOR POR CONSULTA", "index": 49, "size": 15 }
+      ]
+    },
+    "041": {
+      "name": "AVS",
+      "fields": [
+        { "name": "TIPO DE REGISTRO", "index": 1, "size": 3 },
+        { "name": "NUMERO DO PV", "index": 4, "size": 9 },
+        { "name": "QUANTIDADE CONSULTAS", "index": 13, "size": 5 },
+        { "name": "VALOR TOTAL CONSULTAS", "index": 18, "size": 15 },
+        { "name": "DATA INICIO PERIODO", "index": 33, "size": 8 },
+        { "name": "DATA FIM PERIODO", "index": 41, "size": 8 },
+        { "name": "VALOR POR CONSULTA", "index": 49, "size": 15 }
+      ]
+    },
+    "042": {
+      "name": "Secure Code",
+      "fields": [
+        { "name": "TIPO DE REGISTRO", "index": 1, "size": 3 },
+        { "name": "NUMERO DO PV", "index": 4, "size": 9 },
+        { "name": "QUANTIDADE CONSULTAS", "index": 13, "size": 5 },
+        { "name": "VALOR TOTAL CONSULTAS", "index": 18, "size": 15 },
+        { "name": "DATA INICIO PERIODO", "index": 33, "size": 8 },
+        { "name": "DATA FIM PERIODO", "index": 41, "size": 8 },
+        { "name": "VALOR POR CONSULTA", "index": 49, "size": 15 },
+        { "name": "BANDEIRA", "index": 64, "size": 1 }
+      ]
+    },
+    "043": {
+      "name": "Ajustes a Creditos",
+      "fields": [
+        { "name": "TIPO DE REGISTRO", "index": 1, "size": 3 },
+        { "name": "NUMERO DO PV CREDITADO", "index": 4, "size": 9 },
+        { "name": "NUMERO RESUMO CREDITO", "index": 13, "size": 9 },
+        { "name": "NUMERO DO DOCUMENTO", "index": 22, "size": 11 },
+        { "name": "DATA DA EMISSAO", "index": 33, "size": 8 },
+        { "name": "DATA DO CREDITO", "index": 41, "size": 8 },
+        { "name": "VALOR DO CREDITO", "index": 49, "size": 15 },
+        { "name": "CREDITO_DEBITO", "index": 64, "size": 1 },
+        { "name": "BANCO", "index": 65, "size": 3 },
+        { "name": "AGENCIA", "index": 68, "size": 6 },
+        { "name": "CONTA CORRENTE", "index": 74, "size": 11 },
+        { "name": "MOTIVO CREDITO CODIGO", "index": 85, "size": 2 },
+        { "name": "MOTIVO CREDITO DESCRICAO", "index": 87, "size": 28 },
+        { "name": "BANDEIRA", "index": 115, "size": 1 },
+        { "name": "MOTIVO CREDITO CODIGO FINAL", "index": 116, "size": 4 }
+      ]
+    },
+    "044": {
+      "name": "Debitos Pendentes",
+      "fields": [
+        { "name": "TIPO DE REGISTRO", "index": 1, "size": 3 },
+        { "name": "NUMERO DO PV", "index": 4, "size": 9 },
+        { "name": "NUMERO ORDEM DE DEBITO", "index": 13, "size": 11 },
+        { "name": "DATA DA OD", "index": 24, "size": 8 },
+        { "name": "VALOR DA OD", "index": 32, "size": 15 },
+        { "name": "MOTIVO AJUSTE CODIGO", "index": 47, "size": 2 },
+        { "name": "MOTIVO AJUSTE DESCRICAO", "index": 49, "size": 28 },
+        { "name": "NUMERO DO CARTAO", "index": 77, "size": 16 },
+        { "name": "NUMERO DO NSU", "index": 93, "size": 12 },
+        { "name": "DATA TRANSACAO ORIGINAL", "index": 105, "size": 8 },
+        { "name": "NUMERO DA AUTORIZACAO", "index": 113, "size": 6 },
+        { "name": "VALOR TRANSACAO ORIGINAL", "index": 119, "size": 15 },
+        { "name": "NUMERO DO RV ORIGINAL", "index": 134, "size": 9 },
+        { "name": "DATA DO RV ORIGINAL", "index": 143, "size": 8 },
+        { "name": "NUMERO DO PV ORIGINAL", "index": 151, "size": 9 },
+        { "name": "NUMERO REFERENCIA CARTA", "index": 160, "size": 15 },
+        { "name": "DATA DA CARTA", "index": 175, "size": 8 },
+        { "name": "NUMERO PROCESSO CHARGEBACK", "index": 183, "size": 15 },
+        { "name": "MES REFERENCIA", "index": 198, "size": 6 },
+        { "name": "VALOR COMPENSADO", "index": 204, "size": 15 },
+        { "name": "DATA DO PAGAMENTO", "index": 219, "size": 8 },
+        { "name": "VALOR PENDENTE DEBITO", "index": 227, "size": 15 },
+        { "name": "NUMERO PROCESSO RETENCAO", "index": 242, "size": 15 },
+        { "name": "MEIO COMPENSACAO CODIGO", "index": 257, "size": 2 },
+        { "name": "MEIO COMPENSACAO DESCRICAO", "index": 259, "size": 28 },
+        { "name": "BANDEIRA", "index": 287, "size": 1 },
+        { "name": "MOTIVO AJUSTE CODIGO FINAL", "index": 288, "size": 4 }
+      ]
+    },
+    "055": {
+      "name": "Debitos Pendentes E-commerce",
+      "fields": [
+        { "name": "TIPO DE REGISTRO", "index": 1, "size": 3 },
+        { "name": "NUMERO DO CARTAO", "index": 4, "size": 16 },
+        { "name": "NUMERO DO NSU", "index": 20, "size": 12 },
+        { "name": "DATA TRANSACAO ORIGINAL", "index": 32, "size": 8 },
+        { "name": "NUMERO DA AUTORIZACAO", "index": 40, "size": 6 },
+        { "name": "VALOR TRANSACAO ORIGINAL", "index": 46, "size": 15 },
+        { "name": "NUMERO DO RV ORIGINAL", "index": 61, "size": 9 },
+        { "name": "NUMERO DO PV ORIGINAL", "index": 70, "size": 9 },
+        { "name": "TID", "index": 79, "size": 20 },
+        { "name": "NUMERO DO PEDIDO", "index": 99, "size": 30 }
+      ]
+    },
+    "045": {
+      "name": "Debitos Liquidados",
+      "fields": [
+        { "name": "TIPO DE REGISTRO", "index": 1, "size": 3 },
+        { "name": "NUMERO DO PV", "index": 4, "size": 9 },
+        { "name": "NUMERO ORDEM DE DEBITO", "index": 13, "size": 11 },
+        { "name": "DATA DA OD", "index": 24, "size": 8 },
+        { "name": "VALOR DA OD", "index": 32, "size": 15 },
+        { "name": "MOTIVO AJUSTE CODIGO", "index": 47, "size": 2 },
+        { "name": "MOTIVO AJUSTE DESCRICAO", "index": 49, "size": 28 },
+        { "name": "NUMERO DO CARTAO", "index": 77, "size": 16 },
+        { "name": "NUMERO DO NSU", "index": 93, "size": 12 },
+        { "name": "DATA TRANSACAO ORIGINAL", "index": 105, "size": 8 },
+        { "name": "NUMERO DA AUTORIZACAO", "index": 113, "size": 6 },
+        { "name": "VALOR TRANSACAO ORIGINAL", "index": 119, "size": 15 },
+        { "name": "NUMERO DO RV ORIGINAL", "index": 134, "size": 9 },
+        { "name": "DATA DO RV ORIGINAL", "index": 143, "size": 8 },
+        { "name": "NUMERO DO PV ORIGINAL", "index": 151, "size": 9 },
+        { "name": "NUMERO REFERENCIA CARTA", "index": 160, "size": 15 },
+        { "name": "DATA DA CARTA", "index": 175, "size": 8 },
+        { "name": "NUMERO PROCESSO CHARGEBACK", "index": 183, "size": 15 },
+        { "name": "MES REFERENCIA", "index": 198, "size": 6 },
+        { "name": "VALOR LIQUIDADO", "index": 204, "size": 15 },
+        { "name": "DATA DA LIQUIDACAO", "index": 219, "size": 8 },
+        { "name": "NUMERO PROCESSO RETENCAO", "index": 227, "size": 15 },
+        { "name": "MEIO COMPENSACAO CODIGO", "index": 242, "size": 2 },
+        { "name": "MEIO COMPENSACAO DESCRICAO", "index": 244, "size": 28 },
+        { "name": "BANDEIRA", "index": 272, "size": 1 },
+        { "name": "MOTIVO AJUSTE CODIGO FINAL", "index": 273, "size": 4 },
+        { "name": "VALOR CANCELAMENTO SOLICITADO", "index": 277, "size": 15 }
+      ]
+    },
+    "056": {
+      "name": "Debitos Liquidados E-commerce",
+      "fields": [
+        { "name": "TIPO DE REGISTRO", "index": 1, "size": 3 },
+        { "name": "NUMERO DO CARTAO", "index": 4, "size": 16 },
+        { "name": "NUMERO DO NSU", "index": 20, "size": 12 },
+        { "name": "DATA TRANSACAO ORIGINAL", "index": 32, "size": 8 },
+        { "name": "NUMERO DA AUTORIZACAO", "index": 40, "size": 6 },
+        { "name": "VALOR TRANSACAO ORIGINAL", "index": 46, "size": 15 },
+        { "name": "NUMERO DO RV ORIGINAL", "index": 61, "size": 9 },
+        { "name": "NUMERO DO PV ORIGINAL", "index": 70, "size": 9 },
+        { "name": "TID", "index": 79, "size": 20 },
+        { "name": "NUMERO DO PEDIDO", "index": 99, "size": 30 }
+      ]
+    },
+    "046": {
+      "name": "Transacoes Negociadas e Liquidadas",
+      "fields": [
+        { "name": "TIPO DE REGISTRO", "index": 1, "size": 3 },
+        { "name": "NUMERO DO ESTABELECIMENTO", "index": 4, "size": 9 },
+        { "name": "NUMERO DOCUMENTO OC", "index": 13, "size": 11 },
+        { "name": "VALOR OC", "index": 24, "size": 17 },
+        { "name": "DATA LANCAMENTO OC", "index": 41, "size": 8 },
+        { "name": "NUMERO ESTABELECIMENTO ORIGINAL", "index": 49, "size": 9 },
+        { "name": "NUMERO RESUMO VENDA", "index": 58, "size": 9 },
+        { "name": "DATA VENDA RV", "index": 67, "size": 8 },
+        { "name": "TIPO TRANSACAO", "index": 75, "size": 1 },
+        { "name": "CODIGO BANDEIRA", "index": 76, "size": 1 },
+        { "name": "TIPO NEGOCIACAO", "index": 77, "size": 1 },
+        { "name": "NUMERO CONTRATO NEGOCIACAO", "index": 78, "size": 17 },
+        { "name": "CNPJ PARCEIRO", "index": 95, "size": 15 },
+        { "name": "NUMERO DOCUMENTO OC GERADO", "index": 110, "size": 11 },
+        { "name": "VALOR NEGOCIADO", "index": 121, "size": 17 },
+        { "name": "DATA ATUALIZACAO CONTRATO", "index": 138, "size": 8 },
+        { "name": "DATA LIQUIDACAO", "index": 146, "size": 8 },
+        { "name": "BANCO", "index": 154, "size": 3 },
+        { "name": "AGENCIA", "index": 157, "size": 6 },
+        { "name": "CONTA", "index": 163, "size": 11 },
+        { "name": "STATUS CREDITO", "index": 174, "size": 2 },
+        { "name": "NUMERO PARCELA", "index": 176, "size": 2 },
+        { "name": "DATA ORIGINAL CONTRATO", "index": 178, "size": 8 },
+        { "name": "NUMERO CONTRATO CIP", "index": 186, "size": 19 }
+      ]
+    },
+    "064": {
+      "name": "Pagamento suspenso",
+      "fields": [
+        { "name": "TIPO DE REGISTRO", "index": 1, "size": 3 },
+        { "name": "NUMERO DO ESTABELECIMENTO", "index": 4, "size": 9 },
+        { "name": "NUMERO ORDEM CREDITO", "index": 13, "size": 11 },
+        { "name": "VALOR ORDEM CREDITO", "index": 24, "size": 17 },
+        { "name": "DATA LANCAMENTO OC", "index": 41, "size": 8 },
+        { "name": "DATA VENCIMENTO ORIGINAL", "index": 49, "size": 8 },
+        { "name": "NUMERO RESUMO VENDA", "index": 57, "size": 9 },
+        { "name": "DATA RESUMO VENDA", "index": 66, "size": 8 },
+        { "name": "DATA SUSPENSAO CREDITO", "index": 74, "size": 8 },
+        { "name": "TIPO PAGAMENTO", "index": 82, "size": 1 },
+        { "name": "CODIGO BANDEIRA", "index": 83, "size": 1 },
+        { "name": "NUMERO CONTRATO REDE", "index": 84, "size": 17 },
+        { "name": "DATA ATUALIZACAO CONTRATO", "index": 101, "size": 8 },
+        { "name": "NUMERO PARCELA", "index": 109, "size": 2 },
+        { "name": "DATA ORIGINAL CONTRATO", "index": 111, "size": 8 },
+        { "name": "NUMERO CONTRATO CIP", "index": 119, "size": 19 }
+      ]
+    },
+    "047": {
+      "name": "Transacoes em negociacao",
+      "fields": [
+        { "name": "TIPO DE REGISTRO", "index": 1, "size": 3 },
+        { "name": "NUMERO DO ESTABELECIMENTO", "index": 4, "size": 9 },
+        { "name": "NUMERO DOCUMENTO OC", "index": 13, "size": 11 },
+        { "name": "VALOR OC", "index": 24, "size": 17 },
+        { "name": "DATA LANCAMENTO OC", "index": 41, "size": 8 },
+        { "name": "NUMERO ESTABELECIMENTO ORIGINAL", "index": 49, "size": 9 },
+        { "name": "NUMERO RESUMO VENDA", "index": 58, "size": 9 },
+        { "name": "DATA VENDA RV", "index": 67, "size": 8 },
+        { "name": "TIPO TRANSACAO", "index": 75, "size": 1 },
+        { "name": "CODIGO BANDEIRA", "index": 76, "size": 1 },
+        { "name": "TIPO NEGOCIACAO", "index": 77, "size": 1 },
+        { "name": "NUMERO CONTRATO NEGOCIACAO", "index": 78, "size": 17 },
+        { "name": "CNPJ PARCEIRO", "index": 95, "size": 15 },
+        { "name": "NUMERO DOCUMENTO OC GERADO", "index": 110, "size": 11 },
+        { "name": "VALOR NEGOCIADO", "index": 121, "size": 17 },
+        { "name": "DATA ATUALIZACAO CONTRATO", "index": 138, "size": 8 },
+        { "name": "DATA LIQUIDACAO", "index": 146, "size": 8 },
+        { "name": "BANCO", "index": 154, "size": 3 },
+        { "name": "AGENCIA", "index": 157, "size": 6 },
+        { "name": "CONTA", "index": 163, "size": 11 },
+        { "name": "STATUS CREDITO", "index": 174, "size": 2 },
+        { "name": "NUMERO PARCELA", "index": 176, "size": 2 },
+        { "name": "DATA ORIGINAL CONTRATO", "index": 178, "size": 8 },
+        { "name": "NUMERO CONTRATO CIP", "index": 186, "size": 19 }
+      ]
+    },
+    "048": {
+      "name": "Negociacoes desfeitas",
+      "fields": [
+        { "name": "TIPO DE REGISTRO", "index": 1, "size": 3 },
+        { "name": "NUMERO DO ESTABELECIMENTO", "index": 4, "size": 9 },
+        { "name": "NUMERO DOCUMENTO OC", "index": 13, "size": 11 },
+        { "name": "VALOR OC", "index": 24, "size": 17 },
+        { "name": "DATA LANCAMENTO OC", "index": 41, "size": 8 },
+        { "name": "NUMERO ESTABELECIMENTO ORIGINAL", "index": 49, "size": 9 },
+        { "name": "NUMERO RESUMO VENDA", "index": 58, "size": 9 },
+        { "name": "DATA VENDA RV", "index": 67, "size": 8 },
+        { "name": "TIPO TRANSACAO", "index": 75, "size": 1 },
+        { "name": "CODIGO BANDEIRA", "index": 76, "size": 1 },
+        { "name": "TIPO NEGOCIACAO", "index": 77, "size": 1 },
+        { "name": "NUMERO CONTRATO NEGOCIACAO", "index": 78, "size": 17 },
+        { "name": "CNPJ PARCEIRO", "index": 95, "size": 15 },
+        { "name": "NUMERO DOCUMENTO OC GERADO", "index": 110, "size": 11 },
+        { "name": "VALOR NEGOCIADO", "index": 121, "size": 17 },
+        { "name": "DATA ATUALIZACAO CONTRATO", "index": 138, "size": 8 },
+        { "name": "DATA LIQUIDACAO", "index": 146, "size": 8 },
+        { "name": "BANCO", "index": 154, "size": 3 },
+        { "name": "AGENCIA", "index": 157, "size": 6 },
+        { "name": "CONTA", "index": 163, "size": 11 },
+        { "name": "STATUS CREDITO", "index": 174, "size": 2 },
+        { "name": "NUMERO PARCELA", "index": 176, "size": 2 },
+        { "name": "DATA ORIGINAL CONTRATO", "index": 178, "size": 8 },
+        { "name": "NUMERO CONTRATO CIP", "index": 186, "size": 19 },
+        { "name": "DATA CANCELAMENTO CONTRATO", "index": 205, "size": 8 }
+      ]
+    },
+    "049": {
+      "name": "Desagendamento de parcelas",
+      "fields": [
+        { "name": "TIPO DE REGISTRO", "index": 1, "size": 3 },
+        { "name": "NUMERO DO PV ORIGINAL", "index": 4, "size": 9 },
+        { "name": "NUMERO DO RV ORIGINAL", "index": 13, "size": 9 },
+        { "name": "NUMERO REFERENCIA", "index": 22, "size": 15 },
+        { "name": "DATA DO CREDITO", "index": 37, "size": 8 },
+        { "name": "NOVO VALOR PARCELA", "index": 45, "size": 15 },
+        { "name": "VALOR ORIGINAL PARCELA", "index": 60, "size": 15 },
+        { "name": "VALOR DO AJUSTE", "index": 75, "size": 15 },
+        { "name": "DATA CANCELAMENTO", "index": 90, "size": 8 },
+        { "name": "VALOR DO RV ORIGINAL", "index": 98, "size": 15 },
+        { "name": "VALOR CANCELAMENTO SOLICITADO", "index": 113, "size": 15 },
+        { "name": "NUMERO DO CARTAO", "index": 128, "size": 16 },
+        { "name": "DATA TRANSACAO", "index": 144, "size": 8 },
+        { "name": "NSU", "index": 152, "size": 12 },
+        { "name": "TIPO DE DEBITO", "index": 164, "size": 1 },
+        { "name": "NUMERO PARCELA", "index": 165, "size": 2 },
+        { "name": "BANDEIRA", "index": 167, "size": 1 }
+      ]
+    },
+    "069": {
+      "name": "Desagendamento de parcelas",
+      "fields": [
+        { "name": "TIPO DE REGISTRO", "index": 1, "size": 3 },
+        { "name": "NUMERO DO PV ORIGINAL", "index": 4, "size": 9 },
+        { "name": "NUMERO DO RV ORIGINAL", "index": 13, "size": 9 },
+        { "name": "DATA RV ORIGINAL", "index": 22, "size": 8 },
+        { "name": "NUMERO NOVO PV AJUSTADO", "index": 30, "size": 9 },
+        { "name": "NUMERO NOVO RV AJUSTADO", "index": 39, "size": 9 },
+        { "name": "NOVO VALOR PARCELA", "index": 48, "size": 15 },
+        { "name": "VALOR ORIGINAL PARCELA", "index": 63, "size": 15 },
+        { "name": "NUMERO REFERENCIA", "index": 78, "size": 15 },
+        { "name": "DATA CREDITO RV AJUSTADO", "index": 93, "size": 8 },
+        { "name": "VALOR DO AJUSTE", "index": 101, "size": 15 },
+        { "name": "NUMERO PARCELA RV ORIGINAL", "index": 116, "size": 2 },
+        { "name": "DATA CANCELAMENTO", "index": 118, "size": 8 },
+        { "name": "VALOR CANCELAMENTO SOLICITADO", "index": 126, "size": 15 },
+        { "name": "NUMERO DO CARTAO", "index": 141, "size": 16 },
+        { "name": "DATA TRANSACAO", "index": 157, "size": 8 },
+        { "name": "NSU", "index": 165, "size": 12 },
+        { "name": "TIPO DE DEBITO", "index": 177, "size": 1 },
+        { "name": "NUMERO PARCELA RV AJUSTADO", "index": 178, "size": 2 },
+        { "name": "BANDEIRA RV AJUSTADO", "index": 180, "size": 1 },
+        { "name": "DATA RV AJUSTADO", "index": 181, "size": 8 },
+        { "name": "TIPO NEGOCIACAO", "index": 189, "size": 1 },
+        { "name": "NUMERO CONTRATO NEGOCIACAO", "index": 190, "size": 17 },
+        { "name": "CNPJ PARCEIRO", "index": 207, "size": 15 },
+        { "name": "DATA NEGOCIACAO", "index": 222, "size": 8 }
+      ]
+    },
+    "057": {
+      "name": "Desagendamento de parcelas E-commerce",
+      "fields": [
+        { "name": "TIPO DE REGISTRO", "index": 1, "size": 3 },
+        { "name": "NUMERO DO PV ORIGINAL", "index": 4, "size": 9 },
+        { "name": "NUMERO DO RV ORIGINAL", "index": 13, "size": 9 },
+        { "name": "VALOR DO RV ORIGINAL", "index": 22, "size": 15 },
+        { "name": "NUMERO DO CARTAO", "index": 37, "size": 16 },
+        { "name": "DATA TRANSACAO", "index": 53, "size": 8 },
+        { "name": "NSU", "index": 61, "size": 12 },
+        { "name": "TID", "index": 73, "size": 20 },
+        { "name": "NUMERO DO PEDIDO", "index": 93, "size": 30 }
+      ]
+    },
+    "063": {
+      "name": "Cancelamento de venda via PIX",
+      "fields": [
+        { "name": "TIPO DE REGISTRO", "index": 1, "size": 3 },
+        { "name": "NUMERO DO PV", "index": 4, "size": 9 },
+        { "name": "NUMERO ORDEM DE DEBITO", "index": 13, "size": 11 },
+        { "name": "ID INTERNO COBRANCA", "index": 24, "size": 20 }
+      ]
+    },
+    "066": {
+      "name": "Reserva Tecnica",
+      "fields": [
+        { "name": "TIPO DE REGISTRO", "index": 1, "size": 3 },
+        { "name": "NUMERO DO PV", "index": 4, "size": 9 },
+        { "name": "NUMERO DO RV ORIGINAL", "index": 13, "size": 9 },
+        { "name": "DATA RV ORIGINAL", "index": 22, "size": 8 },
+        { "name": "BANDEIRA", "index": 30, "size": 1 },
+        { "name": "NUMERO DA PARCELA", "index": 31, "size": 2 },
+        { "name": "DATA VENCIMENTO", "index": 33, "size": 8 },
+        { "name": "NUMERO DOCUMENTO OC", "index": 41, "size": 11 },
+        { "name": "NUMERO DOCUMENTO OC REFERENCIA", "index": 52, "size": 11 },
+        { "name": "VALOR ORDEM CREDITO", "index": 63, "size": 15 },
+        { "name": "DATA INCLUSAO RESERVA", "index": 78, "size": 8 },
+        { "name": "DATA EXCLUSAO RESERVA", "index": 86, "size": 8 },
+        { "name": "BANCO", "index": 94, "size": 3 },
+        { "name": "AGENCIA", "index": 97, "size": 6 },
+        { "name": "CONTA", "index": 103, "size": 11 },
+        { "name": "STATUS RESERVA", "index": 114, "size": 1 }
+      ]
+    },
+    "050": {
+      "name": "Totalizador Matriz",
+      "fields": [
+        { "name": "TIPO DE REGISTRO", "index": 1, "size": 3 },
+        { "name": "NUMERO PV MATRIZ", "index": 4, "size": 9 },
+        { "name": "QUANTIDADE RESUMOS", "index": 13, "size": 6 },
+        { "name": "VALOR TOTAL CREDITOS", "index": 19, "size": 15 },
+        { "name": "QUANTIDADE CREDITOS ANTECIPADOS", "index": 34, "size": 6 },
+        { "name": "VALOR TOTAL ANTECIPADO", "index": 40, "size": 15 },
+        { "name": "QUANTIDADE AJUSTES CREDITO", "index": 55, "size": 4 },
+        { "name": "VALOR TOTAL AJUSTES CREDITO", "index": 59, "size": 15 },
+        { "name": "QUANTIDADE AJUSTES DEBITO", "index": 74, "size": 6 },
+        { "name": "VALOR TOTAL AJUSTES DEBITO", "index": 80, "size": 15 }
+      ]
+    },
+    "052": {
+      "name": "Trailer do arquivo",
+      "fields": [
+        { "name": "TIPO DE REGISTRO", "index": 1, "size": 3 },
+        { "name": "QTDE MATRIZES", "index": 4, "size": 4 },
+        { "name": "QTDE REGISTROS", "index": 8, "size": 6 },
+        { "name": "PV SOLICITANTE", "index": 14, "size": 9 },
+        { "name": "QTDE CREDITOS NORMAIS", "index": 23, "size": 4 },
+        { "name": "VALOR TOTAL RVS", "index": 27, "size": 15 },
+        { "name": "QTDE CREDITO ANTECIPADO", "index": 42, "size": 6 },
+        { "name": "VALOR TOTAL ANTECIPADO", "index": 48, "size": 15 },
+        { "name": "QTDE AJUSTES CREDITO", "index": 63, "size": 4 },
+        { "name": "VALOR TOTAL AJUSTES CREDITO", "index": 67, "size": 15 },
+        { "name": "QTDE AJUSTES DEBITO", "index": 82, "size": 4 },
+        { "name": "VALOR TOTAL DEBITO", "index": 86, "size": 15 }
+      ]
+    }
+  }
+}

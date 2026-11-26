@@ -1,10 +1,5 @@
 {
-  "name": "Febraban - CNAB 750 V2.1 - Remessa",
-  "icon": "https://gridparser.com/layout_icons/febraban.png",
-  "extension": "TXT",
-  "validation1": { "value": "FEBRABAN", "index": 10, "size": 8 },
-  "validation2": { "value": "V1.6", "index": 20, "size": 4 },
-  "validation3": { "value": "0", "index": 1, "size": 1 },
+  "icon": "febraban.png",
   "registers": {
     "0": {
       "name": "Header",

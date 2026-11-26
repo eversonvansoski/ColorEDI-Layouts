@@ -1,0 +1,1777 @@
+{
+  "icon": "rede.png",
+  "validation1": { "value": "REDECARD", "index": 12, "size": 8 },
+  "validation2": { "value": "EXTRATO DE MOVIMENTO DE VENDAS", "index": 20, "size": 30 },
+  "registers": {
+    "002": {
+      "name": "Header do Arquivo",
+      "fields": [
+        {
+          "name": "Tipo de registro",
+          "index": 1,
+          "size": 3
+        },
+        {
+          "name": "Data de emissão (DDMMAAAA)",
+          "index": 4,
+          "size": 8
+        },
+        {
+          "name": "Rede",
+          "index": 12,
+          "size": 8
+        },
+        {
+          "name": "Extrato Eletrônico de Vendas",
+          "index": 20,
+          "size": 30
+        },
+        {
+          "name": "Nome comercial (grupo/matriz)",
+          "index": 50,
+          "size": 22
+        },
+        {
+          "name": "Sequência do movimento",
+          "index": 72,
+          "size": 6
+        },
+        {
+          "name": "Nº PV grupo ou matriz",
+          "index": 78,
+          "size": 9
+        },
+        {
+          "name": "Tipo de movimento",
+          "index": 87,
+          "size": 15
+        },
+        {
+          "name": "Versão do arquivo",
+          "index": 102,
+          "size": 20
+        },
+        {
+          "name": "Livre",
+          "index": 122,
+          "size": 903
+        }
+      ]
+    },
+    "004": {
+      "name": "Header matriz",
+      "fields": [
+        {
+          "name": "Tipo de registro (“004”)",
+          "index": 1,
+          "size": 3
+        },
+        {
+          "name": "Nº-PVmatriz",
+          "index": 4,
+          "size": 9
+        },
+        {
+          "name": "Nome comercial da matriz",
+          "index": 13,
+          "size": 22
+        }
+      ]
+    },
+    "005": {
+      "name": "Aviso de Request",
+      "fields": [
+        {
+          "name": "Tipo de registro (“005”)",
+          "index": 1,
+          "size": 3
+        },
+        {
+          "name": "Número do PV",
+          "index": 4,
+          "size": 9
+        },
+        {
+          "name": "Número do RV",
+          "index": 13,
+          "size": 9
+        },
+        {
+          "name": "Número do cartão",
+          "index": 22,
+          "size": 16
+        },
+        {
+          "name": "Valor da transação“CV/NSU”",
+          "index": 38,
+          "size": 15
+        },
+        {
+          "name": "Data da transação “CV/NSU” (DDMMAAAA)",
+          "index": 53,
+          "size": 8
+        },
+        {
+          "name": "Número de Referência",
+          "index": 61,
+          "size": 15
+        },
+        {
+          "name": "Número do processo",
+          "index": 76,
+          "size": 15
+        },
+        {
+          "name": "Número do CV/NSU",
+          "index": 91,
+          "size": 12
+        },
+        {
+          "name": "Nº-de autorização",
+          "index": 103,
+          "size": 6
+        },
+        {
+          "name": "Código do Request",
+          "index": 109,
+          "size": 4
+        },
+        {
+          "name": "Limite de envio dos documentos(DDMMAAAA)",
+          "index": 113,
+          "size": 8
+        },
+        {
+          "name": "Bandeira (2)",
+          "index": 121,
+          "size": 1
+        },
+        {
+          "name": "Livre",
+          "index": 122,
+          "size": 903
+        }
+      ]
+    },
+    "006": {
+      "name": "RV rotativo",
+      "fields": [
+        {
+          "name": "Tipo de registro (“006”)",
+          "index": 1,
+          "size": 3
+        },
+        {
+          "name": "Número do PV",
+          "index": 4,
+          "size": 9
+        },
+        {
+          "name": "Número do RV",
+          "index": 13,
+          "size": 9
+        },
+        {
+          "name": "Nº do banco",
+          "index": 22,
+          "size": 3
+        },
+        {
+          "name": "Nº da agência",
+          "index": 25,
+          "size": 5
+        },
+        {
+          "name": "Nº da conta-corrente",
+          "index": 30,
+          "size": 11
+        },
+        {
+          "name": "Data do RV(DDMMAAAA)",
+          "index": 41,
+          "size": 8
+        },
+        {
+          "name": "Quantidade de CV/NSUs acatados (somenteaprovadas)",
+          "index": 49,
+          "size": 5
+        },
+        {
+          "name": "Valor bruto",
+          "index": 54,
+          "size": 15
+        },
+        {
+          "name": "Valor da gorjeta",
+          "index": 69,
+          "size": 15
+        },
+        {
+          "name": "Valor rejeitado (transações manuais e TO)",
+          "index": 84,
+          "size": 15
+        },
+        {
+          "name": "Valor do desconto",
+          "index": 99,
+          "size": 15
+        },
+        {
+          "name": "Valor líquido",
+          "index": 114,
+          "size": 15
+        },
+        {
+          "name": "Data de crédito (DDMMAAAA)",
+          "index": 129,
+          "size": 8
+        },
+        {
+          "name": "Bandeira (2)",
+          "index": 137,
+          "size": 1
+        }
+      ]
+    },
+    "008": {
+      "name": "CV/NSU rotativo",
+      "fields": [
+        {
+          "name": "Tipo de registro (“008\")",
+          "index": 1,
+          "size": 3
+        },
+        {
+          "name": "Número do PV",
+          "index": 4,
+          "size": 9
+        },
+        {
+          "name": "Número do RV",
+          "index": 13,
+          "size": 9
+        },
+        {
+          "name": "Data do CV/NSU (DD/MM/AAAA)",
+          "index": 22,
+          "size": 8
+        },
+        {
+          "name": "DCC - moeda internacional",
+          "index": 30,
+          "size": 8
+        },
+        {
+          "name": "Valor do CV/NSU",
+          "index": 38,
+          "size": 15
+        },
+        {
+          "name": "Valor da gorjeta",
+          "index": 53,
+          "size": 15
+        },
+        {
+          "name": "Número do cartão",
+          "index": 68,
+          "size": 16
+        },
+        {
+          "name": "Status do CV/NSU (4)",
+          "index": 84,
+          "size": 3
+        },
+        {
+          "name": "Número do CV/NSU",
+          "index": 87,
+          "size": 12
+        },
+        {
+          "name": "Número de referência",
+          "index": 99,
+          "size": 13
+        },
+        {
+          "name": "Valor do desconto total",
+          "index": 112,
+          "size": 15
+        },
+        {
+          "name": "Nº autorização",
+          "index": 127,
+          "size": 6
+        },
+        {
+          "name": "Hora da transação (HHMMSS)",
+          "index": 133,
+          "size": 6
+        },
+        {
+          "name": "Nº do bilhete",
+          "index": 139,
+          "size": 16
+        },
+        {
+          "name": "Nº do bilhete",
+          "index": 155,
+          "size": 16
+        },
+        {
+          "name": "Nº do bilhete",
+          "index": 171,
+          "size": 16
+        },
+        {
+          "name": "Nº do bilhete",
+          "index": 187,
+          "size": 16
+        },
+        {
+          "name": "Tipo de captura",
+          "index": 203,
+          "size": 1
+        },
+        {
+          "name": "Valor líquido",
+          "index": 204,
+          "size": 15
+        },
+        {
+          "name": "Número do terminal",
+          "index": 219,
+          "size": 8
+        },
+        {
+          "name": "Sigla do país",
+          "index": 227,
+          "size": 3
+        },
+        {
+          "name": "Bandeira",
+          "index": 230,
+          "size": 1
+        },
+        {
+          "name": "Valor desconto – Taxa Flex",
+          "index": 231,
+          "size": 15
+        },
+        {
+          "name": "Valor desconto – Taxa MDR",
+          "index": 246,
+          "size": 15
+        },
+        {
+          "name": "Código de Serviço",
+          "index": 261,
+          "size": 3
+        }
+      ]
+    },
+    "010": {
+      "name": "RV parcelado sem juros",
+      "fields": [
+        {
+          "name": "Tipo de registro (“010”)",
+          "index": 1,
+          "size": 3
+        },
+        {
+          "name": "Número do PV",
+          "index": 4,
+          "size": 9
+        },
+        {
+          "name": "Número do RV",
+          "index": 13,
+          "size": 9
+        },
+        {
+          "name": "Nº do banco",
+          "index": 22,
+          "size": 3
+        },
+        {
+          "name": "Nº da agência",
+          "index": 25,
+          "size": 5
+        },
+        {
+          "name": "Nº da conta-corrente",
+          "index": 30,
+          "size": 11
+        },
+        {
+          "name": "Data do RV(DDMMAAAA)",
+          "index": 41,
+          "size": 8
+        },
+        {
+          "name": "Quantidade de CV/NSUs",
+          "index": 49,
+          "size": 5
+        },
+        {
+          "name": "Valor bruto",
+          "index": 54,
+          "size": 15
+        },
+        {
+          "name": "Valor da gorjeta",
+          "index": 69,
+          "size": 15
+        },
+        {
+          "name": "Valor rejeitado",
+          "index": 84,
+          "size": 15
+        },
+        {
+          "name": "Valor do desconto",
+          "index": 99,
+          "size": 15
+        },
+        {
+          "name": "Valor líquido",
+          "index": 114,
+          "size": 15
+        },
+        {
+          "name": "Data de crédito da 1ª parcela(DDMMAAAA)",
+          "index": 129,
+          "size": 8
+        },
+        {
+          "name": "Bandeira (2)",
+          "index": 137,
+          "size": 1
+        }
+      ]
+    },
+    "011": {
+      "name": "Ajuste a crédito",
+      "fields": [
+        {
+          "name": "Tipo de registro (“011”)",
+          "index": 1,
+          "size": 3
+        },
+        {
+          "name": "Número do PVcreditado",
+          "index": 4,
+          "size": 9
+        },
+        {
+          "name": "Número do resumo do crédito",
+          "index": 13,
+          "size": 9
+        },
+        {
+          "name": "Data do ajuste (DDMMAAAA)",
+          "index": 22,
+          "size": 8
+        },
+        {
+          "name": "Valor do ajuste",
+          "index": 30,
+          "size": 15
+        },
+        {
+          "name": "Data do crédito(DDMMAAAA)",
+          "index": 45,
+          "size": 8
+        },
+        {
+          "name": "Valor do crédito",
+          "index": 53,
+          "size": 15
+        },
+        {
+          "name": "C(Crédito)",
+          "index": 68,
+          "size": 1
+        },
+        {
+          "name": "Banco",
+          "index": 69,
+          "size": 3
+        },
+        {
+          "name": "Agência",
+          "index": 72,
+          "size": 6
+        },
+        {
+          "name": "Conta-corrente",
+          "index": 78,
+          "size": 11
+        },
+        {
+          "name": "Motivo do ajuste (cód. da tabelaV)",
+          "index": 89,
+          "size": 2
+        },
+        {
+          "name": "Descrição do ajuste (String)",
+          "index": 91,
+          "size": 28
+        },
+        {
+          "name": "Bandeira",
+          "index": 119,
+          "size": 1
+        },
+        {
+          "name": "Motivo do ajuste (cód. da tabelaV)",
+          "index": 120,
+          "size": 4
+        }
+      ]
+    },
+    "012": {
+      "name": "CV/NSU parcelado sem juros",
+      "fields": [
+        {
+          "name": "Tipo de registro (“012”)",
+          "index": 1,
+          "size": 3
+        },
+        {
+          "name": "Número do PV",
+          "index": 4,
+          "size": 9
+        },
+        {
+          "name": "Número do RV",
+          "index": 13,
+          "size": 9
+        },
+        {
+          "name": "Data do CV/NSU(DDMMAAAA)",
+          "index": 22,
+          "size": 8
+        },
+        {
+          "name": "Zeros",
+          "index": 30,
+          "size": 8
+        },
+        {
+          "name": "Valor do CV/NSU",
+          "index": 38,
+          "size": 15
+        },
+        {
+          "name": "Valor da gorjeta",
+          "index": 53,
+          "size": 15
+        },
+        {
+          "name": "Número do cartão",
+          "index": 68,
+          "size": 16
+        },
+        {
+          "name": "Status do CV/NSU(1)",
+          "index": 84,
+          "size": 3
+        },
+        {
+          "name": "Número de parcelas",
+          "index": 87,
+          "size": 2
+        },
+        {
+          "name": "Número do CV/NSU",
+          "index": 89,
+          "size": 12
+        },
+        {
+          "name": "Número de referência",
+          "index": 101,
+          "size": 13
+        },
+        {
+          "name": "Valor do desconto total",
+          "index": 114,
+          "size": 15
+        },
+        {
+          "name": "Nº da autorização",
+          "index": 129,
+          "size": 6
+        },
+        {
+          "name": "Hora da transação (HHMMSS)",
+          "index": 135,
+          "size": 6
+        },
+        {
+          "name": "Nº do bilhete",
+          "index": 141,
+          "size": 16
+        },
+        {
+          "name": "Nº do bilhete",
+          "index": 157,
+          "size": 16
+        },
+        {
+          "name": "Nº do bilhete",
+          "index": 173,
+          "size": 16
+        },
+        {
+          "name": "Nº do bilhete",
+          "index": 189,
+          "size": 16
+        },
+        {
+          "name": "Tipo de captura",
+          "index": 205,
+          "size": 1
+        },
+        {
+          "name": "Valor líquido do CV/NSU",
+          "index": 206,
+          "size": 15
+        },
+        {
+          "name": "Valor líquido da primeiraparcela",
+          "index": 221,
+          "size": 15
+        },
+        {
+          "name": "Valor líquido das demais parcelas",
+          "index": 236,
+          "size": 15
+        },
+        {
+          "name": "Número do terminal",
+          "index": 251,
+          "size": 8
+        },
+        {
+          "name": "Sigla do país",
+          "index": 259,
+          "size": 3
+        },
+        {
+          "name": "Bandeira",
+          "index": 262,
+          "size": 1
+        },
+        {
+          "name": "Valor desconto - Taxa Flex",
+          "index": 263,
+          "size": 15
+        },
+        {
+          "name": "Valor desconto - Taxa MDR",
+          "index": 278,
+          "size": 15
+        },
+        {
+          "name": "Código de Serviço",
+          "index": 293,
+          "size": 3
+        }
+      ]
+    },
+    "014": {
+      "name": "Parcelas - Parcelado sem juros",
+      "fields": [
+        {
+          "name": "Tipo de registro (“014”)",
+          "index": 1,
+          "size": 3
+        },
+        {
+          "name": "Número do PV",
+          "index": 4,
+          "size": 9
+        },
+        {
+          "name": "Número do RV",
+          "index": 13,
+          "size": 9
+        },
+        {
+          "name": "Data do RV(DDMMAAAA)",
+          "index": 22,
+          "size": 8
+        },
+        {
+          "name": "Brancos",
+          "index": 30,
+          "size": 8
+        },
+        {
+          "name": "Número da parcela",
+          "index": 38,
+          "size": 2
+        },
+        {
+          "name": "Valor da parcela bruto",
+          "index": 40,
+          "size": 15
+        },
+        {
+          "name": "Valor do desconto sobre aparcela",
+          "index": 55,
+          "size": 15
+        },
+        {
+          "name": "Valor da parcela líquida",
+          "index": 70,
+          "size": 15
+        },
+        {
+          "name": "Data do crédito(DDMMAAAA)",
+          "index": 85,
+          "size": 8
+        },
+        {
+          "name": "Livre",
+          "index": 93,
+          "size": 932
+        }
+      ]
+    },
+    "016": {
+      "name": "RV IATA",
+      "fields": [
+        {
+          "name": "Tipo de registro (“016”)",
+          "index": 1,
+          "size": 3
+        },
+        {
+          "name": "Número do PV",
+          "index": 4,
+          "size": 9
+        },
+        {
+          "name": "Número do RV",
+          "index": 13,
+          "size": 9
+        },
+        {
+          "name": "Nº do banco",
+          "index": 22,
+          "size": 3
+        },
+        {
+          "name": "Nº da agência",
+          "index": 25,
+          "size": 5
+        },
+        {
+          "name": "Nº da conta-corrente",
+          "index": 30,
+          "size": 11
+        },
+        {
+          "name": "Data do RV(DDMMAAAA)",
+          "index": 41,
+          "size": 8
+        },
+        {
+          "name": "Quantidade de CV/NSUs",
+          "index": 49,
+          "size": 5
+        },
+        {
+          "name": "Valor bruto",
+          "index": 54,
+          "size": 15
+        },
+        {
+          "name": "Valor da taxa de embarque",
+          "index": 69,
+          "size": 15
+        },
+        {
+          "name": "Valor rejeitado",
+          "index": 84,
+          "size": 15
+        },
+        {
+          "name": "Valor do desconto",
+          "index": 99,
+          "size": 15
+        },
+        {
+          "name": "Valor líquido",
+          "index": 114,
+          "size": 15
+        },
+        {
+          "name": "Data de crédito (DDMMAAAA)",
+          "index": 129,
+          "size": 8
+        },
+        {
+          "name": "Bandeira",
+          "index": 137,
+          "size": 1
+        }
+      ]
+    },
+    "017": {
+      "name": "AVS",
+      "fields": [
+        {
+          "name": "Tipo de registro (“017”)",
+          "index": 1,
+          "size": 3
+        },
+        {
+          "name": "Número do PV",
+          "index": 4,
+          "size": 9
+        },
+        {
+          "name": "Quantidade de consultas realizadas",
+          "index": 13,
+          "size": 5
+        },
+        {
+          "name": "Data da consulta (DDMMAAAA)",
+          "index": 18,
+          "size": 8
+        }
+      ]
+    },
+    "018": {
+      "name": "CV/NSU parcelado IATA",
+      "fields": [
+        {
+          "name": "Tipo de registro (“018”)",
+          "index": 1,
+          "size": 3
+        },
+        {
+          "name": "Número do PV",
+          "index": 4,
+          "size": 9
+        },
+        {
+          "name": "Número do RV",
+          "index": 13,
+          "size": 9
+        },
+        {
+          "name": "Data do CV/NSU(DDMMAAAA)",
+          "index": 22,
+          "size": 8
+        },
+        {
+          "name": "Zeros",
+          "index": 30,
+          "size": 8
+        },
+        {
+          "name": "Valor do CV/NSU",
+          "index": 38,
+          "size": 15
+        },
+        {
+          "name": "Valor da taxa de embarque",
+          "index": 53,
+          "size": 15
+        },
+        {
+          "name": "Número do cartão",
+          "index": 68,
+          "size": 16
+        },
+        {
+          "name": "Status do CV/NSU(1)",
+          "index": 84,
+          "size": 3
+        },
+        {
+          "name": "Número de parcelas",
+          "index": 87,
+          "size": 2
+        },
+        {
+          "name": "Número do CV/NSU",
+          "index": 89,
+          "size": 12
+        },
+        {
+          "name": "Número de referência",
+          "index": 101,
+          "size": 13
+        },
+        {
+          "name": "Valor do desconto",
+          "index": 114,
+          "size": 15
+        },
+        {
+          "name": "Nº autorização",
+          "index": 129,
+          "size": 6
+        },
+        {
+          "name": "Hora da transação (HHMMSS)",
+          "index": 135,
+          "size": 6
+        },
+        {
+          "name": "Nº do bilhete",
+          "index": 141,
+          "size": 16
+        },
+        {
+          "name": "Nº do bilhete",
+          "index": 157,
+          "size": 16
+        },
+        {
+          "name": "Nº do bilhete",
+          "index": 173,
+          "size": 16
+        },
+        {
+          "name": "Nº do bilhete",
+          "index": 189,
+          "size": 16
+        },
+        {
+          "name": "Tipo de captura",
+          "index": 205,
+          "size": 1
+        },
+        {
+          "name": "Valor líquido",
+          "index": 206,
+          "size": 15
+        },
+        {
+          "name": "Valor líquido da primeiraparcela",
+          "index": 221,
+          "size": 15
+        },
+        {
+          "name": "Valor líquido das demais parcelas",
+          "index": 236,
+          "size": 15
+        },
+        {
+          "name": "Número do terminal",
+          "index": 251,
+          "size": 8
+        },
+        {
+          "name": "Sigla do país",
+          "index": 259,
+          "size": 3
+        },
+        {
+          "name": "Bandeira",
+          "index": 262,
+          "size": 1
+        },
+        {
+          "name": "Código de serviço",
+          "index": 263,
+          "size": 3
+        }
+      ]
+    },
+    "019": {
+      "name": "Serasa",
+      "fields": [
+        {
+          "name": "Tipo de registro (“019”)",
+          "index": 1,
+          "size": 3
+        },
+        {
+          "name": "Número do PV",
+          "index": 4,
+          "size": 9
+        },
+        {
+          "name": "Quantidade de consultas realizadas",
+          "index": 13,
+          "size": 5
+        },
+        {
+          "name": "Data da consulta (DDMMAAAA)",
+          "index": 18,
+          "size": 8
+        }
+      ]
+    },
+    "020": {
+      "name": "Parcelas - Parcelado IATA",
+      "fields": [
+        {
+          "name": "Tipo de registro (“020”)",
+          "index": 1,
+          "size": 3
+        },
+        {
+          "name": "Número do PV",
+          "index": 4,
+          "size": 9
+        },
+        {
+          "name": "Número do RV",
+          "index": 13,
+          "size": 9
+        },
+        {
+          "name": "Data do RV(DDMMAAAA)",
+          "index": 22,
+          "size": 8
+        },
+        {
+          "name": "Brancos",
+          "index": 30,
+          "size": 8
+        },
+        {
+          "name": "Número da parcela",
+          "index": 38,
+          "size": 2
+        },
+        {
+          "name": "Valor da parcela bruto",
+          "index": 40,
+          "size": 15
+        },
+        {
+          "name": "Valor do desconto sobre aparcela",
+          "index": 55,
+          "size": 15
+        },
+        {
+          "name": "Valor da parcela líquida",
+          "index": 70,
+          "size": 15
+        },
+        {
+          "name": "Data do crédito(DDMMAAAA)",
+          "index": 85,
+          "size": 8
+        },
+        {
+          "name": "Livre",
+          "index": 93,
+          "size": 932
+        }
+      ]
+    },
+    "021": {
+      "name": "SecureCode",
+      "fields": [
+        {
+          "name": "Tipo de registro (“021”)",
+          "index": 1,
+          "size": 3
+        },
+        {
+          "name": "Número do PV",
+          "index": 4,
+          "size": 9
+        },
+        {
+          "name": "Quantidade de consultas realizadas",
+          "index": 13,
+          "size": 5
+        },
+        {
+          "name": "Data da consulta (DDMMAAAA)",
+          "index": 18,
+          "size": 8
+        },
+        {
+          "name": "Bandeira",
+          "index": 26,
+          "size": 1
+        }
+      ]
+    },
+    "022": {
+      "name": "RV dólar",
+      "fields": [
+        {
+          "name": "Tipo de registro (“022”)",
+          "index": 1,
+          "size": 3
+        },
+        {
+          "name": "Número do PV",
+          "index": 4,
+          "size": 9
+        },
+        {
+          "name": "Número do RV",
+          "index": 13,
+          "size": 9
+        },
+        {
+          "name": "Nº do banco",
+          "index": 22,
+          "size": 3
+        },
+        {
+          "name": "Nº da agência",
+          "index": 25,
+          "size": 5
+        },
+        {
+          "name": "Nº da conta-corrente",
+          "index": 30,
+          "size": 11
+        },
+        {
+          "name": "Data do RV(DDMMAAAA)",
+          "index": 41,
+          "size": 8
+        },
+        {
+          "name": "Quantidade de CV/NSUs",
+          "index": 49,
+          "size": 5
+        },
+        {
+          "name": "Valor bruto",
+          "index": 54,
+          "size": 15
+        },
+        {
+          "name": "Valor da gorjeta",
+          "index": 69,
+          "size": 15
+        },
+        {
+          "name": "Valor rejeitado",
+          "index": 84,
+          "size": 15
+        },
+        {
+          "name": "Valor do desconto",
+          "index": 99,
+          "size": 15
+        },
+        {
+          "name": "Valor líquido",
+          "index": 114,
+          "size": 15
+        },
+        {
+          "name": "Data de crédito (DDMMAAAA)",
+          "index": 129,
+          "size": 8
+        },
+        {
+          "name": "Bandeira (2)",
+          "index": 137,
+          "size": 1
+        }
+      ]
+    },
+    "024": {
+      "name": "CV/NSU dólar",
+      "fields": [
+        {
+          "name": "Tipo de registro (“024”)",
+          "index": 1,
+          "size": 3
+        },
+        {
+          "name": "Número do PV",
+          "index": 4,
+          "size": 9
+        },
+        {
+          "name": "Número do RV",
+          "index": 13,
+          "size": 9
+        },
+        {
+          "name": "Data do CV/NSU(DDMMAAAA)",
+          "index": 22,
+          "size": 8
+        },
+        {
+          "name": "Zeros",
+          "index": 30,
+          "size": 8
+        },
+        {
+          "name": "Valor do CV/NSU",
+          "index": 38,
+          "size": 15
+        },
+        {
+          "name": "Valor da gorjeta",
+          "index": 53,
+          "size": 15
+        },
+        {
+          "name": "Número do cartão",
+          "index": 68,
+          "size": 16
+        },
+        {
+          "name": "Status do CV/NSU(4)",
+          "index": 84,
+          "size": 3
+        },
+        {
+          "name": "Cotação do dólar",
+          "index": 87,
+          "size": 9
+        },
+        {
+          "name": "Data da cotação (DDMMAAAA)",
+          "index": 96,
+          "size": 8
+        },
+        {
+          "name": "Número do CV/NSU",
+          "index": 104,
+          "size": 12
+        },
+        {
+          "name": "Número de referência",
+          "index": 116,
+          "size": 13
+        },
+        {
+          "name": "Valor do desconto",
+          "index": 129,
+          "size": 15
+        },
+        {
+          "name": "Nº autorização",
+          "index": 144,
+          "size": 6
+        },
+        {
+          "name": "Hora da transação (HHMMSS)",
+          "index": 150,
+          "size": 6
+        },
+        {
+          "name": "Número do terminal",
+          "index": 156,
+          "size": 8
+        },
+        {
+          "name": "Tipo de captura",
+          "index": 164,
+          "size": 2
+        },
+        {
+          "name": "Sigla do país",
+          "index": 166,
+          "size": 3
+        },
+        {
+          "name": "Bandeira",
+          "index": 169,
+          "size": 1
+        },
+        {
+          "name": "Código de Serviço",
+          "index": 170,
+          "size": 3
+        }
+      ]
+    },
+    "026": {
+      "name": "Totalizador matriz",
+      "fields": [
+        {
+          "name": "Tipo de registro (“026”)",
+          "index": 1,
+          "size": 3
+        },
+        {
+          "name": "Nº PVmatriz",
+          "index": 4,
+          "size": 9
+        },
+        {
+          "name": "Valor total bruto",
+          "index": 13,
+          "size": 15
+        },
+        {
+          "name": "Quantidade de CV/NSUs rejeitados",
+          "index": 28,
+          "size": 6
+        },
+        {
+          "name": "Valor total rejeitado",
+          "index": 34,
+          "size": 15
+        },
+        {
+          "name": "Valor total rotativo",
+          "index": 49,
+          "size": 15
+        },
+        {
+          "name": "Valor total parcelado semjuros",
+          "index": 64,
+          "size": 15
+        },
+        {
+          "name": "Valor total parcelado IATA",
+          "index": 79,
+          "size": 15
+        },
+        {
+          "name": "Valor total dólar",
+          "index": 94,
+          "size": 15
+        },
+        {
+          "name": "Valor total desconto",
+          "index": 109,
+          "size": 15
+        },
+        {
+          "name": "Valor total líquido",
+          "index": 124,
+          "size": 15
+        },
+        {
+          "name": "Valor total da gorjeta",
+          "index": 139,
+          "size": 15
+        },
+        {
+          "name": "Valor total da taxa de embarque",
+          "index": 154,
+          "size": 15
+        },
+        {
+          "name": "Quant. CV/NSU acatados",
+          "index": 169,
+          "size": 6
+        }
+      ]
+    },
+    "028": {
+      "name": "Trailer de arquivo",
+      "fields": [
+        {
+          "name": "Tipo de registro (“028”) - Trailer de arquivo",
+          "index": 1,
+          "size": 3
+        },
+        {
+          "name": "Quantidade de matrizes",
+          "index": 4,
+          "size": 4
+        },
+        {
+          "name": "Quantidade de registros",
+          "index": 8,
+          "size": 6
+        },
+        {
+          "name": "Nº PVgrupo",
+          "index": 14,
+          "size": 9
+        },
+        {
+          "name": "Valor total bruto",
+          "index": 23,
+          "size": 15
+        },
+        {
+          "name": "Quantidade de CV/NSUs rejeitados",
+          "index": 38,
+          "size": 6
+        },
+        {
+          "name": "Valor total rejeitado",
+          "index": 44,
+          "size": 15
+        },
+        {
+          "name": "Valor total rotativo",
+          "index": 59,
+          "size": 15
+        },
+        {
+          "name": "Valor total parcelado semjuros",
+          "index": 74,
+          "size": 15
+        },
+        {
+          "name": "Valor total parcelado IATA",
+          "index": 89,
+          "size": 15
+        },
+        {
+          "name": "Valor total dólar",
+          "index": 104,
+          "size": 15
+        },
+        {
+          "name": "Valor total desconto",
+          "index": 119,
+          "size": 15
+        },
+        {
+          "name": "Valor total líquido",
+          "index": 134,
+          "size": 15
+        },
+        {
+          "name": "Valor total gorjeta",
+          "index": 149,
+          "size": 15
+        },
+        {
+          "name": "Valor total da taxa de embarque",
+          "index": 164,
+          "size": 15
+        },
+        {
+          "name": "Quant. CV/NSU acatados",
+          "index": 179,
+          "size": 6
+        }
+      ]
+    },
+    "029": {
+      "name": "Transações IC+",
+      "fields": [
+        {
+          "name": "Tipo do Registro fixo “029”",
+          "index": 1,
+          "size": 3
+        },
+        {
+          "name": "Nº do PV",
+          "index": 4,
+          "size": 9
+        },
+        {
+          "name": "Nº do RV original",
+          "index": 13,
+          "size": 9
+        },
+        {
+          "name": "Data RV original (DDMMAAAA)",
+          "index": 22,
+          "size": 8
+        },
+        {
+          "name": "Nº do NSU",
+          "index": 30,
+          "size": 12
+        },
+        {
+          "name": "Data da transação “CV/NSU\" (DDMMAAAA)",
+          "index": 42,
+          "size": 8
+        },
+        {
+          "name": "MCC da transação",
+          "index": 50,
+          "size": 4
+        },
+        {
+          "name": "Tipo cartão (perfil portador)",
+          "index": 54,
+          "size": 3
+        },
+        {
+          "name": "Valor interchange cobrado pela bandeira",
+          "index": 57,
+          "size": 15
+        },
+        {
+          "name": "Valor de Plus cobrado e parametrizado pela Rede",
+          "index": 72,
+          "size": 15
+        },
+        {
+          "name": "Modo de entrada do cartão:",
+          "index": 87,
+          "size": 3
+        }
+      ]
+    },
+    "033": {
+      "name": "Request (e-commerce)",
+      "fields": [
+        {
+          "name": "Tipo de registro",
+          "index": 1,
+          "size": 3
+        },
+        {
+          "name": "Número do PV",
+          "index": 4,
+          "size": 9
+        },
+        {
+          "name": "Número do RV",
+          "index": 13,
+          "size": 9
+        },
+        {
+          "name": "Número do cartão",
+          "index": 22,
+          "size": 16
+        },
+        {
+          "name": "Data da transação CV/NSU (DDMMAAAA)",
+          "index": 38,
+          "size": 8
+        },
+        {
+          "name": "Número do CV/NSU",
+          "index": 46,
+          "size": 12
+        },
+        {
+          "name": "Nº de autorização",
+          "index": 58,
+          "size": 6
+        },
+        {
+          "name": "TID",
+          "index": 64,
+          "size": 20
+        },
+        {
+          "name": "Número do pedido",
+          "index": 84,
+          "size": 30
+        }
+      ]
+    },
+    "034": {
+      "name": "CV/NSU Rotativo (e-commerce)",
+      "fields": [
+        {
+          "name": "Tipo de registro",
+          "index": 1,
+          "size": 3
+        },
+        {
+          "name": "Número do PV",
+          "index": 4,
+          "size": 9
+        },
+        {
+          "name": "Número do RV",
+          "index": 13,
+          "size": 9
+        },
+        {
+          "name": "Data do CV/NSU (DDMMAAAA)",
+          "index": 22,
+          "size": 8
+        },
+        {
+          "name": "Valor do CV/NSU",
+          "index": 30,
+          "size": 15
+        },
+        {
+          "name": "Número do cartão",
+          "index": 45,
+          "size": 16
+        },
+        {
+          "name": "Número do CV/NSU",
+          "index": 61,
+          "size": 12
+        },
+        {
+          "name": "Nº de autorização",
+          "index": 73,
+          "size": 6
+        },
+        {
+          "name": "TID",
+          "index": 79,
+          "size": 20
+        },
+        {
+          "name": "Número do pedido",
+          "index": 99,
+          "size": 30
+        }
+      ]
+    },
+    "035": {
+      "name": "CV/NSU Parcelado sem juros (e-commerce)",
+      "fields": [
+        {
+          "name": "Tipo de registro",
+          "index": 1,
+          "size": 3
+        },
+        {
+          "name": "Número do PV",
+          "index": 4,
+          "size": 9
+        },
+        {
+          "name": "Número do RV",
+          "index": 13,
+          "size": 9
+        },
+        {
+          "name": "Data do CV/NSU (DDMMAAAA)",
+          "index": 22,
+          "size": 8
+        },
+        {
+          "name": "Valor do CV/NSU",
+          "index": 30,
+          "size": 15
+        },
+        {
+          "name": "Número do cartão",
+          "index": 45,
+          "size": 16
+        },
+        {
+          "name": "Número do CV/NSU",
+          "index": 61,
+          "size": 12
+        },
+        {
+          "name": "Nº de autorização",
+          "index": 73,
+          "size": 6
+        },
+        {
+          "name": "TID",
+          "index": 79,
+          "size": 20
+        },
+        {
+          "name": "Número do pedido",
+          "index": 99,
+          "size": 30
+        }
+      ]
+    },
+    "036": {
+      "name": "CV/NSU Parcelado IATA (e-commerce)",
+      "fields": [
+        {
+          "name": "Tipo de registro",
+          "index": 1,
+          "size": 3
+        },
+        {
+          "name": "Número do PV",
+          "index": 4,
+          "size": 9
+        },
+        {
+          "name": "Número do RV",
+          "index": 13,
+          "size": 9
+        },
+        {
+          "name": "Data do CV/NSU (DDMMAAAA)",
+          "index": 22,
+          "size": 8
+        },
+        {
+          "name": "Valor do CV/NSU",
+          "index": 30,
+          "size": 15
+        },
+        {
+          "name": "Número do cartão",
+          "index": 45,
+          "size": 16
+        },
+        {
+          "name": "Número do CV/NSU",
+          "index": 61,
+          "size": 12
+        },
+        {
+          "name": "Nº de autorização",
+          "index": 73,
+          "size": 6
+        },
+        {
+          "name": "TID",
+          "index": 79,
+          "size": 20
+        },
+        {
+          "name": "Número do pedido",
+          "index": 99,
+          "size": 30
+        }
+      ]
+    },
+    "040": {
+      "name": "CV/NSU Recarga",
+      "fields": [
+        {
+          "name": "Tipo de registro (“040”)",
+          "index": 1,
+          "size": 3
+        },
+        {
+          "name": "Número do PV",
+          "index": 4,
+          "size": 9
+        },
+        {
+          "name": "Número do Resumo de Vendas",
+          "index": 13,
+          "size": 9
+        },
+        {
+          "name": "Data do CV/NSU(DDMMAAAA)",
+          "index": 22,
+          "size": 8
+        },
+        {
+          "name": "Número do CV/NSU",
+          "index": 30,
+          "size": 12
+        },
+        {
+          "name": "Valor da recarga",
+          "index": 42,
+          "size": 15
+        },
+        {
+          "name": "Número da autorização",
+          "index": 57,
+          "size": 6
+        },
+        {
+          "name": "Número do celular (DDXXXXX9999)",
+          "index": 63,
+          "size": 15
+        },
+        {
+          "name": "Bandeira",
+          "index": 78,
+          "size": 1
+        }
+      ]
+    }
+  }
+}

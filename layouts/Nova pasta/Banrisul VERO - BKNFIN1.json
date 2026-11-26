@@ -1,0 +1,312 @@
+{
+  "icon": "vero.png",
+  "validation1": { "value": "00", "index": 1, "size": 2 },
+  "validation2": { "value": "BKNFIN1", "index": 43, "size": 7 },
+  "registers": {
+  "00": {
+    "name": "Header",
+    "fields": [
+      {
+        "name": "Tipo Registro",
+        "index": 1,
+        "size": 2
+      },
+      {
+        "name": "Nome do Arquivo",
+        "index": 3,
+        "size": 40
+      },
+      {
+        "name": "Identificador do Arquivo",
+        "index": 43,
+        "size": 8
+      },
+      {
+        "name": "Data Referência Vero",
+        "index": 51,
+        "size": 8
+      },
+      {
+        "name": "Data Geração",
+        "index": 59,
+        "size": 8
+      },
+      {
+        "name": "Hora Geração",
+        "index": 67,
+        "size": 6
+      },
+      {
+        "name": "Origem",
+        "index": 73,
+        "size": 10
+      },
+      {
+        "name": "CNPJ Conveniado",
+        "index": 83,
+        "size": 14
+      },
+      {
+        "name": "Brancos",
+        "index": 97,
+        "size": 215
+      },
+      {
+        "name": "Sequência Registro",
+        "index": 312,
+        "size": 9
+      }
+    ]
+  },
+  "10": {
+    "name": "Movimento - Valores líquidos a receber",
+    "fields": [
+      {
+        "name": "Tipo Registro",
+        "index": 1,
+        "size": 2
+      },
+      {
+        "name": "CNPJ Conveniado",
+        "index": 3,
+        "size": 14
+      },
+      {
+        "name": "CNPJ Estabelecimento",
+        "index": 17,
+        "size": 14
+      },
+      {
+        "name": "Status",
+        "index": 31,
+        "size": 2
+      },
+      {
+        "name": "Bandeira",
+        "index": 33,
+        "size": 3
+      },
+      {
+        "name": "Modalidade",
+        "index": 36,
+        "size": 5
+      },
+      {
+        "name": "Banco Domicílio",
+        "index": 41,
+        "size": 3
+      },
+      {
+        "name": "Agência Domicílio",
+        "index": 44,
+        "size": 4
+      },
+      {
+        "name": "Conta Domicílio",
+        "index": 48,
+        "size": 13
+      },
+      {
+        "name": "Conta de Pagamento",
+        "index": 61,
+        "size": 20
+      },
+      {
+        "name": "Valor",
+        "index": 81,
+        "size": 15
+      },
+      {
+        "name": "Data de Lançamento",
+        "index": 96,
+        "size": 8
+      },
+      {
+        "name": "Brancos",
+        "index": 104,
+        "size": 208
+      },
+      {
+        "name": "Sequência do Registro",
+        "index": 312,
+        "size": 9
+      }
+    ]
+  },
+  "20": {
+    "name": "Movimento - Detalhamento de valores a pagar e a receber",
+    "fields": [
+      {
+        "name": "Tipo Registro",
+        "index": 1,
+        "size": 2
+      },
+      {
+        "name": "CNPJ Conveniado",
+        "index": 3,
+        "size": 14
+      },
+      {
+        "name": "CNPJ Estabelecimento",
+        "index": 17,
+        "size": 14
+      },
+      {
+        "name": "Bandeira",
+        "index": 31,
+        "size": 3
+      },
+      {
+        "name": "Modalidade",
+        "index": 34,
+        "size": 5
+      },
+      {
+        "name": "Tipo Movimento",
+        "index": 39,
+        "size": 1
+      },
+      {
+        "name": "Valor",
+        "index": 40,
+        "size": 15
+      },
+      {
+        "name": "Data de Referência",
+        "index": 55,
+        "size": 8
+      },
+      {
+        "name": "Brancos",
+        "index": 63,
+        "size": 249
+      },
+      {
+        "name": "Sequência do Registro",
+        "index": 312,
+        "size": 9
+      }
+    ]
+  },
+  "30": {
+    "name": "Movimento - Detalhamento de valores retidos e débitos pendentes",
+    "fields": [
+      {
+        "name": "Tipo Registro",
+        "index": 1,
+        "size": 2
+      },
+      {
+        "name": "CNPJ Conveniado",
+        "index": 3,
+        "size": 14
+      },
+      {
+        "name": "CNPJ Estabelecimento",
+        "index": 17,
+        "size": 14
+      },
+      {
+        "name": "Status",
+        "index": 31,
+        "size": 2
+      },
+      {
+        "name": "Bandeira",
+        "index": 33,
+        "size": 3
+      },
+      {
+        "name": "Modalidade",
+        "index": 36,
+        "size": 5
+      },
+      {
+        "name": "Tipo Movimento",
+        "index": 41,
+        "size": 1
+      },
+      {
+        "name": "Valor",
+        "index": 42,
+        "size": 15
+      },
+      {
+        "name": "Data de Referência",
+        "index": 57,
+        "size": 8
+      },
+      {
+        "name": "Brancos",
+        "index": 65,
+        "size": 247
+      },
+      {
+        "name": "Sequência do Registro",
+        "index": 312,
+        "size": 9
+      }
+    ]
+  },
+  "99": {
+    "name": "Trailer",
+    "fields": [
+      {
+        "name": "Tipo Registro",
+        "index": 1,
+        "size": 2
+      },
+      {
+        "name": "Nome do Arquivo",
+        "index": 3,
+        "size": 40
+      },
+      {
+        "name": "Identificador do Arquivo",
+        "index": 43,
+        "size": 8
+      },
+      {
+        "name": "Data Referência Vero",
+        "index": 51,
+        "size": 8
+      },
+      {
+        "name": "Data Geração",
+        "index": 59,
+        "size": 8
+      },
+      {
+        "name": "Hora Geração",
+        "index": 67,
+        "size": 6
+      },
+      {
+        "name": "Origem",
+        "index": 73,
+        "size": 10
+      },
+      {
+        "name": "CNPJ Conveniado",
+        "index": 83,
+        "size": 14
+      },
+      {
+        "name": "Qtde Registros tipo 10",
+        "index": 97,
+        "size": 9
+      },
+      {
+        "name": "Brancos",
+        "index": 106,
+        "size": 206
+      },
+      {
+        "name": "Sequência Registro",
+        "index": 312,
+        "size": 9
+      }
+    ]
+  }
+}
+}

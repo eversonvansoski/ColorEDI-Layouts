@@ -1,0 +1,418 @@
+{
+  "icon": "software_express.png",
+  "validation1": { "value": "A0", "index": 1, "size": 2 },
+  "validation2": { "value": "001.6b", "index": 3, "size": 6 },
+  "validation3": { "value": "20", "index": 9, "size": 2 },
+  "registers": {
+    "A0": {
+      "name": "Header de arquivo",
+      "fields": [
+        {
+          "name": "Código do registro",
+          "index": 1,
+          "size": 2
+        },
+        {
+          "name": "Versão do Layout",
+          "index": 3,
+          "size": 6
+        },
+        {
+          "name": "Data de Geração do Arquivo",
+          "index": 9,
+          "size": 8
+        },
+        {
+          "name": "Hora de Geração do Arquivo",
+          "index": 17,
+          "size": 6
+        },
+        {
+          "name": "Id. da Montante",
+          "index": 23,
+          "size": 6
+        },
+        {
+          "name": "Nome da Administradora",
+          "index": 29,
+          "size": 30
+        },
+        {
+          "name": "Identificação do Fornecedor",
+          "index": 59,
+          "size": 4
+        },
+        {
+          "name": "Identificação do Destinatário",
+          "index": 63,
+          "size": 6
+        },
+        {
+          "name": "NSEQ do registro",
+          "index": 69,
+          "size": 6
+        }
+      ]
+    },
+    "L0": {
+      "name": "Header de Lote de Vendas",
+      "fields": [
+        {
+          "name": "Código do registro",
+          "index": 1,
+          "size": 2
+        },
+        {
+          "name": "Data do Movimento",
+          "index": 3,
+          "size": 8
+        },
+        {
+          "name": "Identificação da moeda",
+          "index": 11,
+          "size": 2
+        },
+        {
+          "name": "NSEQ",
+          "index": 13,
+          "size": 6
+        }
+      ]
+    },
+    "CV": {
+      "name": "Comprovante de Venda",
+      "fields": [
+        {
+          "name": "Código do registro",
+          "index": 1,
+          "size": 2
+        },
+        {
+          "name": "Identificação da Loja",
+          "index": 3,
+          "size": 15
+        },
+        {
+          "name": "NSU Host da transação",
+          "index": 18,
+          "size": 12
+        },
+        {
+          "name": "Data da transação",
+          "index": 30,
+          "size": 8
+        },
+        {
+          "name": "Horário da transação",
+          "index": 38,
+          "size": 6
+        },
+        {
+          "name": "Tipo de lançamento",
+          "index": 44,
+          "size": 1
+        },
+        {
+          "name": "Data de lançamento",
+          "index": 45,
+          "size": 8
+        },
+        {
+          "name": "Tipo de Produto",
+          "index": 53,
+          "size": 1
+        },
+        {
+          "name": "Meio de Captura",
+          "index": 54,
+          "size": 1
+        },
+        {
+          "name": "Valor Bruto da Venda",
+          "index": 55,
+          "size": 11
+        },
+        {
+          "name": "Valor do Desconto",
+          "index": 66,
+          "size": 11
+        },
+        {
+          "name": "Valor Líquido da Venda",
+          "index": 77,
+          "size": 11
+        },
+        {
+          "name": "Número do Cartão",
+          "index": 88,
+          "size": 19
+        },
+        {
+          "name": "Número da Parcela",
+          "index": 107,
+          "size": 2
+        },
+        {
+          "name": "Número Total de Parcelas",
+          "index": 109,
+          "size": 2
+        },
+        {
+          "name": "NSU Host da parcela",
+          "index": 111,
+          "size": 12
+        },
+        {
+          "name": "Valor Bruto da Parcela",
+          "index": 123,
+          "size": 8
+        },
+        {
+          "name": "Valor do Desconto da Parcela",
+          "index": 131,
+          "size": 11
+        },
+        {
+          "name": "Valor Líquido da Parcela",
+          "index": 142,
+          "size": 11
+        },
+        {
+          "name": "Banco",
+          "index": 153,
+          "size": 6
+        },
+        {
+          "name": "Agência",
+          "index": 159,
+          "size": 6
+        },
+        {
+          "name": "Conta",
+          "index": 165,
+          "size": 11
+        },
+        {
+          "name": "Código da Autorização",
+          "index": 176,
+          "size": 12
+        },
+        {
+          "name": "NSEQ",
+          "index": 188,
+          "size": 6
+        }
+      ]
+    },
+    "AJ": {
+      "name": "Ajuste a Crédito e Débito",
+      "fields": [
+        {
+          "name": "Código do registro",
+          "index": 1,
+          "size": 2
+        },
+        {
+          "name": "Identificação da Loja",
+          "index": 3,
+          "size": 15
+        },
+        {
+          "name": "NSU Host da transação original",
+          "index": 18,
+          "size": 12
+        },
+        {
+          "name": "Data da transação original",
+          "index": 30,
+          "size": 8
+        },
+        {
+          "name": "Número da Parcela",
+          "index": 38,
+          "size": 2
+        },
+        {
+          "name": "NSU Host da transação",
+          "index": 40,
+          "size": 12
+        },
+        {
+          "name": "Data da transação",
+          "index": 52,
+          "size": 8
+        },
+        {
+          "name": "Horário da transação",
+          "index": 60,
+          "size": 6
+        },
+        {
+          "name": "Tipo de lançamento",
+          "index": 66,
+          "size": 1
+        },
+        {
+          "name": "Data do lançamento",
+          "index": 67,
+          "size": 8
+        },
+        {
+          "name": "Meio de Captura",
+          "index": 75,
+          "size": 1
+        },
+        {
+          "name": "Tipo de ajuste",
+          "index": 76,
+          "size": 1
+        },
+        {
+          "name": "Código do Ajuste",
+          "index": 77,
+          "size": 3
+        },
+        {
+          "name": "Descrição do Motivo do Ajuste",
+          "index": 80,
+          "size": 30
+        },
+        {
+          "name": "Valor Bruto",
+          "index": 110,
+          "size": 11
+        },
+        {
+          "name": "Valor do Desconto ou Comissão",
+          "index": 121,
+          "size": 11
+        },
+        {
+          "name": "Valor Líquido",
+          "index": 132,
+          "size": 11
+        },
+        {
+          "name": "Banco",
+          "index": 143,
+          "size": 3
+        },
+        {
+          "name": "Agência",
+          "index": 146,
+          "size": 6
+        },
+        {
+          "name": "Conta",
+          "index": 152,
+          "size": 11
+        },
+        {
+          "name": "NSEQ",
+          "index": 163,
+          "size": 6
+        }
+      ]
+    },
+    "CC": {
+      "name": "Cancelamento",
+      "fields": [
+        {
+          "name": "Código do registro",
+          "index": 1,
+          "size": 2
+        },
+        {
+          "name": "Identificação da Loja",
+          "index": 3,
+          "size": 15
+        },
+        {
+          "name": "NSU Host da transação original",
+          "index": 18,
+          "size": 12
+        },
+        {
+          "name": "Data da transação original",
+          "index": 30,
+          "size": 8
+        },
+        {
+          "name": "Número da Parcela",
+          "index": 38,
+          "size": 2
+        },
+        {
+          "name": "NSU Host da transação",
+          "index": 40,
+          "size": 12
+        },
+        {
+          "name": "Data da transação",
+          "index": 52,
+          "size": 8
+        },
+        {
+          "name": "Horário da transação",
+          "index": 60,
+          "size": 6
+        },
+        {
+          "name": "Meio de Captura",
+          "index": 66,
+          "size": 1
+        },
+        {
+          "name": "NSEQ",
+          "index": 67,
+          "size": 6
+        }
+      ]
+    },
+    "L9": {
+      "name": "Trailer de Lote de Vendas",
+      "fields": [
+        {
+          "name": "Código do registro",
+          "index": 1,
+          "size": 2
+        },
+        {
+          "name": "Total de registros de transação",
+          "index": 3,
+          "size": 6
+        },
+        {
+          "name": "Total de valores de crédito",
+          "index": 9,
+          "size": 14
+        },
+        {
+          "name": "NSEQ",
+          "index": 23,
+          "size": 6
+        }
+      ]
+    },
+    "A9": {
+      "name": "Trailer de arquivo",
+      "fields": [
+        {
+          "name": "Código do registro",
+          "index": 1,
+          "size": 2
+        },
+        {
+          "name": "Total geral de registros",
+          "index": 3,
+          "size": 6
+        },
+        {
+          "name": "NSEQ do registro",
+          "index": 9,
+          "size": 6
+        }
+      ]
+    }
+  }
+}

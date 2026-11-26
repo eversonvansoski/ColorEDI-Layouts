@@ -1,0 +1,140 @@
+{
+  "icon": "febraban.png",
+  "registers": {
+    "0": {
+      "name": "Header",
+      "fields": [
+        { "name": "TIPO DE REGISTRO", "index": 1, "size": 1 },
+        { "name": "CÓDIGO DE RETORNO", "index": 2, "size": 1 },
+        { "name": "LITERAL DE RETORNO", "index": 3, "size": 7 },
+        { "name": "CÓDIGO DO SERVIÇO", "index": 10, "size": 2 },
+        { "name": "LITERAL DE SERVIÇO", "index": 12, "size": 15 },
+        { "name": "ISPB PARTICIPANTE", "index": 27, "size": 8 },
+        { "name": "TIPO PESSOA RECEBEDOR", "index": 35, "size": 2 },
+        { "name": "CPF CNPJ", "index": 37, "size": 14 },
+        { "name": "AGÊNCIA", "index": 51, "size": 4 },
+        { "name": "CONTA", "index": 55, "size": 20 },
+        { "name": "TIPO CONTA", "index": 75, "size": 4 },
+        { "name": "CHAVE PIX", "index": 79, "size": 77 },
+        { "name": "DATA DE GERAÇÃO", "index": 156, "size": 8 },
+        { "name": "CÓDIGO DO CONVÊNIO", "index": 164, "size": 30 },
+        { "name": "EXCLUSIVO PSP RECEBEDOR", "index": 194, "size": 60 },
+        { "name": "NOME DO RECEBEDOR", "index": 254, "size": 100 },
+        { "name": "CÓDIGOS DE ERRO", "index": 354, "size": 30 },
+        { "name": "BRANCOS", "index": 384, "size": 348 },
+        { "name": "NÚMERO SEQUENCIAL DO RETORNO", "index": 732, "size": 10 },
+        { "name": "VERSÃO DO ARQUIVO", "index": 742, "size": 3 },
+        { "name": "NÚMERO SEQUENCIAL DO REGISTRO", "index": 745, "size": 6 }
+      ]
+    },
+    "1": {
+      "name": "Detalhe",
+      "fields": [
+        { "name": "TIPO DE REGISTRO", "index": 1, "size": 1 },
+        { "name": "IDENTIFICADOR", "index": 2, "size": 35 },
+        { "name": "TIPO PESSOA RECEBEDOR", "index": 37, "size": 2 },
+        { "name": "CPF CNPJ", "index": 39, "size": 14 },
+        { "name": "AGÊNCIA", "index": 53, "size": 4 },
+        { "name": "CONTA", "index": 57, "size": 20 },
+        { "name": "TIPO CONTA", "index": 77, "size": 4 },
+        { "name": "CHAVE PIX", "index": 81, "size": 77 },
+        { "name": "TIPO COBRANÇA", "index": 158, "size": 1 },
+        { "name": "CÓDIGO DO MOVIMENTO", "index": 159, "size": 2 },
+        { "name": "TIMESTAMP EXPIRAÇÃO", "index": 161, "size": 14 },
+        { "name": "DATA VENCIMENTO", "index": 175, "size": 8 },
+        { "name": "VALIDADE APÓS VENCIMENTO", "index": 183, "size": 4 },
+        { "name": "VALOR ORIGINAL", "index": 187, "size": 17 },
+        { "name": "TIPO PESSOA DEVEDOR", "index": 204, "size": 2 },
+        { "name": "CPF CNPJ DEVEDOR", "index": 206, "size": 14 },
+        { "name": "NOME DEVEDOR", "index": 220, "size": 140 },
+        { "name": "SOLICITAÇÃO AO PAGADOR", "index": 360, "size": 140 },
+        { "name": "EXCLUSIVO PSP RECEBEDOR", "index": 500, "size": 60 },
+        { "name": "DATA DE MOVIMENTO", "index": 560, "size": 8 },
+        { "name": "CÓDIGOS DE ERRO", "index": 568, "size": 30 },
+        { "name": "REVISÃO", "index": 598, "size": 4 },
+        { "name": "TARIFA DE COBRANÇA", "index": 602, "size": 17 },
+        { "name": "BRANCOS", "index": 619, "size": 126 },
+        { "name": "NÚMERO SEQUENCIAL", "index": 745, "size": 6 }
+      ]
+    },
+    "2": {
+      "name": "Detalhe Informações Adicionais",
+      "fields": [
+        { "name": "TIPO DE REGISTRO", "index": 1, "size": 1 },
+        { "name": "IDENTIFICADOR", "index": 2, "size": 35 },
+        { "name": "NOME", "index": 37, "size": 50 },
+        { "name": "VALOR", "index": 87, "size": 200 },
+        { "name": "NOME 2", "index": 287, "size": 50 },
+        { "name": "VALOR 2", "index": 337, "size": 200 },
+        { "name": "BRANCOS", "index": 537, "size": 208 },
+        { "name": "NÚMERO SEQUENCIAL", "index": 745, "size": 6 }
+      ]
+    },
+    "4": {
+      "name": "Registro Transação QR Code EMV",
+      "fields": [
+        { "name": "TIPO DE REGISTRO", "index": 1, "size": 1 },
+        { "name": "IDENTIFICADOR", "index": 2, "size": 35 },
+        { "name": "CHAVE PIX", "index": 37, "size": 77 },
+        { "name": "CÓDIGO MOVIMENTO", "index": 114, "size": 2 },
+        { "name": "DATA MOVIMENTO", "index": 116, "size": 8 },
+        { "name": "EMV DO QR CODE", "index": 124, "size": 500 },
+        { "name": "LOCATION", "index": 624, "size": 77 },
+        { "name": "BRANCOS", "index": 701, "size": 44 },
+        { "name": "NÚMERO SEQUENCIAL", "index": 745, "size": 6 }
+      ]
+    },
+    "5": {
+      "name": "Registro Recebimento",
+      "fields": [
+        { "name": "TIPO DE REGISTRO", "index": 1, "size": 1 },
+        { "name": "IDENTIFICADOR", "index": 2, "size": 35 },
+        { "name": "ISPB PARTICIPANTE", "index": 37, "size": 8 },
+        { "name": "TIPO PESSOA RECEBEDOR", "index": 45, "size": 2 },
+        { "name": "CPF CNPJ", "index": 47, "size": 14 },
+        { "name": "AGÊNCIA", "index": 61, "size": 4 },
+        { "name": "CONTA", "index": 65, "size": 20 },
+        { "name": "TIPO CONTA", "index": 85, "size": 4 },
+        { "name": "CHAVE PIX", "index": 89, "size": 77 },
+        { "name": "TIPO COBRANÇA", "index": 166, "size": 1 },
+        { "name": "CÓDIGO MOVIMENTO", "index": 167, "size": 2 },
+        { "name": "DATA MOVIMENTO", "index": 169, "size": 8 },
+        { "name": "DATA VENCIMENTO", "index": 177, "size": 8 },
+        { "name": "TIMESTAMP PAGAMENTO", "index": 185, "size": 14 },
+        { "name": "VALOR ORIGINAL", "index": 199, "size": 17 },
+        { "name": "VALOR JUROS", "index": 216, "size": 17 },
+        { "name": "VALOR MULTA", "index": 233, "size": 17 },
+        { "name": "VALOR ABATIMENTO", "index": 250, "size": 17 },
+        { "name": "VALOR DESCONTO", "index": 267, "size": 17 },
+        { "name": "VALOR FINAL", "index": 284, "size": 17 },
+        { "name": "VALOR PAGO", "index": 301, "size": 17 },
+        { "name": "TIPO PESSOA DEVEDOR", "index": 318, "size": 2 },
+        { "name": "CPF CNPJ DEVEDOR", "index": 320, "size": 14 },
+        { "name": "TIPO PESSOA PAGADOR FINAL", "index": 334, "size": 2 },
+        { "name": "CPF CNPJ PAGADOR FINAL", "index": 336, "size": 14 },
+        { "name": "NOME PAGADOR FINAL", "index": 350, "size": 140 },
+        { "name": "MENSAGEM PAGADOR FINAL", "index": 490, "size": 140 },
+        { "name": "CÓDIGO LIQUIDAÇÃO", "index": 630, "size": 2 },
+        { "name": "END TO END ID", "index": 632, "size": 32 },
+        { "name": "REVISÃO", "index": 664, "size": 4 },
+        { "name": "EXCLUSIVO PSP RECEBEDOR", "index": 668, "size": 60 },
+        { "name": "TARIFA COBRANÇA", "index": 728, "size": 17 },
+        { "name": "NÚMERO SEQUENCIAL", "index": 745, "size": 6 }
+      ]
+    },
+    "9": {
+      "name": "Trailer",
+      "fields": [
+        { "name": "TIPO DE REGISTRO", "index": 1, "size": 1 },
+        { "name": "CÓDIGO RETORNO", "index": 2, "size": 1 },
+        { "name": "CÓDIGO SERVIÇO", "index": 3, "size": 2 },
+        { "name": "ISPB", "index": 5, "size": 8 },
+        { "name": "CÓDIGOS DE ERRO", "index": 13, "size": 30 },
+        { "name": "BRANCOS", "index": 43, "size": 670 },
+        { "name": "VALOR TOTAL", "index": 713, "size": 17 },
+        { "name": "QTDE DETALHES", "index": 730, "size": 15 },
+        { "name": "NÚMERO SEQUENCIAL", "index": 745, "size": 6 }
+      ]
+    }
+  }
+}

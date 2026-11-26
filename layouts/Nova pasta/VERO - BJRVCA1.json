@@ -1,0 +1,243 @@
+{
+  "icon": "vero.png",
+  "validation1": { "value": "00", "index": 1, "size": 2 },
+  "validation2": { "value": "BJRVCA1", "index": 43, "size": 7 },
+  "validation3": { "value": "VERO", "index": 73, "size": 4 },
+  "registers": {
+    "00": {
+      "name": "Header",
+      "fields": [
+        {
+          "name": "Tipo Registro",
+          "index": 1,
+          "size": 2
+        },
+        {
+          "name": "Nome do Arquivo",
+          "index": 3,
+          "size": 40
+        },
+        {
+          "name": "Identificador do Arquivo",
+          "index": 43,
+          "size": 8
+        },
+        {
+          "name": "Data Contratação Antecipação",
+          "index": 51,
+          "size": 8
+        },
+        {
+          "name": "Data Geração",
+          "index": 59,
+          "size": 8
+        },
+        {
+          "name": "Hora Geração",
+          "index": 67,
+          "size": 6
+        },
+        {
+          "name": "Origem",
+          "index": 73,
+          "size": 10
+        },
+        {
+          "name": "CNPJ Estabelecimento",
+          "index": 83,
+          "size": 14
+        },
+        {
+          "name": "Brancos",
+          "index": 97,
+          "size": 215
+        },
+        {
+          "name": "Sequência Registro",
+          "index": 312,
+          "size": 9
+        }
+      ]
+    },
+    "10": {
+      "name": "Contratos de Antecipação",
+      "fields": [
+        {
+          "name": "Tipo Registro",
+          "index": 1,
+          "size": 2
+        },
+        {
+          "name": "CNPJ Estabelecimento",
+          "index": 3,
+          "size": 14
+        },
+        {
+          "name": "Bandeira",
+          "index": 17,
+          "size": 15
+        },
+        {
+          "name": "Data Contratação",
+          "index": 32,
+          "size": 8
+        },
+        {
+          "name": "Número do Contrato",
+          "index": 40,
+          "size": 40
+        },
+        {
+          "name": "Valor Contratado Antecipação",
+          "index": 80,
+          "size": 15
+        },
+        {
+          "name": "Valor Taxa Antecipação",
+          "index": 95,
+          "size": 15
+        },
+        {
+          "name": "Valor de Registro",
+          "index": 110,
+          "size": 15
+        },
+        {
+          "name": "Valor Líquido da Antecipação",
+          "index": 125,
+          "size": 15
+        },
+        {
+          "name": "Brancos",
+          "index": 140,
+          "size": 172
+        },
+        {
+          "name": "Sequência do Registro",
+          "index": 312,
+          "size": 9
+        }
+      ]
+    },
+    "20": {
+      "name": "Transações Bandeiras Antecipadas",
+      "fields": [
+        {
+          "name": "Tipo Registro",
+          "index": 1,
+          "size": 2
+        },
+        {
+          "name": "CNPJ Estabelecimento",
+          "index": 3,
+          "size": 14
+        },
+        {
+          "name": "Data da Transação",
+          "index": 17,
+          "size": 8
+        },
+        {
+          "name": "NSU da Transação",
+          "index": 25,
+          "size": 8
+        },
+        {
+          "name": "Número da Parcela",
+          "index": 33,
+          "size": 2
+        },
+        {
+          "name": "Quantidade de Parcelas",
+          "index": 35,
+          "size": 2
+        },
+        {
+          "name": "Valor Parcela",
+          "index": 37,
+          "size": 15
+        },
+        {
+          "name": "Data Vencimento Antecipação",
+          "index": 52,
+          "size": 8
+        },
+        {
+          "name": "Brancos",
+          "index": 60,
+          "size": 252
+        },
+        {
+          "name": "Sequência do Registro",
+          "index": 312,
+          "size": 9
+        }
+      ]
+    },
+    "99": {
+      "name": "Trailer",
+      "fields": [
+        {
+          "name": "Tipo Registro",
+          "index": 1,
+          "size": 2
+        },
+        {
+          "name": "Nome do Arquivo",
+          "index": 3,
+          "size": 40
+        },
+        {
+          "name": "Identificador do Arquivo",
+          "index": 43,
+          "size": 8
+        },
+        {
+          "name": "Data Referência das informações",
+          "index": 51,
+          "size": 8
+        },
+        {
+          "name": "Data Geração",
+          "index": 59,
+          "size": 8
+        },
+        {
+          "name": "Hora Geração",
+          "index": 67,
+          "size": 6
+        },
+        {
+          "name": "Origem",
+          "index": 73,
+          "size": 10
+        },
+        {
+          "name": "CNPJ Estabelecimento",
+          "index": 83,
+          "size": 14
+        },
+        {
+          "name": "Quantidade de Contratos de Antecipação",
+          "index": 97,
+          "size": 9
+        },
+        {
+          "name": "Quantidade de transações Antecipadas",
+          "index": 106,
+          "size": 9
+        },
+        {
+          "name": "Brancos",
+          "index": 115,
+          "size": 197
+        },
+        {
+          "name": "Sequência Registro",
+          "index": 312,
+          "size": 9
+        }
+      ]
+    }
+  }
+}

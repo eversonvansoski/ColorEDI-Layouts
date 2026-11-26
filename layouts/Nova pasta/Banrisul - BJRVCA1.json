@@ -1,0 +1,323 @@
+{
+  "icon": "banrisul.png",
+  "validation1": { "value": "00", "index": 1, "size": 2 },
+  "validation2": { "value": "BJRVCA1", "index": 43, "size": 7 },
+  "validation3": { "value": "BANRISUL", "index": 73, "size": 8 },
+  "registers": {
+    "00": {
+      "name": "Header",
+      "fields": [
+        {
+          "name": "Tipo Registro",
+          "index": 1,
+          "size": 2
+        },
+        {
+          "name": "Nome do Arquivo",
+          "index": 3,
+          "size": 40
+        },
+        {
+          "name": "Identificador do Arquivo",
+          "index": 43,
+          "size": 8
+        },
+        {
+          "name": "Data Referência Banrisul",
+          "index": 51,
+          "size": 8
+        },
+        {
+          "name": "Data Geração",
+          "index": 59,
+          "size": 8
+        },
+        {
+          "name": "Hora Geração",
+          "index": 67,
+          "size": 6
+        },
+        {
+          "name": "Origem",
+          "index": 73,
+          "size": 10
+        },
+        {
+          "name": "CNPJ Conveniado",
+          "index": 83,
+          "size": 14
+        },
+        {
+          "name": "Brancos",
+          "index": 97,
+          "size": 215
+        },
+        {
+          "name": "Sequência Registro",
+          "index": 312,
+          "size": 9
+        }
+      ]
+    },
+    "10": {
+      "name": "Registro de Movimento",
+      "fields": [
+        {
+          "name": "Tipo Registro",
+          "index": 1,
+          "size": 2
+        },
+        {
+          "name": "CNPJ Estabelecimento",
+          "index": 3,
+          "size": 14
+        },
+        {
+          "name": "Rede",
+          "index": 17,
+          "size": 11
+        },
+        {
+          "name": "Estabelecimento",
+          "index": 28,
+          "size": 15
+        },
+        {
+          "name": "Terminal",
+          "index": 43,
+          "size": 8
+        },
+        {
+          "name": "Data Movimento",
+          "index": 51,
+          "size": 8
+        },
+        {
+          "name": "NSU movimento",
+          "index": 59,
+          "size": 8
+        },
+        {
+          "name": "Parcela",
+          "index": 67,
+          "size": 2
+        },
+        {
+          "name": "Qtde Parcelas",
+          "index": 69,
+          "size": 2
+        },
+        {
+          "name": "Hora Movimento",
+          "index": 71,
+          "size": 6
+        },
+        {
+          "name": "Data Origem",
+          "index": 77,
+          "size": 8
+        },
+        {
+          "name": "Hora Origem",
+          "index": 85,
+          "size": 4
+        },
+        {
+          "name": "NSU Origem",
+          "index": 89,
+          "size": 6
+        },
+        {
+          "name": "Cód. Mensagem",
+          "index": 95,
+          "size": 4
+        },
+        {
+          "name": "Cód. Processamento",
+          "index": 99,
+          "size": 6
+        },
+        {
+          "name": "Serviço",
+          "index": 105,
+          "size": 4
+        },
+        {
+          "name": "Situação",
+          "index": 109,
+          "size": 2
+        },
+        {
+          "name": "Valor",
+          "index": 111,
+          "size": 15
+        },
+        {
+          "name": "Valor Parcela",
+          "index": 126,
+          "size": 15
+        },
+        {
+          "name": "Data Crédito",
+          "index": 141,
+          "size": 8
+        },
+        {
+          "name": "Tarifa Admin Fixa",
+          "index": 149,
+          "size": 6
+        },
+        {
+          "name": "Taxa Administração",
+          "index": 155,
+          "size": 6
+        },
+        {
+          "name": "Tarifa Admin Cobrada",
+          "index": 161,
+          "size": 10
+        },
+        {
+          "name": "Tarifa Comunicação",
+          "index": 171,
+          "size": 6
+        },
+        {
+          "name": "Valor Líquido",
+          "index": 177,
+          "size": 15
+        },
+        {
+          "name": "Prazo",
+          "index": 192,
+          "size": 3
+        },
+        {
+          "name": "Prazo Última Parcela",
+          "index": 195,
+          "size": 3
+        },
+        {
+          "name": "Data Confirmação",
+          "index": 198,
+          "size": 8
+        },
+        {
+          "name": "Hora Confirmação",
+          "index": 206,
+          "size": 6
+        },
+        {
+          "name": "Id Pedido B2B",
+          "index": 212,
+          "size": 40
+        },
+        {
+          "name": "CNPJ/CPF B2B",
+          "index": 252,
+          "size": 14
+        },
+        {
+          "name": "Data do movimento",
+          "index": 266,
+          "size": 3
+        },
+        {
+          "name": "NSU Formato Antigo",
+          "index": 269,
+          "size": 6
+        },
+        {
+          "name": "Rede | Estabelecimento",
+          "index": 275,
+          "size": 15
+        },
+        {
+          "name": "Rede Própria",
+          "index": 290,
+          "size": 1
+        },
+        {
+          "name": "BIN",
+          "index": 291,
+          "size": 6
+        },
+        {
+          "name": "PAN",
+          "index": 297,
+          "size": 4
+        },
+        {
+          "name": "Reserva",
+          "index": 301,
+          "size": 11
+        },
+        {
+          "name": "Sequência Registro",
+          "index": 312,
+          "size": 9
+        }
+      ]
+    },
+    "99": {
+      "name": "Trailer",
+      "fields": [
+        {
+          "name": "Tipo Registro",
+          "index": 1,
+          "size": 2
+        },
+        {
+          "name": "Nome do Arquivo",
+          "index": 3,
+          "size": 40
+        },
+        {
+          "name": "Identificador do Arquivo",
+          "index": 43,
+          "size": 8
+        },
+        {
+          "name": "Data Referência Banrisul",
+          "index": 51,
+          "size": 8
+        },
+        {
+          "name": "Data Geração",
+          "index": 59,
+          "size": 8
+        },
+        {
+          "name": "Hora Geração",
+          "index": 67,
+          "size": 6
+        },
+        {
+          "name": "Origem",
+          "index": 73,
+          "size": 10
+        },
+        {
+          "name": "CNPJ Conveniado",
+          "index": 83,
+          "size": 14
+        },
+        {
+          "name": "Qtde Registros G1",
+          "index": 97,
+          "size": 9
+        },
+        {
+          "name": "Reserva",
+          "index": 106,
+          "size": 206
+        },
+        {
+          "name": "Sequência Registro",
+          "index": 312,
+          "size": 9
+        }
+      ]
+    }
+  }
+}

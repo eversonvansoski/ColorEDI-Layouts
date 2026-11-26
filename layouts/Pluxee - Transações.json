@@ -1,0 +1,108 @@
+{
+  "icon": "pluxee.png",
+  "registers": {
+    "0": {
+      "name": "Header",
+      "fields": [
+        { "name": "TIPO DE REGISTRO", "index": 1, "size": 1 },
+        { "name": "DATA DE CRIACAO DO ARQUIVO", "index": 2, "size": 8 },
+        { "name": "HORA DE CRIACAO DO ARQUIVO", "index": 10, "size": 6 },
+        { "name": "DATA DE REFERENCIA DO MOVIMENTO", "index": 16, "size": 8 },
+        { "name": "ARQUIVO E VERSAO", "index": 24, "size": 8 },
+        { "name": "CNPJ DO ESTABELECIMENTO (LOJA OU MATRIZ)", "index": 32, "size": 15 },
+        { "name": "CNPJ DA ADMINISTRADORA", "index": 47, "size": 14 },
+        { "name": "NOME DA ADMINISTRADORA", "index": 61, "size": 20 },
+        { "name": "SEQUENCIA", "index": 81, "size": 9 },
+        { "name": "CODIGO DO ESTABELECIMENTO", "index": 90, "size": 10 },
+        { "name": "CODIGO DA LOJA", "index": 100, "size": 10 },
+        { "name": "SEQUENCIA DE ARQUIVO", "index": 110, "size": 6 },
+        { "name": "CODIGO DA ADMINISTRADORA", "index": 116, "size": 2 },
+        { "name": "TIPO DE ARQUIVO", "index": 118, "size": 2 },
+        { "name": "RESERVADO PARA USO FUTURO", "index": 120, "size": 81 }
+      ]
+    },
+    "1": {
+      "name": "Resumo de Vendas",
+      "fields": [
+        { "name": "TIPO DE REGISTRO", "index": 1, "size": 1 },
+        { "name": "CNPJ DO ESTABELECIMENTO", "index": 2, "size": 15 },
+        { "name": "CODIGO DO PRODUTO", "index": 17, "size": 2 },
+        { "name": "FORMA DE CAPTURA", "index": 19, "size": 3 },
+        { "name": "NUMERO DO RV", "index": 22, "size": 9 },
+        { "name": "DATA DO RV", "index": 31, "size": 8 },
+        { "name": "DATA DO PAGAMENTO DO RV", "index": 39, "size": 8 },
+        { "name": "BANCO", "index": 47, "size": 3 },
+        { "name": "AGENCIA", "index": 50, "size": 6 },
+        { "name": "CONTA CORRENTE", "index": 56, "size": 11 },
+        { "name": "NUMERO DE CVs ACEITOS", "index": 67, "size": 9 },
+        { "name": "NUMERO DE CVs REJEITADOS", "index": 76, "size": 9 },
+        { "name": "VALOR BRUTO", "index": 85, "size": 12 },
+        { "name": "VALOR LIQUIDO", "index": 97, "size": 12 },
+        { "name": "VALOR TAXA DE SERVICO", "index": 109, "size": 12 },
+        { "name": "VALOR COMISSAO", "index": 121, "size": 12 },
+        { "name": "VALOR REJEITADO", "index": 133, "size": 12 },
+        { "name": "VALOR CREDITO", "index": 145, "size": 12 },
+        { "name": "VALOR ENCARGOS", "index": 157, "size": 12 },
+        { "name": "INDICADOR DE TIPO DE PAGAMENTO", "index": 169, "size": 2 },
+        { "name": "CODIGO DO ESTABELECIMENTO", "index": 171, "size": 10 },
+        { "name": "CODIGO DA LOJA", "index": 181, "size": 10 },
+        { "name": "RESERVADO PARA USO FUTURO", "index": 191, "size": 10 }
+      ]
+    },
+    "2": {
+      "name": "Transacoes",
+      "fields": [
+        { "name": "TIPO DE REGISTRO", "index": 1, "size": 1 },
+        { "name": "CNPJ DO ESTABELECIMENTO", "index": 2, "size": 15 },
+        { "name": "NUMERO DO RV", "index": 17, "size": 9 },
+        { "name": "NSU DA ADMINISTRADORA (NUMERO DO CV)", "index": 26, "size": 12 },
+        { "name": "DATA DA TRANSACAO", "index": 38, "size": 8 },
+        { "name": "HORA DA TRANSACAO", "index": 46, "size": 6 },
+        { "name": "NUMERO DO CARTAO", "index": 52, "size": 19 },
+        { "name": "VALOR DA TRANSACAO", "index": 71, "size": 12 },
+        { "name": "VALOR SAQUE", "index": 83, "size": 12 },
+        { "name": "VALOR DA TAXA DE SERVICO", "index": 95, "size": 12 },
+        { "name": "NUMERO DE PARCELAS", "index": 107, "size": 2 },
+        { "name": "NUMERO DA PARCELA PAGA", "index": 109, "size": 2 },
+        { "name": "VALOR DA PARCELA PAGA", "index": 111, "size": 12 },
+        { "name": "DATA DO PAGAMENTO", "index": 123, "size": 8 },
+        { "name": "CODIGO DE AUTORIZACAO", "index": 131, "size": 10 },
+        { "name": "CODIGO DO ESTABELECIMENTO", "index": 141, "size": 10 },
+        { "name": "CODIGO DA LOJA", "index": 151, "size": 10 },
+        { "name": "NUMERO DO TERMINAL", "index": 161, "size": 8 },
+        { "name": "NTT HOST", "index": 169, "size": 6 },
+        { "name": "REDE CAPTURA DE ORIGEM", "index": 175, "size": 3 },
+        { "name": "CODIGO DA FORMA", "index": 178, "size": 2 },
+        { "name": "CODIGO DE AFILIACAO", "index": 180, "size": 15 },
+        { "name": "RESERVADO PARA USO FUTURO", "index": 195, "size": 6 }
+      ]
+    },
+    "3": {
+      "name": "Ajustes",
+      "fields": [
+        { "name": "TIPO DE REGISTRO", "index": 1, "size": 1 },
+        { "name": "CNPJ DO ESTABELECIMENTO", "index": 2, "size": 15 },
+        { "name": "NUMERO DO RV AJUSTADO", "index": 17, "size": 9 },
+        { "name": "DATA DO AJUSTE", "index": 26, "size": 8 },
+        { "name": "NUMERO DO CARTAO", "index": 34, "size": 19 },
+        { "name": "SINAL DO VALOR DO AJUSTE", "index": 53, "size": 1 },
+        { "name": "VALOR DO AJUSTE", "index": 54, "size": 12 },
+        { "name": "MOTIVO DO AJUSTE", "index": 66, "size": 2 },
+        { "name": "NUMERO DO RV ORIGINAL", "index": 68, "size": 9 },
+        { "name": "NSU DA ADMINISTRADORA (NUMERO DO CV)", "index": 77, "size": 12 },
+        { "name": "DATA TRANSACAO ORIGINAL", "index": 89, "size": 8 },
+        { "name": "CODIGO DO ESTABELECIMENTO", "index": 97, "size": 10 },
+        { "name": "CODIGO DA LOJA", "index": 107, "size": 10 },
+        { "name": "RESERVADO PARA USO FUTURO", "index": 117, "size": 84 }
+      ]
+    },
+    "9": {
+      "name": "Trailler",
+      "fields": [
+        { "name": "TIPO DE REGISTRO", "index": 1, "size": 1 },
+        { "name": "QUANTIDADE DE REGISTROS", "index": 2, "size": 9 },
+        { "name": "RESERVADO PARA USO FUTURO", "index": 11, "size": 190 }
+      ]
+    }
+  }
+}

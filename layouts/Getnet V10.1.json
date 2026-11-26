@@ -1,0 +1,858 @@
+{
+  "icon": "getnet.png",
+  "validation1": { "value": "0", "index": 1, "size": 1 },
+  "validation2": { "value": "GETNET", "index": 61, "size": 6 },
+  "validation3": { "value": "V.10.1", "index": 98, "size": 6 },
+  "registers": {
+    "0": {
+      "name": "Header",
+      "fields": [
+        {
+          "name": "Tipo de Registro",
+          "index": 1,
+          "size": 1
+        },
+        {
+          "name": "Data de criação do arquivo",
+          "index": 2,
+          "size": 8
+        },
+        {
+          "name": "Hora de criação do arquivo",
+          "index": 10,
+          "size": 6
+        },
+        {
+          "name": "Data de referência do Movimento",
+          "index": 16,
+          "size": 8
+        },
+        {
+          "name": "Arquivo e Versão",
+          "index": 24,
+          "size": 8
+        },
+        {
+          "name": "Código do Estabelecimento (loja ou matriz)",
+          "index": 32,
+          "size": 15
+        },
+        {
+          "name": "CNPJ do adquirente",
+          "index": 47,
+          "size": 14
+        },
+        {
+          "name": "Nome do adquirente",
+          "index": 61,
+          "size": 20
+        },
+        {
+          "name": "Sequência",
+          "index": 81,
+          "size": 9
+        },
+        {
+          "name": "Código do adquirente",
+          "index": 90,
+          "size": 2
+        },
+        {
+          "name": "Versão do Layout",
+          "index": 92,
+          "size": 25
+        },
+        {
+          "name": "Reservado para uso futuro",
+          "index": 117,
+          "size": 284
+        }
+      ]
+    },
+    "1": {
+      "name": "Resumo Transacional",
+      "fields": [
+        {
+          "name": "Tipo de Registro",
+          "index": 1,
+          "size": 1
+        },
+        {
+          "name": "Código do Estabelecimento Comercial",
+          "index": 2,
+          "size": 15
+        },
+        {
+          "name": "Código do Produto",
+          "index": 17,
+          "size": 2
+        },
+        {
+          "name": "Forma de Captura",
+          "index": 19,
+          "size": 3
+        },
+        {
+          "name": "Número do RV",
+          "index": 22,
+          "size": 9
+        },
+        {
+          "name": "Data do RV",
+          "index": 31,
+          "size": 8
+        },
+        {
+          "name": "Data do Pagamento do RV",
+          "index": 39,
+          "size": 8
+        },
+        {
+          "name": "Banco",
+          "index": 47,
+          "size": 3
+        },
+        {
+          "name": "Agência",
+          "index": 50,
+          "size": 6
+        },
+        {
+          "name": "ZEROS",
+          "index": 56,
+          "size": 11
+        },
+        {
+          "name": "Número do CVs Aceitos",
+          "index": 67,
+          "size": 9
+        },
+        {
+          "name": "Número de CVs Rejeitados",
+          "index": 76,
+          "size": 9
+        },
+        {
+          "name": "Valor Bruto",
+          "index": 85,
+          "size": 12
+        },
+        {
+          "name": "Valor Líquido",
+          "index": 97,
+          "size": 12
+        },
+        {
+          "name": "Valor da tarifa",
+          "index": 109,
+          "size": 12
+        },
+        {
+          "name": "Valor da Taxa de Desconto",
+          "index": 121,
+          "size": 12
+        },
+        {
+          "name": "Valor Rejeitado",
+          "index": 133,
+          "size": 12
+        },
+        {
+          "name": "Valor Crédito",
+          "index": 145,
+          "size": 12
+        },
+        {
+          "name": "ZEROS",
+          "index": 157,
+          "size": 12
+        },
+        {
+          "name": "Indicador do Tipo de Pagamento",
+          "index": 169,
+          "size": 2
+        },
+        {
+          "name": "Número da parcela do RV",
+          "index": 171,
+          "size": 2
+        },
+        {
+          "name": "Quantidade de parcelas do RV",
+          "index": 173,
+          "size": 2
+        },
+        {
+          "name": "Código do estabelecimento comercial Centralizador dos Pagamentos",
+          "index": 175,
+          "size": 15
+        },
+        {
+          "name": "ZEROS",
+          "index": 190,
+          "size": 15
+        },
+        {
+          "name": "Data do vencimento original",
+          "index": 205,
+          "size": 8
+        },
+        {
+          "name": "ZEROS",
+          "index": 213,
+          "size": 12
+        },
+        {
+          "name": "ZEROS",
+          "index": 225,
+          "size": 12
+        },
+        {
+          "name": "Número de controle operação cobrança",
+          "index": 237,
+          "size": 18
+        },
+        {
+          "name": "Valor líquido cobrança (Aluguel de POS ou ajuste de serviços)",
+          "index": 255,
+          "size": 12
+        },
+        {
+          "name": "ZEROS",
+          "index": 267,
+          "size": 15
+        },
+        {
+          "name": "Moeda",
+          "index": 282,
+          "size": 3
+        },
+        {
+          "name": "Identificador de baixa da cobrança de serviço externa (fora da agenda financeira)",
+          "index": 285,
+          "size": 1
+        },
+        {
+          "name": "Sinal da transação e/ou ajuste",
+          "index": 286,
+          "size": 1
+        },
+        {
+          "name": "Tipo de conta para pagamento",
+          "index": 287,
+          "size": 2
+        },
+        {
+          "name": "Conta Corrente",
+          "index": 289,
+          "size": 20
+        },
+        {
+          "name": "Chave da UR",
+          "index": 309,
+          "size": 25
+        },
+        {
+          "name": "Reservado para uso futuro",
+          "index": 359,
+          "size": 42
+        }
+      ]
+    },
+    "2": {
+      "name": "Analítico Transacional",
+      "fields": [
+        {
+          "name": "Tipo de Registro",
+          "index": 1,
+          "size": 1
+        },
+        {
+          "name": "Código do Estabelecimento Comercial",
+          "index": 2,
+          "size": 15
+        },
+        {
+          "name": "Número do RV",
+          "index": 17,
+          "size": 9
+        },
+        {
+          "name": "NSU do adquirente (Número do CV)",
+          "index": 26,
+          "size": 12
+        },
+        {
+          "name": "Data da Transação",
+          "index": 38,
+          "size": 8
+        },
+        {
+          "name": "Hora da Transação",
+          "index": 46,
+          "size": 6
+        },
+        {
+          "name": "Número do Cartão",
+          "index": 52,
+          "size": 19
+        },
+        {
+          "name": "Valor da Transação",
+          "index": 71,
+          "size": 12
+        },
+        {
+          "name": "Valor do Saque",
+          "index": 83,
+          "size": 12
+        },
+        {
+          "name": "Valor da Taxa de Embarque",
+          "index": 95,
+          "size": 12
+        },
+        {
+          "name": "Número de Parcelas",
+          "index": 107,
+          "size": 2
+        },
+        {
+          "name": "Número da Parcela relacionada ao CV",
+          "index": 109,
+          "size": 2
+        },
+        {
+          "name": "Valor da Parcela",
+          "index": 111,
+          "size": 12
+        },
+        {
+          "name": "Data do Pagamento",
+          "index": 123,
+          "size": 8
+        },
+        {
+          "name": "Código de Autorização",
+          "index": 131,
+          "size": 10
+        },
+        {
+          "name": "Forma de Captura",
+          "index": 141,
+          "size": 3
+        },
+        {
+          "name": "Status da Transação",
+          "index": 144,
+          "size": 1
+        },
+        {
+          "name": "Código do estabelecimento comercial Centralizador dos Pagamentos",
+          "index": 145,
+          "size": 15
+        },
+        {
+          "name": "Código do Terminal",
+          "index": 160,
+          "size": 8
+        },
+        {
+          "name": "Moeda",
+          "index": 168,
+          "size": 3
+        },
+        {
+          "name": "Origem do Emissor do Cartão",
+          "index": 171,
+          "size": 1
+        },
+        {
+          "name": "Sinal da transação",
+          "index": 172,
+          "size": 1
+        },
+        {
+          "name": "Carteira Digital",
+          "index": 173,
+          "size": 3
+        },
+        {
+          "name": "Valor Comissão da venda",
+          "index": 176,
+          "size": 12
+        },
+        {
+          "name": "Identificador de tipo do próximo conteudo",
+          "index": 188,
+          "size": 2
+        },
+        {
+          "name": "Conteúdo dinâmico",
+          "index": 190,
+          "size": 118
+        },
+        {
+          "name": "Identificador de tipo do próximo conteudo",
+          "index": 308,
+          "size": 2
+        },
+        {
+          "name": "Conteúdo dinâmico",
+          "index": 310,
+          "size": 50
+        },
+        {
+          "name": "Reservado para uso futuro",
+          "index": 360,
+          "size": 41
+        }
+      ]
+    },
+    "3": {
+      "name": "Ajustes Financeiros",
+      "fields": [
+        {
+          "name": "Tipo de Registro",
+          "index": 1,
+          "size": 1
+        },
+        {
+          "name": "Código do Estabelecimento Comercial",
+          "index": 2,
+          "size": 15
+        },
+        {
+          "name": "Número do RV ajustado",
+          "index": 17,
+          "size": 9
+        },
+        {
+          "name": "Data do RV",
+          "index": 26,
+          "size": 8
+        },
+        {
+          "name": "Data do Pagamento do RV",
+          "index": 34,
+          "size": 8
+        },
+        {
+          "name": "Identificador do ajuste",
+          "index": 42,
+          "size": 20
+        },
+        {
+          "name": "Brancos",
+          "index": 62,
+          "size": 1
+        },
+        {
+          "name": "Sinal do valor do ajuste",
+          "index": 63,
+          "size": 1
+        },
+        {
+          "name": "Valor do ajuste",
+          "index": 64,
+          "size": 12
+        },
+        {
+          "name": "Motivo do ajuste",
+          "index": 76,
+          "size": 2
+        },
+        {
+          "name": "Data da carta",
+          "index": 78,
+          "size": 8
+        },
+        {
+          "name": "Número do Cartão",
+          "index": 86,
+          "size": 19
+        },
+        {
+          "name": "Número do RV original",
+          "index": 105,
+          "size": 9
+        },
+        {
+          "name": "NSU do adquirente (Número do CV)",
+          "index": 114,
+          "size": 12
+        },
+        {
+          "name": "Data da transação original",
+          "index": 126,
+          "size": 8
+        },
+        {
+          "name": "Indicador do Tipo de Pagamento",
+          "index": 134,
+          "size": 2
+        },
+        {
+          "name": "Número do Terminal (transação original)",
+          "index": 136,
+          "size": 8
+        },
+        {
+          "name": "Data Pagamento (original)",
+          "index": 144,
+          "size": 8
+        },
+        {
+          "name": "Moeda",
+          "index": 152,
+          "size": 3
+        },
+        {
+          "name": "Valor Comissão da venda",
+          "index": 155,
+          "size": 12
+        },
+        {
+          "name": "Identificador de tipo do próximo conteudo",
+          "index": 167,
+          "size": 2
+        },
+        {
+          "name": "Conteúdo dinâmico",
+          "index": 169,
+          "size": 118
+        },
+        {
+          "name": "Reservado para uso futuro",
+          "index": 287,
+          "size": 114
+        }
+      ]
+    },
+    "5": {
+      "name": "Resumo Financeiro",
+      "fields": [
+        {
+          "name": "Tipo de Registro",
+          "index": 1,
+          "size": 1
+        },
+        {
+          "name": "Código do Estabelecimento Comercial",
+          "index": 2,
+          "size": 15
+        },
+        {
+          "name": "Data da Operação",
+          "index": 17,
+          "size": 8
+        },
+        {
+          "name": "Data do crédito da operação",
+          "index": 25,
+          "size": 8
+        },
+        {
+          "name": "Número da Operação",
+          "index": 33,
+          "size": 20
+        },
+        {
+          "name": "Tipo de operação",
+          "index": 53,
+          "size": 2
+        },
+        {
+          "name": "ZEROS",
+          "index": 55,
+          "size": 12
+        },
+        {
+          "name": "Valor bruto da operação – Adquirência",
+          "index": 67,
+          "size": 12
+        },
+        {
+          "name": "Valor do custo da operação",
+          "index": 79,
+          "size": 12
+        },
+        {
+          "name": "Valor líquido da operação",
+          "index": 91,
+          "size": 12
+        },
+        {
+          "name": "Taxa mensal da operação (%)",
+          "index": 103,
+          "size": 11
+        },
+        {
+          "name": "Tipo de conta do estabelecimento",
+          "index": 114,
+          "size": 2
+        },
+        {
+          "name": "Banco",
+          "index": 116,
+          "size": 3
+        },
+        {
+          "name": "Agência",
+          "index": 119,
+          "size": 6
+        },
+        {
+          "name": "Conta Corrente",
+          "index": 125,
+          "size": 20
+        },
+        {
+          "name": "Canal de operação",
+          "index": 145,
+          "size": 3
+        },
+        {
+          "name": "Tipo de movimento",
+          "index": 148,
+          "size": 1
+        },
+        {
+          "name": "Tipo de participante",
+          "index": 149,
+          "size": 3
+        },
+        {
+          "name": "ZEROS",
+          "index": 152,
+          "size": 18
+        },
+        {
+          "name": "Tipo de documento do participante",
+          "index": 170,
+          "size": 1
+        },
+        {
+          "name": "CNPJ/CPF do participante",
+          "index": 171,
+          "size": 14
+        },
+        {
+          "name": "Tipo de conta do estabelecimento participante",
+          "index": 185,
+          "size": 2
+        },
+        {
+          "name": "Banco do domicílio bancário participante",
+          "index": 187,
+          "size": 3
+        },
+        {
+          "name": "Agência do domicílio bancário participante",
+          "index": 190,
+          "size": 6
+        },
+        {
+          "name": "Conta do domicílio bancário participante",
+          "index": 196,
+          "size": 20
+        },
+        {
+          "name": "Código do estabelecimento comercial Centralizador dos Pagamentos",
+          "index": 216,
+          "size": 15
+        },
+        {
+          "name": "Razão Social do Participante",
+          "index": 231,
+          "size": 25
+        },
+        {
+          "name": "Código do Arranjo de Pagamento",
+          "index": 256,
+          "size": 2
+        },
+        {
+          "name": "Chave da UR",
+          "index": 258,
+          "size": 25
+        },
+        {
+          "name": "Reservado para uso futuro",
+          "index": 283,
+          "size": 118
+        }
+      ]
+    },
+    "6": {
+      "name": "Detalhe Financeiro",
+      "fields": [
+        {
+          "name": "Tipo de Registro",
+          "index": 1,
+          "size": 1
+        },
+        {
+          "name": "Código do Estabelecimento Comercial",
+          "index": 2,
+          "size": 15
+        },
+        {
+          "name": "Data da Operação",
+          "index": 17,
+          "size": 8
+        },
+        {
+          "name": "Número da Operação",
+          "index": 25,
+          "size": 20
+        },
+        {
+          "name": "Tipo de operação",
+          "index": 45,
+          "size": 2
+        },
+        {
+          "name": "ZEROS",
+          "index": 47,
+          "size": 18
+        },
+        {
+          "name": "Código do Produto",
+          "index": 65,
+          "size": 2
+        },
+        {
+          "name": "Data de vencimento da UR",
+          "index": 67,
+          "size": 8
+        },
+        {
+          "name": "ZEROS",
+          "index": 75,
+          "size": 12
+        },
+        {
+          "name": "Valor Liquido da UR Negociada",
+          "index": 87,
+          "size": 12
+        },
+        {
+          "name": "Valor do custo da UR Negociada",
+          "index": 99,
+          "size": 12
+        },
+        {
+          "name": "Valor Bruto da UR Negociada",
+          "index": 111,
+          "size": 12
+        },
+        {
+          "name": "Tipo de conta do estabelecimento",
+          "index": 123,
+          "size": 2
+        },
+        {
+          "name": "ZEROS",
+          "index": 125,
+          "size": 3
+        },
+        {
+          "name": "ZEROS",
+          "index": 128,
+          "size": 6
+        },
+        {
+          "name": "ZEROS",
+          "index": 134,
+          "size": 20
+        },
+        {
+          "name": "Tipo de movimento",
+          "index": 154,
+          "size": 1
+        },
+        {
+          "name": "Tipo de participante",
+          "index": 155,
+          "size": 3
+        },
+        {
+          "name": "ZEROS",
+          "index": 158,
+          "size": 18
+        },
+        {
+          "name": "Tipo de documento do participante",
+          "index": 176,
+          "size": 1
+        },
+        {
+          "name": "CNPJ/CPF do participante",
+          "index": 177,
+          "size": 14
+        },
+        {
+          "name": "ESPAÇO",
+          "index": 191,
+          "size": 2
+        },
+        {
+          "name": "ZEROS",
+          "index": 193,
+          "size": 3
+        },
+        {
+          "name": "ZEROS",
+          "index": 196,
+          "size": 6
+        },
+        {
+          "name": "ESPAÇO",
+          "index": 202,
+          "size": 20
+        },
+        {
+          "name": "Código do estabelecimento comercial Centralizador dos Pagamentos",
+          "index": 222,
+          "size": 15
+        },
+        {
+          "name": "Razão Social do Participante",
+          "index": 237,
+          "size": 25
+        },
+        {
+          "name": "Chave da UR",
+          "index": 262,
+          "size": 25
+        },
+        {
+          "name": "Reservado para uso futuro",
+          "index": 287,
+          "size": 114
+        }
+      ]
+    },
+    "9": {
+      "name": "Trailer",
+      "fields": [
+        {
+          "name": "Tipo de Registro",
+          "index": 1,
+          "size": 1
+        },
+        {
+          "name": "Quantidade de Registros",
+          "index": 2,
+          "size": 9
+        },
+        {
+          "name": "Reservado para uso futuro",
+          "index": 11,
+          "size": 390
+        }
+      ]
+    }
+  }
+}
