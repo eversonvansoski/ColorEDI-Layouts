@@ -1,5 +1,8 @@
 {
   "icon": "febraban.png",
+  "validation1": { "value": "0", "index": 1, "size": 1 },
+  "validation2": { "value": "1", "index": 2, "size": 1 },
+  "validation3": { "value": "REMESSA", "index": 3, "size": 7 },
   "registers": {
     "0": {
       "name": "Header",

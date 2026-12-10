@@ -1,0 +1,728 @@
+{
+  "icon": "naip.png",
+  "validation1": { "value": "00", "index": 1, "size": 2 },
+  "validation2": { "value": "NAIP", "index": 50, "size": 4 },
+  "validation3": { "value": "002.1", "index": 107, "size": 5 },
+  "registers": {
+    "00": {
+      "name": "Header",
+      "fields": [
+        {
+          "name": "Tipo de registro",
+          "index": 1,
+          "size": 2
+        },
+        {
+          "name": "Identificador de agrupamento",
+          "index": 3,
+          "size": 15
+        },
+        {
+          "name": "Data de processamento",
+          "index": 18,
+          "size": 8
+        },
+        {
+          "name": "Período Inicial",
+          "index": 26,
+          "size": 8
+        },
+        {
+          "name": "Período final",
+          "index": 34,
+          "size": 8
+        },
+        {
+          "name": "Tipo de geração de arquivo",
+          "index": 42,
+          "size": 1
+        },
+        {
+          "name": "Sequência",
+          "index": 43,
+          "size": 7
+        },
+        {
+          "name": "Empresa adquirente",
+          "index": 50,
+          "size": 5
+        },
+        {
+          "name": "Tipo de extrato",
+          "index": 55,
+          "size": 2
+        },
+        {
+          "name": "Caixa Postal",
+          "index": 57,
+          "size": 50
+        },
+        {
+          "name": "Versão Layout",
+          "index": 107,
+          "size": 5
+        },
+        {
+          "name": "CNPJ",
+          "index": 112,
+          "size": 14
+        },
+        {
+          "name": "Uso Alelo",
+          "index": 126,
+          "size": 375
+        }
+      ]
+    },
+    "01": {
+      "name": "Movimento",
+      "fields": [
+        {
+          "name": "Tipo de registro",
+          "index": 1,
+          "size": 2
+        },
+        {
+          "name": "Chave exclusiva Pagamento",
+          "index": 3,
+          "size": 30
+        },
+        {
+          "name": "Matriz de pagamento",
+          "index": 33,
+          "size": 15
+        },
+        {
+          "name": "EC Filial",
+          "index": 48,
+          "size": 15
+        },
+        {
+          "name": "Raiz CNPJ",
+          "index": 63,
+          "size": 8
+        },
+        {
+          "name": "Tipo de Movimento",
+          "index": 71,
+          "size": 3
+        },
+        {
+          "name": "Origem do ajuste",
+          "index": 74,
+          "size": 6
+        },
+        {
+          "name": "Id Compensação",
+          "index": 80,
+          "size": 15
+        },
+        {
+          "name": "Data do Processamento",
+          "index": 95,
+          "size": 8
+        },
+        {
+          "name": "Data Prevista de processamento",
+          "index": 103,
+          "size": 8
+        },
+        {
+          "name": "Data da transação de venda e captura",
+          "index": 111,
+          "size": 8
+        },
+        {
+          "name": "Hora da captura transação de venda",
+          "index": 119,
+          "size": 6
+        },
+        {
+          "name": "Data prevista de pagamento",
+          "index": 125,
+          "size": 8
+        },
+        {
+          "name": "Sinal do valor bruto",
+          "index": 133,
+          "size": 1
+        },
+        {
+          "name": "Valor bruto",
+          "index": 134,
+          "size": 13
+        },
+        {
+          "name": "Sinal do valor líquido",
+          "index": 147,
+          "size": 1
+        },
+        {
+          "name": "Valor líquido",
+          "index": 148,
+          "size": 13
+        },
+        {
+          "name": "Sinal da taxa administrativa",
+          "index": 161,
+          "size": 1
+        },
+        {
+          "name": "Valor da Taxa administrativa",
+          "index": 162,
+          "size": 13
+        },
+        {
+          "name": "% Taxa administrativa",
+          "index": 175,
+          "size": 13
+        },
+        {
+          "name": "Valor da Tarifa administrativa",
+          "index": 188,
+          "size": 13
+        },
+        {
+          "name": "Código do produto",
+          "index": 201,
+          "size": 4
+        },
+        {
+          "name": "Tipo de captura",
+          "index": 205,
+          "size": 2
+        },
+        {
+          "name": "Meio de captura",
+          "index": 207,
+          "size": 2
+        },
+        {
+          "name": "Bandeira",
+          "index": 209,
+          "size": 3
+        },
+        {
+          "name": "Modo de entrada do cartão",
+          "index": 212,
+          "size": 3
+        },
+        {
+          "name": "Número do cartão truncado",
+          "index": 215,
+          "size": 19
+        },
+        {
+          "name": "Número lógico do terminal",
+          "index": 234,
+          "size": 8
+        },
+        {
+          "name": "Código de autorização",
+          "index": 242,
+          "size": 8
+        },
+        {
+          "name": "NSU_DOC",
+          "index": 250,
+          "size": 6
+        },
+        {
+          "name": "Banco",
+          "index": 256,
+          "size": 4
+        },
+        {
+          "name": "Agência",
+          "index": 260,
+          "size": 5
+        },
+        {
+          "name": "Conta corrente / Poupança",
+          "index": 265,
+          "size": 14
+        },
+        {
+          "name": "Identificador Movimento",
+          "index": 279,
+          "size": 18
+        },
+        {
+          "name": "PSR",
+          "index": 297,
+          "size": 3
+        },
+        {
+          "name": "Uso Alelo",
+          "index": 300,
+          "size": 201
+        }
+      ]
+    },
+    "02": {
+      "name": "Pagamento",
+      "fields": [
+        {
+          "name": "Tipo de registro",
+          "index": 1,
+          "size": 2
+        },
+        {
+          "name": "Estabelecimento Comercial (EC)",
+          "index": 3,
+          "size": 15
+        },
+        {
+          "name": "Raiz CNPJ",
+          "index": 18,
+          "size": 8
+        },
+        {
+          "name": "Matriz de pagamento",
+          "index": 26,
+          "size": 15
+        },
+        {
+          "name": "Chave exclusiva Pagamento",
+          "index": 41,
+          "size": 30
+        },
+        {
+          "name": "Tipo Pagamento",
+          "index": 71,
+          "size": 1
+        },
+        {
+          "name": "Status do pagamento",
+          "index": 72,
+          "size": 3
+        },
+        {
+          "name": "Rejeição pagamento",
+          "index": 75,
+          "size": 5
+        },
+        {
+          "name": "Reenvio de pagamento",
+          "index": 80,
+          "size": 1
+        },
+        {
+          "name": "Data Pagamento Original",
+          "index": 81,
+          "size": 8
+        },
+        {
+          "name": "Data Pagamento",
+          "index": 89,
+          "size": 8
+        },
+        {
+          "name": "Data de envio ao banco",
+          "index": 97,
+          "size": 8
+        },
+        {
+          "name": "Sinal Valor Pagamento",
+          "index": 105,
+          "size": 1
+        },
+        {
+          "name": "Valor Pagamento",
+          "index": 106,
+          "size": 18
+        },
+        {
+          "name": "Número de operação de antecipação",
+          "index": 124,
+          "size": 9
+        },
+        {
+          "name": "Sinal valor líquido antecipação por operação ARV",
+          "index": 133,
+          "size": 1
+        },
+        {
+          "name": "Valor líquido Total da antecipação por operação ARV",
+          "index": 134,
+          "size": 18
+        },
+        {
+          "name": "Desconto Total da Antecipação por operação ARV",
+          "index": 152,
+          "size": 18
+        },
+        {
+          "name": "Banco",
+          "index": 170,
+          "size": 4
+        },
+        {
+          "name": "Agência",
+          "index": 174,
+          "size": 5
+        },
+        {
+          "name": "Conta corrente / Poupança",
+          "index": 179,
+          "size": 14
+        },
+        {
+          "name": "Tipo da operação ARV",
+          "index": 193,
+          "size": 4
+        },
+        {
+          "name": "Id de Pagamento ARV",
+          "index": 197,
+          "size": 12
+        },
+        {
+          "name": "Data de Atualização Status Pagamento",
+          "index": 209,
+          "size": 8
+        },
+        {
+          "name": "Identificador Pagamento Unificado",
+          "index": 217,
+          "size": 12
+        },
+        {
+          "name": "Uso Alelo",
+          "index": 229,
+          "size": 272
+        }
+      ]
+    },
+    "03": {
+      "name": "Pagamento - Multibenefícios",
+      "fields": [
+        {
+          "name": "Tipo de registro",
+          "index": 1,
+          "size": 2
+        },
+        {
+          "name": "Chave exclusiva Pagamento",
+          "index": 3,
+          "size": 30
+        },
+        {
+          "name": "Identificador IP",
+          "index": 33,
+          "size": 30
+        },
+        {
+          "name": "Estabelecimento Comercial (EC)",
+          "index": 63,
+          "size": 15
+        },
+        {
+          "name": "Raiz CNPJ",
+          "index": 78,
+          "size": 8
+        },
+        {
+          "name": "Tipo Pagamento",
+          "index": 86,
+          "size": 2
+        },
+        {
+          "name": "Status do pagamento",
+          "index": 88,
+          "size": 3
+        },
+        {
+          "name": "Rejeição pagamento",
+          "index": 91,
+          "size": 5
+        },
+        {
+          "name": "Data Pagamento",
+          "index": 96,
+          "size": 8
+        },
+        {
+          "name": "Sinal Valor Pagamento",
+          "index": 104,
+          "size": 1
+        },
+        {
+          "name": "Valor Pagamento",
+          "index": 105,
+          "size": 18
+        },
+        {
+          "name": "Unidade de Recebível (UR)",
+          "index": 123,
+          "size": 50
+        },
+        {
+          "name": "Número do Contrato",
+          "index": 173,
+          "size": 50
+        },
+        {
+          "name": "Banco",
+          "index": 223,
+          "size": 4
+        },
+        {
+          "name": "Agência",
+          "index": 227,
+          "size": 5
+        },
+        {
+          "name": "Conta corrente / Poupança",
+          "index": 232,
+          "size": 14
+        },
+        {
+          "name": "Identificador Pagamento Unificado",
+          "index": 246,
+          "size": 12
+        },
+        {
+          "name": "Uso Alelo",
+          "index": 258,
+          "size": 243
+        }
+      ]
+    },
+    "05": {
+      "name": "Debit Balance (Saldo Negativo)",
+      "fields": [
+        {
+          "name": "Tipo de registro",
+          "index": 1,
+          "size": 2
+        },
+        {
+          "name": "Uso Alelo",
+          "index": 3,
+          "size": 45
+        },
+        {
+          "name": "EC Filial",
+          "index": 48,
+          "size": 15
+        },
+        {
+          "name": "Raiz CNPJ",
+          "index": 63,
+          "size": 8
+        },
+        {
+          "name": "Tipo de Movimento",
+          "index": 71,
+          "size": 3
+        },
+        {
+          "name": "Uso Alelo",
+          "index": 74,
+          "size": 21
+        },
+        {
+          "name": "Data do Processamento",
+          "index": 95,
+          "size": 8
+        },
+        {
+          "name": "Uso Alelo",
+          "index": 103,
+          "size": 22
+        },
+        {
+          "name": "Data de Início do Saldo Negativo",
+          "index": 125,
+          "size": 8
+        },
+        {
+          "name": "Sinal do Saldo Negativo dia Atual",
+          "index": 133,
+          "size": 1
+        },
+        {
+          "name": "Valor do Saldo Negativo do dia Atual",
+          "index": 134,
+          "size": 13
+        },
+        {
+          "name": "Sinal do Valor do Abatimento de Saldo Negativo do dia",
+          "index": 147,
+          "size": 1
+        },
+        {
+          "name": "Valor do Abatimento de Saldo Negativo do dia",
+          "index": 148,
+          "size": 13
+        },
+        {
+          "name": "Sinal do Saldo Negativo do dia anterior",
+          "index": 161,
+          "size": 1
+        },
+        {
+          "name": "Valor do Saldo Negativo do dia anterior",
+          "index": 162,
+          "size": 13
+        },
+        {
+          "name": "Variação do Saldo Negativo",
+          "index": 175,
+          "size": 13
+        },
+        {
+          "name": "Uso Alelo",
+          "index": 188,
+          "size": 13
+        },
+        {
+          "name": "Código do produto",
+          "index": 201,
+          "size": 4
+        },
+        {
+          "name": "Uso Alelo",
+          "index": 205,
+          "size": 296
+        }
+      ]
+    },
+    "06": {
+      "name": "Total Pagamento Unificado",
+      "fields": [
+        {
+          "name": "Tipo de registro",
+          "index": 1,
+          "size": 2
+        },
+        {
+          "name": "Uso Alelo",
+          "index": 3,
+          "size": 15
+        },
+        {
+          "name": "Raiz CNPJ",
+          "index": 18,
+          "size": 8
+        },
+        {
+          "name": "Uso Alelo",
+          "index": 26,
+          "size": 45
+        },
+        {
+          "name": "Tipo Pagamento",
+          "index": 71,
+          "size": 1
+        },
+        {
+          "name": "Status do pagamento",
+          "index": 72,
+          "size": 3
+        },
+        {
+          "name": "Rejeição pagamento",
+          "index": 75,
+          "size": 5
+        },
+        {
+          "name": "Reenvio de pagamento",
+          "index": 80,
+          "size": 1
+        },
+        {
+          "name": "Data Pagamento Original",
+          "index": 81,
+          "size": 8
+        },
+        {
+          "name": "Data Pagamento",
+          "index": 89,
+          "size": 8
+        },
+        {
+          "name": "Data de envio ao banco",
+          "index": 97,
+          "size": 8
+        },
+        {
+          "name": "Sinal Valor Pagamento Unificado",
+          "index": 105,
+          "size": 1
+        },
+        {
+          "name": "Valor Pagamento Unificado",
+          "index": 106,
+          "size": 18
+        },
+        {
+          "name": "Uso Alelo",
+          "index": 124,
+          "size": 46
+        },
+        {
+          "name": "Banco",
+          "index": 170,
+          "size": 4
+        },
+        {
+          "name": "Agência",
+          "index": 174,
+          "size": 5
+        },
+        {
+          "name": "Conta corrente / Poupança",
+          "index": 179,
+          "size": 14
+        },
+        {
+          "name": "Uso Alelo",
+          "index": 193,
+          "size": 16
+        },
+        {
+          "name": "Data de Atualização Status Pagamento",
+          "index": 209,
+          "size": 8
+        },
+        {
+          "name": "Identificador Pagamento Unificado",
+          "index": 217,
+          "size": 12
+        },
+        {
+          "name": "Uso Alelo",
+          "index": 229,
+          "size": 272
+        }
+      ]
+    },
+    "99": {
+      "name": "Trailer",
+      "fields": [
+        {
+          "name": "Tipo de registro",
+          "index": 1,
+          "size": 2
+        },
+        {
+          "name": "Total de registro",
+          "index": 3,
+          "size": 11
+        },
+        {
+          "name": "Total de filiais",
+          "index": 14,
+          "size": 6
+        },
+        {
+          "name": "Uso Alelo",
+          "index": 20,
+          "size": 481
+        }
+      ]
+    }
+  }
+}

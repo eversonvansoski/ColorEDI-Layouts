@@ -1,0 +1,372 @@
+{
+  "icon": "ticket.png",
+  "validation1": { "value": "CEADM400", "index": 24, "size": 8 },
+  "validation2": { "value": "TICKET", "index": 61, "size": 6 },
+  "registers": {
+    "0": {
+      "name": "Cabeçalho (Header)",
+      "fields": [
+        {
+          "name": "Tipo de registro",
+          "index": 1,
+          "size": 1
+        },
+        {
+          "name": "Data de criação do arquivo",
+          "index": 2,
+          "size": 8
+        },
+        {
+          "name": "Hora de criação do arquivo",
+          "index": 10,
+          "size": 6
+        },
+        {
+          "name": "Data de referência do movimento",
+          "index": 16,
+          "size": 8
+        },
+        {
+          "name": "Arquivo e versão",
+          "index": 24,
+          "size": 8
+        },
+        {
+          "name": "Código usuário (Código pasta produto)",
+          "index": 32,
+          "size": 15
+        },
+        {
+          "name": "CNPJ da Administradora",
+          "index": 47,
+          "size": 14
+        },
+        {
+          "name": "Nome da Administradora",
+          "index": 61,
+          "size": 20
+        },
+        {
+          "name": "Sequência",
+          "index": 81,
+          "size": 9
+        },
+        {
+          "name": "Reservado para uso futuro",
+          "index": 90,
+          "size": 109
+        },
+        {
+          "name": "Tipo de extrato",
+          "index": 199,
+          "size": 2
+        }
+      ]
+    },
+    "1": {
+      "name": "Resumo de Vendas",
+      "fields": [
+        {
+          "name": "Tipo de registro",
+          "index": 1,
+          "size": 1
+        },
+        {
+          "name": "Código do contrato Ticket",
+          "index": 2,
+          "size": 15
+        },
+        {
+          "name": "Código do produto",
+          "index": 17,
+          "size": 2
+        },
+        {
+          "name": "Filler",
+          "index": 19,
+          "size": 3
+        },
+        {
+          "name": "Número reembolso",
+          "index": 22,
+          "size": 9
+        },
+        {
+          "name": "Data da transação",
+          "index": 31,
+          "size": 8
+        },
+        {
+          "name": "Data do pagamento",
+          "index": 39,
+          "size": 8
+        },
+        {
+          "name": "Banco",
+          "index": 47,
+          "size": 3
+        },
+        {
+          "name": "Agência",
+          "index": 50,
+          "size": 6
+        },
+        {
+          "name": "Conta corrente",
+          "index": 56,
+          "size": 11
+        },
+        {
+          "name": "Quantidade transações",
+          "index": 67,
+          "size": 9
+        },
+        {
+          "name": "Número de CVs rejeitados",
+          "index": 76,
+          "size": 9
+        },
+        {
+          "name": "Valor bruto",
+          "index": 85,
+          "size": 12
+        },
+        {
+          "name": "Valor rejeitado",
+          "index": 97,
+          "size": 12
+        },
+        {
+          "name": "Reservado para uso futuro",
+          "index": 109,
+          "size": 12
+        },
+        {
+          "name": "Reservado para uso futuro",
+          "index": 121,
+          "size": 12
+        },
+        {
+          "name": "Valor rejeitado",
+          "index": 133,
+          "size": 12
+        },
+        {
+          "name": "Reservado para uso futuro",
+          "index": 145,
+          "size": 12
+        },
+        {
+          "name": "Reservado para uso futuro",
+          "index": 157,
+          "size": 12
+        },
+        {
+          "name": "Indicador de tipo de pagamento",
+          "index": 169,
+          "size": 2
+        },
+        {
+          "name": "Reservado para uso futuro",
+          "index": 171,
+          "size": 30
+        }
+      ]
+    },
+    "2": {
+      "name": "Transações",
+      "fields": [
+        {
+          "name": "Tipo de registro",
+          "index": 1,
+          "size": 1
+        },
+        {
+          "name": "Número da filiação",
+          "index": 2,
+          "size": 15
+        },
+        {
+          "name": "Número reembolso",
+          "index": 17,
+          "size": 9
+        },
+        {
+          "name": "Número da transação",
+          "index": 26,
+          "size": 12
+        },
+        {
+          "name": "Data da transação",
+          "index": 38,
+          "size": 8
+        },
+        {
+          "name": "Hora da transação",
+          "index": 46,
+          "size": 6
+        },
+        {
+          "name": "Número do cartão",
+          "index": 52,
+          "size": 19
+        },
+        {
+          "name": "Valor da transação",
+          "index": 71,
+          "size": 12
+        },
+        {
+          "name": "Valor saque",
+          "index": 83,
+          "size": 12
+        },
+        {
+          "name": "Valor da taxa de serviço",
+          "index": 95,
+          "size": 12
+        },
+        {
+          "name": "Número de parcelas",
+          "index": 107,
+          "size": 2
+        },
+        {
+          "name": "Número da parcela paga",
+          "index": 109,
+          "size": 2
+        },
+        {
+          "name": "Valor da parcela paga",
+          "index": 111,
+          "size": 12
+        },
+        {
+          "name": "Data do pagamento",
+          "index": 123,
+          "size": 8
+        },
+        {
+          "name": "Código de autorização",
+          "index": 131,
+          "size": 10
+        },
+        {
+          "name": "Forma de captura",
+          "index": 141,
+          "size": 3
+        },
+        {
+          "name": "Código Rede Captura",
+          "index": 144,
+          "size": 5
+        },
+        {
+          "name": "Apelido da Rede Captura",
+          "index": 149,
+          "size": 12
+        },
+        {
+          "name": "Indicador de Tipo de Transação",
+          "index": 161,
+          "size": 1
+        },
+        {
+          "name": "Reservado para uso futuro",
+          "index": 162,
+          "size": 39
+        }
+      ]
+    },
+    "4": {
+      "name": "Resumo Financeiro – Pagamento",
+      "fields": [
+        {
+          "name": "Tipo de registro",
+          "index": 1,
+          "size": 1
+        },
+        {
+          "name": "Código do estabelecimento / centralizador",
+          "index": 2,
+          "size": 15
+        },
+        {
+          "name": "Número reembolso",
+          "index": 17,
+          "size": 9
+        },
+        {
+          "name": "Data de pagamento",
+          "index": 26,
+          "size": 8
+        },
+        {
+          "name": "Valor",
+          "index": 34,
+          "size": 15
+        },
+        {
+          "name": "Indicativo de débito ou crédito",
+          "index": 49,
+          "size": 1
+        },
+        {
+          "name": "Descrição",
+          "index": 50,
+          "size": 35
+        },
+        {
+          "name": "Código do tipo de tarifa",
+          "index": 85,
+          "size": 5
+        },
+        {
+          "name": "Quantidade de parcelas",
+          "index": 90,
+          "size": 5
+        },
+        {
+          "name": "Porcentagem",
+          "index": 95,
+          "size": 5
+        },
+        {
+          "name": "Diferenças em dias",
+          "index": 100,
+          "size": 5
+        },
+        {
+          "name": "Porcentagem solicitado do adiantamento",
+          "index": 105,
+          "size": 5
+        },
+        {
+          "name": "Reservado para uso futuro",
+          "index": 110,
+          "size": 91
+        }
+      ]
+    },
+    "9": {
+      "name": "Rodapé (Trailer)",
+      "fields": [
+        {
+          "name": "Tipo de registro",
+          "index": 1,
+          "size": 1
+        },
+        {
+          "name": "Quantidade de registros",
+          "index": 2,
+          "size": 9
+        },
+        {
+          "name": "Reservado para uso futuro",
+          "index": 11,
+          "size": 190
+        }
+      ]
+    }
+  }
+}
