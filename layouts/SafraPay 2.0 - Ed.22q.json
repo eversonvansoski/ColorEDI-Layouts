@@ -1,0 +1,1114 @@
+{
+  "icon": "safra.png",
+  "validation1": { "value": "A0", "index": 1, "size": 2 },
+  "validation2": { "value": "002.0a", "index": 3, "size": 6 },
+  "validation3": { "value": "SAFRA", "index": 29, "size": 5 },
+  "validation_priority": 1,
+  "registers": {
+    "A0": {
+      "name": "Header de arquivo",
+      "fields": [
+        {
+          "name": "Código do registro",
+          "index": 1,
+          "size": 2
+        },
+        {
+          "name": "Versão do Layout",
+          "index": 3,
+          "size": 6
+        },
+        {
+          "name": "Data de Geração do Arquivo",
+          "index": 9,
+          "size": 8
+        },
+        {
+          "name": "Hora de Geração do Arquivo",
+          "index": 17,
+          "size": 6
+        },
+        {
+          "name": "Id. do Movimento",
+          "index": 23,
+          "size": 6
+        },
+        {
+          "name": "Nome da Administradora",
+          "index": 29,
+          "size": 30
+        },
+        {
+          "name": "Identificação do Remetente",
+          "index": 59,
+          "size": 4
+        },
+        {
+          "name": "Identificação do Destinatário",
+          "index": 63,
+          "size": 6
+        },
+        {
+          "name": "Tipo de Processamento",
+          "index": 69,
+          "size": 1
+        },
+        {
+          "name": "NSEQ do registro",
+          "index": 70,
+          "size": 8
+        },
+        {
+          "name": "EC Matriz",
+          "index": 78,
+          "size": 9
+        },
+        {
+          "name": "Vago",
+          "index": 87,
+          "size": 514
+        }
+      ]
+    },
+    "L0": {
+      "name": "Header de Lote de Transações",
+      "fields": [
+        {
+          "name": "Código do registro",
+          "index": 1,
+          "size": 2
+        },
+        {
+          "name": "Data do Movimento",
+          "index": 3,
+          "size": 8
+        },
+        {
+          "name": "Identificação da moeda",
+          "index": 11,
+          "size": 2
+        },
+        {
+          "name": "NSEQ",
+          "index": 13,
+          "size": 8
+        },
+        {
+          "name": "Vago",
+          "index": 21,
+          "size": 580
+        }
+      ]
+    },
+    "CV": {
+      "name": "Comprovante de Venda",
+      "fields": [
+        {
+          "name": "Código do registro",
+          "index": 1,
+          "size": 2
+        },
+        {
+          "name": "Identificação da Loja",
+          "index": 3,
+          "size": 15
+        },
+        {
+          "name": "NSU Host da transação",
+          "index": 18,
+          "size": 12
+        },
+        {
+          "name": "Data da transação",
+          "index": 30,
+          "size": 8
+        },
+        {
+          "name": "Horário da transação",
+          "index": 38,
+          "size": 6
+        },
+        {
+          "name": "Tipo de lançamento",
+          "index": 44,
+          "size": 1
+        },
+        {
+          "name": "Data de lançamento",
+          "index": 45,
+          "size": 8
+        },
+        {
+          "name": "Tipo do Produto",
+          "index": 53,
+          "size": 1
+        },
+        {
+          "name": "Meio de Captura",
+          "index": 54,
+          "size": 1
+        },
+        {
+          "name": "Valor Bruto da Venda",
+          "index": 55,
+          "size": 11
+        },
+        {
+          "name": "Valor do Desconto",
+          "index": 66,
+          "size": 11
+        },
+        {
+          "name": "Valor Líq. da Venda",
+          "index": 77,
+          "size": 11
+        },
+        {
+          "name": "Número do Cartão",
+          "index": 88,
+          "size": 19
+        },
+        {
+          "name": "Número da Parcela",
+          "index": 107,
+          "size": 2
+        },
+        {
+          "name": "Número Total de Parcelas",
+          "index": 109,
+          "size": 2
+        },
+        {
+          "name": "Vago 1",
+          "index": 111,
+          "size": 12
+        },
+        {
+          "name": "Valor Bruto da Parcela",
+          "index": 123,
+          "size": 11
+        },
+        {
+          "name": "Valor do Desconto da Parcela",
+          "index": 134,
+          "size": 11
+        },
+        {
+          "name": "Valor Líquido da Parcela",
+          "index": 145,
+          "size": 11
+        },
+        {
+          "name": "Banco",
+          "index": 156,
+          "size": 3
+        },
+        {
+          "name": "Agência",
+          "index": 159,
+          "size": 6
+        },
+        {
+          "name": "Conta",
+          "index": 165,
+          "size": 11
+        },
+        {
+          "name": "Vago 2",
+          "index": 176,
+          "size": 6
+        },
+        {
+          "name": "Código de Autorização",
+          "index": 182,
+          "size": 6
+        },
+        {
+          "name": "Código da Bandeira/Arranjo",
+          "index": 188,
+          "size": 4
+        },
+        {
+          "name": "Código do Produto",
+          "index": 192,
+          "size": 3
+        },
+        {
+          "name": "Modalidade da Venda",
+          "index": 195,
+          "size": 4
+        },
+        {
+          "name": "Número da Operação de Pagamento",
+          "index": 199,
+          "size": 9
+        },
+        {
+          "name": "System Key do CMM",
+          "index": 208,
+          "size": 18
+        },
+        {
+          "name": "NSEQ",
+          "index": 226,
+          "size": 8
+        },
+        {
+          "name": "Id Transação",
+          "index": 234,
+          "size": 20
+        },
+        {
+          "name": "Valor do Desconto-4",
+          "index": 254,
+          "size": 15
+        },
+        {
+          "name": "Valor Líq. da Venda-4",
+          "index": 269,
+          "size": 15
+        },
+        {
+          "name": "Indicador de local de emissão do cartão",
+          "index": 284,
+          "size": 1
+        },
+        {
+          "name": "Taxa de Administração",
+          "index": 285,
+          "size": 5
+        },
+        {
+          "name": "Data de Processamento",
+          "index": 290,
+          "size": 8
+        },
+        {
+          "name": "Número do EC Safrapay submissor",
+          "index": 298,
+          "size": 9
+        },
+        {
+          "name": "Número do Terminal",
+          "index": 307,
+          "size": 8
+        },
+        {
+          "name": "Data original de previsão de pagamento",
+          "index": 315,
+          "size": 8
+        },
+        {
+          "name": "Taxa de Antecipação",
+          "index": 323,
+          "size": 5
+        },
+        {
+          "name": "Número de dias antecipados",
+          "index": 328,
+          "size": 3
+        },
+        {
+          "name": "Número EC Safrapay pagamento",
+          "index": 331,
+          "size": 9
+        },
+        {
+          "name": "Modo de Entrada na Captura",
+          "index": 340,
+          "size": 4
+        },
+        {
+          "name": "Tipo de Equipamento na Captura",
+          "index": 344,
+          "size": 1
+        },
+        {
+          "name": "Valor da Taxa de Embarque",
+          "index": 345,
+          "size": 11
+        },
+        {
+          "name": "Número do RO",
+          "index": 356,
+          "size": 50
+        },
+        {
+          "name": "Valor de Entrada",
+          "index": 406,
+          "size": 11
+        },
+        {
+          "name": "Tipo de Conta",
+          "index": 417,
+          "size": 2
+        },
+        {
+          "name": "Conta Pagamento",
+          "index": 419,
+          "size": 20
+        },
+        {
+          "name": "Valor Bruto Unificado-4",
+          "index": 439,
+          "size": 15
+        },
+        {
+          "name": "Valor do Desconto Venda Total-4",
+          "index": 454,
+          "size": 15
+        },
+        {
+          "name": "Identificação Safra QR CODE",
+          "index": 469,
+          "size": 25
+        },
+        {
+          "name": "Código do Terminal Externo",
+          "index": 494,
+          "size": 10
+        },
+        {
+          "name": "Identificação do Pedido",
+          "index": 504,
+          "size": 40
+        },
+        {
+          "name": "Vago 3",
+          "index": 544,
+          "size": 57
+        }
+      ]
+    },
+    "AJ": {
+      "name": "Ajuste a Crédito e Ajuste a Débito",
+      "fields": [
+        {
+          "name": "Código do registro",
+          "index": 1,
+          "size": 2
+        },
+        {
+          "name": "Identificação da Loja",
+          "index": 3,
+          "size": 15
+        },
+        {
+          "name": "NSU Host da transação original",
+          "index": 18,
+          "size": 12
+        },
+        {
+          "name": "Data da transação original ou Data da liquidação original",
+          "index": 30,
+          "size": 8
+        },
+        {
+          "name": "Número da Parcela",
+          "index": 38,
+          "size": 2
+        },
+        {
+          "name": "NSU Host da transação",
+          "index": 40,
+          "size": 12
+        },
+        {
+          "name": "Data da transação AJ",
+          "index": 52,
+          "size": 8
+        },
+        {
+          "name": "Horário da transação",
+          "index": 60,
+          "size": 6
+        },
+        {
+          "name": "Tipo de lançamento",
+          "index": 66,
+          "size": 1
+        },
+        {
+          "name": "Data de lançamento",
+          "index": 67,
+          "size": 8
+        },
+        {
+          "name": "Meio de Captura",
+          "index": 75,
+          "size": 1
+        },
+        {
+          "name": "Tipo de Ajuste",
+          "index": 76,
+          "size": 1
+        },
+        {
+          "name": "Código do Ajuste",
+          "index": 77,
+          "size": 4
+        },
+        {
+          "name": "Descrição do Motivo do Ajuste",
+          "index": 81,
+          "size": 150
+        },
+        {
+          "name": "Valor Bruto",
+          "index": 231,
+          "size": 11
+        },
+        {
+          "name": "Valor do Desconto ou Comissão",
+          "index": 242,
+          "size": 11
+        },
+        {
+          "name": "Valor Líquido",
+          "index": 253,
+          "size": 11
+        },
+        {
+          "name": "Banco",
+          "index": 264,
+          "size": 3
+        },
+        {
+          "name": "Agência",
+          "index": 267,
+          "size": 6
+        },
+        {
+          "name": "Conta",
+          "index": 273,
+          "size": 11
+        },
+        {
+          "name": "Número do Cartão da transação original",
+          "index": 284,
+          "size": 19
+        },
+        {
+          "name": "Código da Bandeira",
+          "index": 303,
+          "size": 4
+        },
+        {
+          "name": "Código do Produto",
+          "index": 307,
+          "size": 3
+        },
+        {
+          "name": "Número da Operação de Pagamento",
+          "index": 310,
+          "size": 9
+        },
+        {
+          "name": "System Key do CMM da transação original",
+          "index": 319,
+          "size": 18
+        },
+        {
+          "name": "NSEQ",
+          "index": 337,
+          "size": 8
+        },
+        {
+          "name": "Valor do Desconto-4",
+          "index": 345,
+          "size": 15
+        },
+        {
+          "name": "Valor Líq. da Venda-4",
+          "index": 360,
+          "size": 15
+        },
+        {
+          "name": "Número Total de Parcelas",
+          "index": 375,
+          "size": 2
+        },
+        {
+          "name": "Modalidade da Venda",
+          "index": 377,
+          "size": 4
+        },
+        {
+          "name": "Data de Processamento Original",
+          "index": 381,
+          "size": 8
+        },
+        {
+          "name": "Número do EC Safrapay submissor",
+          "index": 389,
+          "size": 9
+        },
+        {
+          "name": "Número do Terminal",
+          "index": 398,
+          "size": 8
+        },
+        {
+          "name": "Data original de previsão de pagamento",
+          "index": 406,
+          "size": 8
+        },
+        {
+          "name": "Taxa de Antecipação",
+          "index": 414,
+          "size": 5
+        },
+        {
+          "name": "Número de dias antecipados",
+          "index": 419,
+          "size": 3
+        },
+        {
+          "name": "Número EC Safrapay pagamento",
+          "index": 422,
+          "size": 9
+        },
+        {
+          "name": "Número do RO",
+          "index": 431,
+          "size": 50
+        },
+        {
+          "name": "Id Protocolo de Cancelamento",
+          "index": 481,
+          "size": 22
+        },
+        {
+          "name": "Tipo de Conta",
+          "index": 503,
+          "size": 2
+        },
+        {
+          "name": "Conta Pagamento",
+          "index": 505,
+          "size": 20
+        },
+        {
+          "name": "Vago",
+          "index": 525,
+          "size": 76
+        }
+      ]
+    },
+    "CC": {
+      "name": "Desagendamento",
+      "fields": [
+        {
+          "name": "Código do registro",
+          "index": 1,
+          "size": 2
+        },
+        {
+          "name": "Identificação da Loja",
+          "index": 3,
+          "size": 15
+        },
+        {
+          "name": "NSU Host da transação original",
+          "index": 18,
+          "size": 12
+        },
+        {
+          "name": "Data da transação original",
+          "index": 30,
+          "size": 8
+        },
+        {
+          "name": "Número da Parcela",
+          "index": 38,
+          "size": 2
+        },
+        {
+          "name": "NSU Host da transação",
+          "index": 40,
+          "size": 12
+        },
+        {
+          "name": "Data da transação",
+          "index": 52,
+          "size": 8
+        },
+        {
+          "name": "Horário da transação original",
+          "index": 60,
+          "size": 6
+        },
+        {
+          "name": "Meio de Captura da Transação Original",
+          "index": 66,
+          "size": 1
+        },
+        {
+          "name": "System Key do CMM da Transação Original",
+          "index": 67,
+          "size": 18
+        },
+        {
+          "name": "NSEQ",
+          "index": 85,
+          "size": 8
+        },
+        {
+          "name": "Valor Desagendado",
+          "index": 93,
+          "size": 11
+        },
+        {
+          "name": "Data original de previsão de pagamento",
+          "index": 104,
+          "size": 8
+        },
+        {
+          "name": "Valor Bruto da Venda",
+          "index": 112,
+          "size": 11
+        },
+        {
+          "name": "Valor Bruto Restante da Parcela",
+          "index": 123,
+          "size": 11
+        },
+        {
+          "name": "Valor do Desconto-4",
+          "index": 134,
+          "size": 15
+        },
+        {
+          "name": "Valor Líq. da Venda-4",
+          "index": 149,
+          "size": 15
+        },
+        {
+          "name": "Número Total de Parcelas",
+          "index": 164,
+          "size": 2
+        },
+        {
+          "name": "Código da Bandeira",
+          "index": 166,
+          "size": 4
+        },
+        {
+          "name": "Modalidade da Venda",
+          "index": 170,
+          "size": 4
+        },
+        {
+          "name": "Data de Processamento original",
+          "index": 174,
+          "size": 8
+        },
+        {
+          "name": "Número do EC Safrapay submissor",
+          "index": 182,
+          "size": 9
+        },
+        {
+          "name": "Número do Terminal",
+          "index": 191,
+          "size": 8
+        },
+        {
+          "name": "Número EC Safrapay pagamento",
+          "index": 199,
+          "size": 9
+        },
+        {
+          "name": "Número do RO",
+          "index": 208,
+          "size": 50
+        },
+        {
+          "name": "Motivo do Desagendamento",
+          "index": 258,
+          "size": 1
+        },
+        {
+          "name": "Valor do Desconto sobre o Desagendado-4",
+          "index": 259,
+          "size": 13
+        },
+        {
+          "name": "Valor Líquido Desagendado-4",
+          "index": 272,
+          "size": 13
+        },
+        {
+          "name": "Id Protocolo de Cancelamento",
+          "index": 285,
+          "size": 22
+        },
+        {
+          "name": "Vago",
+          "index": 307,
+          "size": 294
+        }
+      ]
+    },
+    "RO": {
+      "name": "Resumo de Operações",
+      "fields": [
+        {
+          "name": "Código do registro",
+          "index": 1,
+          "size": 2
+        },
+        {
+          "name": "Identificação da Loja",
+          "index": 3,
+          "size": 15
+        },
+        {
+          "name": "Número EC Safrapay Submissor",
+          "index": 18,
+          "size": 9
+        },
+        {
+          "name": "Data Operação /RO",
+          "index": 27,
+          "size": 6
+        },
+        {
+          "name": "Data Processamento",
+          "index": 33,
+          "size": 6
+        },
+        {
+          "name": "Data de Pagamento Original",
+          "index": 39,
+          "size": 6
+        },
+        {
+          "name": "Numérico do Meio de Captura",
+          "index": 45,
+          "size": 2
+        },
+        {
+          "name": "Numérico da Modalidade da Venda",
+          "index": 47,
+          "size": 2
+        },
+        {
+          "name": "Numérico da Bandeira",
+          "index": 49,
+          "size": 2
+        },
+        {
+          "name": "Número do Terminal",
+          "index": 51,
+          "size": 8
+        },
+        {
+          "name": "Número da Parcela",
+          "index": 59,
+          "size": 2
+        },
+        {
+          "name": "Número Tot. Parcelas",
+          "index": 61,
+          "size": 2
+        },
+        {
+          "name": "Reservado",
+          "index": 63,
+          "size": 5
+        },
+        {
+          "name": "Tipo da Transação",
+          "index": 68,
+          "size": 1
+        },
+        {
+          "name": "Numérico do Ajuste",
+          "index": 69,
+          "size": 4
+        },
+        {
+          "name": "Tipo de Lançamento",
+          "index": 73,
+          "size": 1
+        },
+        {
+          "name": "Data de Lançamento",
+          "index": 74,
+          "size": 8
+        },
+        {
+          "name": "Número EC Safrapay Pagamento",
+          "index": 82,
+          "size": 9
+        },
+        {
+          "name": "Número da Operação de Pagamento",
+          "index": 91,
+          "size": 9
+        },
+        {
+          "name": "Quantidade de Transações do RO",
+          "index": 100,
+          "size": 8
+        },
+        {
+          "name": "Valor Total",
+          "index": 108,
+          "size": 16
+        },
+        {
+          "name": "Valor Bruto",
+          "index": 124,
+          "size": 16
+        },
+        {
+          "name": "Valor Desconto Administrativo",
+          "index": 140,
+          "size": 18
+        },
+        {
+          "name": "Valor Líquido",
+          "index": 158,
+          "size": 18
+        },
+        {
+          "name": "Valor Desconto Antecipação",
+          "index": 176,
+          "size": 18
+        },
+        {
+          "name": "Valor Líquido Antecipado",
+          "index": 194,
+          "size": 18
+        },
+        {
+          "name": "Taxa Administrativa",
+          "index": 212,
+          "size": 5
+        },
+        {
+          "name": "Taxa Antecipação",
+          "index": 217,
+          "size": 5
+        },
+        {
+          "name": "Número de dias antecipados",
+          "index": 222,
+          "size": 3
+        },
+        {
+          "name": "Banco",
+          "index": 225,
+          "size": 3
+        },
+        {
+          "name": "Agência",
+          "index": 228,
+          "size": 6
+        },
+        {
+          "name": "Conta",
+          "index": 234,
+          "size": 11
+        },
+        {
+          "name": "Identificação da moeda",
+          "index": 245,
+          "size": 2
+        },
+        {
+          "name": "NSEQ",
+          "index": 247,
+          "size": 8
+        },
+        {
+          "name": "Tipo de Conta",
+          "index": 255,
+          "size": 2
+        },
+        {
+          "name": "Conta Pagamento",
+          "index": 257,
+          "size": 20
+        },
+        {
+          "name": "Vago",
+          "index": 277,
+          "size": 324
+        }
+      ]
+    },
+    "DR": {
+      "name": "Detalhe de Recebível",
+      "fields": [
+        {
+          "name": "Código do registro",
+          "index": 1,
+          "size": 2
+        },
+        {
+          "name": "Identificação da Loja",
+          "index": 3,
+          "size": 15
+        },
+        {
+          "name": "NSU Host da transação original",
+          "index": 18,
+          "size": 12
+        },
+        {
+          "name": "Data da transação original",
+          "index": 30,
+          "size": 8
+        },
+        {
+          "name": "Hora da transação original",
+          "index": 38,
+          "size": 6
+        },
+        {
+          "name": "Número da Parcela",
+          "index": 44,
+          "size": 2
+        },
+        {
+          "name": "Data do lançamento deste registro",
+          "index": 46,
+          "size": 8
+        },
+        {
+          "name": "Indicador de Tipo de Negociação",
+          "index": 54,
+          "size": 2
+        },
+        {
+          "name": "Valor Líquido Negociado",
+          "index": 56,
+          "size": 11
+        },
+        {
+          "name": "Identificação do Tomador",
+          "index": 67,
+          "size": 50
+        },
+        {
+          "name": "Tipo de Conta",
+          "index": 117,
+          "size": 2
+        },
+        {
+          "name": "Banco",
+          "index": 119,
+          "size": 4
+        },
+        {
+          "name": "Agência",
+          "index": 123,
+          "size": 6
+        },
+        {
+          "name": "Conta",
+          "index": 129,
+          "size": 20
+        },
+        {
+          "name": "Número do EC Safrapay Submissor",
+          "index": 149,
+          "size": 9
+        },
+        {
+          "name": "Tipo da Operação sobre o recebível",
+          "index": 158,
+          "size": 1
+        },
+        {
+          "name": "Número do RO",
+          "index": 159,
+          "size": 50
+        },
+        {
+          "name": "NSEQ",
+          "index": 209,
+          "size": 8
+        },
+        {
+          "name": "Código da Operação",
+          "index": 217,
+          "size": 19
+        },
+        {
+          "name": "Sequência da Operação",
+          "index": 236,
+          "size": 9
+        },
+        {
+          "name": "System Key do CMM",
+          "index": 245,
+          "size": 18
+        },
+        {
+          "name": "Vago",
+          "index": 263,
+          "size": 338
+        }
+      ]
+    },
+    "L9": {
+      "name": "Trailer de Lote de Transações",
+      "fields": [
+        {
+          "name": "Código do registro",
+          "index": 1,
+          "size": 2
+        },
+        {
+          "name": "Total de registros de transação",
+          "index": 3,
+          "size": 8
+        },
+        {
+          "name": "Total de valores de créditos (para checksum)",
+          "index": 11,
+          "size": 14
+        },
+        {
+          "name": "NSEQ",
+          "index": 25,
+          "size": 8
+        },
+        {
+          "name": "Vago",
+          "index": 33,
+          "size": 568
+        }
+      ]
+    },
+    "A9": {
+      "name": "Trailer de arquivo",
+      "fields": [
+        {
+          "name": "Código do registro",
+          "index": 1,
+          "size": 2
+        },
+        {
+          "name": "Total geral de registros",
+          "index": 3,
+          "size": 8
+        },
+        {
+          "name": "NSEQ do registro",
+          "index": 11,
+          "size": 8
+        },
+        {
+          "name": "Vago",
+          "index": 19,
+          "size": 582
+        }
+      ]
+    }
+  }
+}

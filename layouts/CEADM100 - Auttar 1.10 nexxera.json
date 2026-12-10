@@ -1,0 +1,543 @@
+{
+  "icon": "auttar.png",
+  "validation1": { "value": "0", "index": 1, "size": 1 },
+  "validation2": { "value": "CEADM100", "index": 24, "size": 8 },
+  "validation_priority": 3,
+  "registers": {
+    "0": {
+      "name": "Header",
+      "fields": [
+        {
+          "name": "Tipo de Registro",
+          "index": 1,
+          "size": 1
+        },
+        {
+          "name": "Data de criação do arquivo",
+          "index": 2,
+          "size": 8
+        },
+        {
+          "name": "Hora de criação do arquivo",
+          "index": 10,
+          "size": 6
+        },
+        {
+          "name": "Data de referência do movimento",
+          "index": 16,
+          "size": 8
+        },
+        {
+          "name": "Arquivo e versão",
+          "index": 24,
+          "size": 8
+        },
+        {
+          "name": "Código do Estabelecimento (loja ou matriz)",
+          "index": 32,
+          "size": 15
+        },
+        {
+          "name": "CNPJ da Administradora",
+          "index": 47,
+          "size": 14
+        },
+        {
+          "name": "Nome da Administradora",
+          "index": 61,
+          "size": 20
+        },
+        {
+          "name": "Sequência",
+          "index": 81,
+          "size": 9
+        },
+        {
+          "name": "Código da administradora",
+          "index": 90,
+          "size": 2
+        },
+        {
+          "name": "Reservado para uso futuro",
+          "index": 92,
+          "size": 109
+        }
+      ]
+    },
+    "1": {
+      "name": "Resumo de Vendas",
+      "fields": [
+        {
+          "name": "Tipo de Registro",
+          "index": 1,
+          "size": 1
+        },
+        {
+          "name": "Código do Estabelecimento",
+          "index": 2,
+          "size": 15
+        },
+        {
+          "name": "Código do Produto",
+          "index": 17,
+          "size": 2
+        },
+        {
+          "name": "Forma de captura",
+          "index": 19,
+          "size": 3
+        },
+        {
+          "name": "Número do RV",
+          "index": 22,
+          "size": 9
+        },
+        {
+          "name": "Data do RV",
+          "index": 31,
+          "size": 8
+        },
+        {
+          "name": "Data do Pagamento do RV",
+          "index": 39,
+          "size": 8
+        },
+        {
+          "name": "Banco",
+          "index": 47,
+          "size": 3
+        },
+        {
+          "name": "Agência",
+          "index": 50,
+          "size": 6
+        },
+        {
+          "name": "Conta Corrente",
+          "index": 56,
+          "size": 11
+        },
+        {
+          "name": "Número de CVs Aceitos",
+          "index": 67,
+          "size": 9
+        },
+        {
+          "name": "Número de CVs Rejeitados",
+          "index": 76,
+          "size": 9
+        },
+        {
+          "name": "Valor Bruto",
+          "index": 85,
+          "size": 12
+        },
+        {
+          "name": "Valor Líquido",
+          "index": 97,
+          "size": 12
+        },
+        {
+          "name": "Valor Taxa de Serviço",
+          "index": 109,
+          "size": 12
+        },
+        {
+          "name": "Valor Comissão",
+          "index": 121,
+          "size": 12
+        },
+        {
+          "name": "Valor Rejeitado",
+          "index": 133,
+          "size": 12
+        },
+        {
+          "name": "Valor Crédito",
+          "index": 145,
+          "size": 12
+        },
+        {
+          "name": "Valor Encargos",
+          "index": 157,
+          "size": 12
+        },
+        {
+          "name": "Indicador de tipo de pagamento",
+          "index": 169,
+          "size": 2
+        },
+        {
+          "name": "Número da parcela do RV",
+          "index": 171,
+          "size": 2
+        },
+        {
+          "name": "Quantidade de parcelas do RV",
+          "index": 173,
+          "size": 2
+        },
+        {
+          "name": "Data de pagamento",
+          "index": 175,
+          "size": 8
+        },
+        {
+          "name": "Reservado para uso futuro",
+          "index": 183,
+          "size": 18
+        }
+      ]
+    },
+    "2": {
+      "name": "Transações",
+      "fields": [
+        {
+          "name": "Tipo de Registro",
+          "index": 1,
+          "size": 1
+        },
+        {
+          "name": "Código do Estabelecimento",
+          "index": 2,
+          "size": 15
+        },
+        {
+          "name": "Número do RV",
+          "index": 17,
+          "size": 9
+        },
+        {
+          "name": "NSU da administradora (Número do CV)",
+          "index": 26,
+          "size": 12
+        },
+        {
+          "name": "Data da transação",
+          "index": 38,
+          "size": 8
+        },
+        {
+          "name": "Hora da transação",
+          "index": 46,
+          "size": 6
+        },
+        {
+          "name": "Número do Cartão",
+          "index": 52,
+          "size": 19
+        },
+        {
+          "name": "Valor da Transação",
+          "index": 71,
+          "size": 12
+        },
+        {
+          "name": "Valor Saque",
+          "index": 83,
+          "size": 12
+        },
+        {
+          "name": "Valor da Taxa de Serviço",
+          "index": 95,
+          "size": 12
+        },
+        {
+          "name": "Número de Parcelas",
+          "index": 107,
+          "size": 2
+        },
+        {
+          "name": "Número da parcela paga",
+          "index": 109,
+          "size": 2
+        },
+        {
+          "name": "Valor da Parcela paga",
+          "index": 111,
+          "size": 12
+        },
+        {
+          "name": "Data do Pagamento",
+          "index": 123,
+          "size": 8
+        },
+        {
+          "name": "Código de Autorização",
+          "index": 131,
+          "size": 10
+        },
+        {
+          "name": "Forma de captura",
+          "index": 141,
+          "size": 3
+        },
+        {
+          "name": "Status da transação",
+          "index": 144,
+          "size": 1
+        },
+        {
+          "name": "Modalidade de Pagamento",
+          "index": 145,
+          "size": 2
+        },
+        {
+          "name": "Código do Produto",
+          "index": 147,
+          "size": 3
+        },
+        {
+          "name": "Reservado para uso futuro",
+          "index": 150,
+          "size": 51
+        }
+      ]
+    },
+    "4": {
+      "name": "Modalidades de Pagamentos",
+      "fields": [
+        {
+          "name": "Tipo de Registro",
+          "index": 1,
+          "size": 1
+        },
+        {
+          "name": "Código do Estabelecimento",
+          "index": 2,
+          "size": 15
+        },
+        {
+          "name": "NSU da administradora (Número do CV)",
+          "index": 17,
+          "size": 12
+        },
+        {
+          "name": "Data da transação",
+          "index": 29,
+          "size": 8
+        },
+        {
+          "name": "Hora da transação",
+          "index": 37,
+          "size": 6
+        },
+        {
+          "name": "Modalidade de Pagamento",
+          "index": 43,
+          "size": 2
+        },
+        {
+          "name": "Valor recebido",
+          "index": 45,
+          "size": 12
+        },
+        {
+          "name": "Modalidade de Pagamento",
+          "index": 57,
+          "size": 2
+        },
+        {
+          "name": "Valor recebido",
+          "index": 59,
+          "size": 12
+        },
+        {
+          "name": "Modalidade de Pagamento",
+          "index": 71,
+          "size": 2
+        },
+        {
+          "name": "Valor recebido",
+          "index": 73,
+          "size": 12
+        },
+        {
+          "name": "Modalidade de Pagamento",
+          "index": 85,
+          "size": 2
+        },
+        {
+          "name": "Valor recebido",
+          "index": 87,
+          "size": 12
+        },
+        {
+          "name": "Modalidade de Pagamento",
+          "index": 99,
+          "size": 2
+        },
+        {
+          "name": "Valor recebido",
+          "index": 101,
+          "size": 12
+        },
+        {
+          "name": "Modalidade de Pagamento",
+          "index": 113,
+          "size": 2
+        },
+        {
+          "name": "Valor recebido",
+          "index": 115,
+          "size": 12
+        },
+        {
+          "name": "Modalidade de Pagamento",
+          "index": 127,
+          "size": 2
+        },
+        {
+          "name": "Valor recebido",
+          "index": 129,
+          "size": 12
+        },
+        {
+          "name": "Modalidade de Pagamento",
+          "index": 141,
+          "size": 2
+        },
+        {
+          "name": "Valor recebido",
+          "index": 143,
+          "size": 12
+        },
+        {
+          "name": "Modalidade de Pagamento",
+          "index": 155,
+          "size": 2
+        },
+        {
+          "name": "Valor recebido",
+          "index": 157,
+          "size": 12
+        },
+        {
+          "name": "Modalidade de Pagamento",
+          "index": 169,
+          "size": 2
+        },
+        {
+          "name": "Valor recebido",
+          "index": 171,
+          "size": 12
+        },
+        {
+          "name": "Reservado para uso futuro",
+          "index": 183,
+          "size": 18
+        }
+      ]
+    },
+    "3": {
+      "name": "Ajustes",
+      "fields": [
+        {
+          "name": "Tipo de Registro",
+          "index": 1,
+          "size": 1
+        },
+        {
+          "name": "Código do Estabelecimento",
+          "index": 2,
+          "size": 15
+        },
+        {
+          "name": "Número do RV ajustado",
+          "index": 17,
+          "size": 9
+        },
+        {
+          "name": "Data do RV",
+          "index": 26,
+          "size": 8
+        },
+        {
+          "name": "Data do Pagamento do RV",
+          "index": 34,
+          "size": 8
+        },
+        {
+          "name": "Identificador do ajuste",
+          "index": 42,
+          "size": 20
+        },
+        {
+          "name": "Brancos",
+          "index": 62,
+          "size": 1
+        },
+        {
+          "name": "Sinal do valor do ajuste",
+          "index": 63,
+          "size": 1
+        },
+        {
+          "name": "Valor do ajuste",
+          "index": 64,
+          "size": 12
+        },
+        {
+          "name": "Motivo do ajuste",
+          "index": 76,
+          "size": 2
+        },
+        {
+          "name": "Data da carta",
+          "index": 78,
+          "size": 8
+        },
+        {
+          "name": "Número do Cartão",
+          "index": 86,
+          "size": 19
+        },
+        {
+          "name": "Número do RV original",
+          "index": 105,
+          "size": 9
+        },
+        {
+          "name": "NSU da administradora (Número do CV)",
+          "index": 114,
+          "size": 12
+        },
+        {
+          "name": "Data da transação original",
+          "index": 126,
+          "size": 8
+        },
+        {
+          "name": "Indicador de tipo de pagamento",
+          "index": 134,
+          "size": 2
+        },
+        {
+          "name": "Reservado para uso futuro",
+          "index": 136,
+          "size": 65
+        }
+      ]
+    },
+    "9": {
+      "name": "Trailler",
+      "fields": [
+        {
+          "name": "Tipo de Registro",
+          "index": 1,
+          "size": 1
+        },
+        {
+          "name": "Quantidade de registros",
+          "index": 2,
+          "size": 9
+        },
+        {
+          "name": "Reservado para uso futuro",
+          "index": 11,
+          "size": 190
+        }
+      ]
+    }
+  }
+}

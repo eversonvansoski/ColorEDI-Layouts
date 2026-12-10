@@ -2,6 +2,7 @@
   "icon": "ticket.png",
   "validation1": { "value": "CEADM400", "index": 24, "size": 8 },
   "validation2": { "value": "TICKET", "index": 61, "size": 6 },
+  "validation_priority": 1,
   "registers": {
     "0": {
       "name": "Cabeçalho (Header)",
