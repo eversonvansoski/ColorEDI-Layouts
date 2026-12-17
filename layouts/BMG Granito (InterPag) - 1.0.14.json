@@ -1,0 +1,296 @@
+{
+  "icon": "granito.png",
+  "validation1": { "value": "GRANITO SOLUCOES EM PAGAMENTOS", "index": 2, "size": 30 },
+  "registers": {
+    "0": {
+      "name": "Header de Arquivo",
+      "fields": [
+        {
+          "name": "Tipo de registro",
+          "index": 1,
+          "size": 1
+        },
+        {
+          "name": "Nome da Empresa",
+          "index": 2,
+          "size": 30
+        },
+        {
+          "name": "CNPJ da Empresa",
+          "index": 32,
+          "size": 14
+        },
+        {
+          "name": "Data de geração do arquivo",
+          "index": 46,
+          "size": 8
+        },
+        {
+          "name": "Hora de geração do arquivo",
+          "index": 54,
+          "size": 6
+        },
+        {
+          "name": "Número sequencial",
+          "index": 60,
+          "size": 10
+        },
+        {
+          "name": "Código do destinatário",
+          "index": 70,
+          "size": 12
+        }
+      ]
+    },
+    "1": {
+      "name": "Registro de lançamento",
+      "fields": [
+        {
+          "name": "Tipo de registro",
+          "index": 1,
+          "size": 1
+        },
+        {
+          "name": "Número sequencial",
+          "index": 2,
+          "size": 6
+        },
+        {
+          "name": "CNPJ do estabelecimento",
+          "index": 8,
+          "size": 14
+        },
+        {
+          "name": "ID da transação",
+          "index": 22,
+          "size": 12
+        },
+        {
+          "name": "Data da transação",
+          "index": 34,
+          "size": 8
+        },
+        {
+          "name": "Hora da transação",
+          "index": 42,
+          "size": 6
+        },
+        {
+          "name": "Tipo da transação",
+          "index": 48,
+          "size": 1
+        },
+        {
+          "name": "Bandeira",
+          "index": 49,
+          "size": 2
+        },
+        {
+          "name": "Valor bruto da transação",
+          "index": 51,
+          "size": 10
+        },
+        {
+          "name": "Valor taxa ADM",
+          "index": 61,
+          "size": 10
+        },
+        {
+          "name": "Valor taxa antecipação",
+          "index": 71,
+          "size": 10
+        },
+        {
+          "name": "Valor líquido",
+          "index": 81,
+          "size": 10
+        },
+        {
+          "name": "Quantidade de parcelas",
+          "index": 91,
+          "size": 2
+        },
+        {
+          "name": "Número da parcela",
+          "index": 93,
+          "size": 2
+        },
+        {
+          "name": "Valor bruto da parcela",
+          "index": 95,
+          "size": 10
+        },
+        {
+          "name": "Valor taxa ADM parcela",
+          "index": 105,
+          "size": 10
+        },
+        {
+          "name": "Valor taxa antecipação parcela",
+          "index": 115,
+          "size": 10
+        },
+        {
+          "name": "Valor líquido parcela",
+          "index": 125,
+          "size": 10
+        },
+        {
+          "name": "Data lançamento",
+          "index": 135,
+          "size": 8
+        },
+        {
+          "name": "Tipo de lançamento",
+          "index": 143,
+          "size": 1
+        },
+        {
+          "name": "ID da transação original",
+          "index": 144,
+          "size": 12
+        },
+        {
+          "name": "Tipo de ajuste",
+          "index": 156,
+          "size": 1
+        },
+        {
+          "name": "IOF",
+          "index": 157,
+          "size": 10
+        },
+        {
+          "name": "Data de lançamento original",
+          "index": 167,
+          "size": 8
+        },
+        {
+          "name": "Código da simulação de antecipação",
+          "index": 175,
+          "size": 10
+        },
+        {
+          "name": "PDV",
+          "index": 185,
+          "size": 3
+        },
+        {
+          "name": "Origem da transação",
+          "index": 188,
+          "size": 1
+        },
+        {
+          "name": "ID da transação E-Commerce",
+          "index": 189,
+          "size": 36
+        },
+        {
+          "name": "Merchant Order Id da transação ECommerce",
+          "index": 225,
+          "size": 40
+        },
+        {
+          "name": "Código de retorno E-Commerce",
+          "index": 265,
+          "size": 7
+        },
+        {
+          "name": "CNPJ Principal",
+          "index": 272,
+          "size": 14
+        },
+        {
+          "name": "Documento Vinculado",
+          "index": 286,
+          "size": 12
+        },
+        {
+          "name": "CNPJ Parceiro",
+          "index": 298,
+          "size": 14
+        },
+        {
+          "name": "Banco",
+          "index": 312,
+          "size": 3
+        },
+        {
+          "name": "Agência",
+          "index": 315,
+          "size": 5
+        },
+        {
+          "name": "Conta",
+          "index": 320,
+          "size": 12
+        },
+        {
+          "name": "Taxa de MDR",
+          "index": 332,
+          "size": 4
+        },
+        {
+          "name": "Taxa de Antecipação",
+          "index": 336,
+          "size": 4
+        },
+        {
+          "name": "Tipo de Transação",
+          "index": 340,
+          "size": 3
+        },
+        {
+          "name": "Autorização",
+          "index": 343,
+          "size": 12
+        },
+        {
+          "name": "NSU_HOST",
+          "index": 355,
+          "size": 32
+        },
+        {
+          "name": "Recorrência",
+          "index": 387,
+          "size": 10
+        },
+        {
+          "name": "ID do Projeto",
+          "index": 397,
+          "size": 4
+        },
+        {
+          "name": "Reference Number PIX",
+          "index": 401,
+          "size": 36
+        },
+        {
+          "name": "NSU_PDV",
+          "index": 438,
+          "size": 32
+        }
+      ]
+    },
+    "9": {
+      "name": "Trailer de Arquivo",
+      "fields": [
+        {
+          "name": "Tipo de registro",
+          "index": 1,
+          "size": 1
+        },
+        {
+          "name": "Quantidade de registro do arquivo",
+          "index": 2,
+          "size": 6
+        },
+        {
+          "name": "Valor total do arquivo",
+          "index": 8,
+          "size": 10
+        }
+      ]
+    }
+  }
+}
